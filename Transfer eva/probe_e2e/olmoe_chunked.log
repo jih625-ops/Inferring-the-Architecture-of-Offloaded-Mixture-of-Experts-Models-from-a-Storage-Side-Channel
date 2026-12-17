@@ -1,0 +1,90 @@
+[06:05:40] clearing old olmoe capture
+[06:05:40] cap=0 prompts=[0 1 2 3] 
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_000: host_cap=0, prompt=0, tokens=12
+  captured pcie=57010, nvme=19669; oracle H2D=2266, NVMe=2266
+run_001: host_cap=0, prompt=1, tokens=12
+  captured pcie=53899, nvme=17199; oracle H2D=2323, NVMe=2323
+run_002: host_cap=0, prompt=2, tokens=12
+  captured pcie=55258, nvme=17506; oracle H2D=2394, NVMe=2394
+run_003: host_cap=0, prompt=3, tokens=12
+  captured pcie=51376, nvme=16532; oracle H2D=2190, NVMe=2190
+[06:06:11] cap=0 prompts=[4 5 6 7] --append
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_004: host_cap=0, prompt=4, tokens=12
+  captured pcie=57587, nvme=19545; oracle H2D=2325, NVMe=2325
+run_005: host_cap=0, prompt=5, tokens=12
+  captured pcie=53115, nvme=16882; oracle H2D=2293, NVMe=2293
+run_006: host_cap=0, prompt=6, tokens=12
+  captured pcie=54253, nvme=17290; oracle H2D=2343, NVMe=2343
+run_007: host_cap=0, prompt=7, tokens=12
+  captured pcie=53375, nvme=17006; oracle H2D=2309, NVMe=2309
+[06:06:42] cap=0 prompts=[8 9 10 11] --append
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_008: host_cap=0, prompt=8, tokens=12
+  captured pcie=56996, nvme=16248; oracle H2D=2298, NVMe=2298
+run_009: host_cap=0, prompt=9, tokens=12
+  captured pcie=53241, nvme=16885; oracle H2D=2297, NVMe=2297
+run_010: host_cap=0, prompt=10, tokens=12
+  captured pcie=52370, nvme=16798; oracle H2D=2230, NVMe=2230
+run_011: host_cap=0, prompt=11, tokens=12
+  captured pcie=54599, nvme=17109; oracle H2D=2373, NVMe=2373
+[06:07:13] cap=0 prompts=[12 13 14 15] --append
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_012: host_cap=0, prompt=12, tokens=12
+  captured pcie=63450, nvme=17306; oracle H2D=2321, NVMe=2321
+run_013: host_cap=0, prompt=13, tokens=12
+  captured pcie=59984, nvme=11353; oracle H2D=2092, NVMe=2092
+run_014: host_cap=0, prompt=14, tokens=12
+  captured pcie=68778, nvme=12086; oracle H2D=2364, NVMe=2364
+run_015: host_cap=0, prompt=15, tokens=12
+  captured pcie=52768, nvme=12870; oracle H2D=2149, NVMe=2149
+[06:07:49] cap=0 prompts=[16 17 18 19] --append
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_016: host_cap=0, prompt=16, tokens=12
+  captured pcie=65128, nvme=15985; oracle H2D=2360, NVMe=2360
+run_017: host_cap=0, prompt=17, tokens=12
+  captured pcie=61007, nvme=12884; oracle H2D=2243, NVMe=2243
+run_018: host_cap=0, prompt=18, tokens=12
+Process SpawnProcess-1:
+Traceback (most recent call last):
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 320, in _bootstrap
+    self.run()
+    ~~~~~~~~^^
+  File "/usr/lib/python3.14/multiprocessing/process.py", line 108, in run
+    self._target(*self._args, **self._kwargs)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jih625/桌面/Expert_profiling/src/nvme_probe.py", line 50, in _worker
+    msg = conn.recv()
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 257, in recv
+    buf = self._recv_bytes()
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 448, in _recv_bytes
+    buf = self._recv(4)
+  File "/usr/lib/python3.14/multiprocessing/connection.py", line 417, in _recv
+    raise EOFError
+EOFError

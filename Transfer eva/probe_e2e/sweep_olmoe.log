@@ -1,0 +1,118 @@
+[05:59:57] ==================== olmoe ====================
+[05:59:58] [olmoe] snapshot allenai/OLMoE-1B-7B-0924 -> /home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/model_src (from cache)
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 9 files:  67%|██████▋   | 6/9 [00:00<00:00, 44.38it/s]Fetching 9 files: 100%|██████████| 9/9 [00:02<00:00,  3.16it/s]
+[06:00:01] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/pack_olmoe.py
+layer 00: 64 routed (12288KB each)
+layer 01: 64 routed (12288KB each)
+layer 02: 64 routed (12288KB each)
+layer 03: 64 routed (12288KB each)
+layer 04: 64 routed (12288KB each)
+layer 05: 64 routed (12288KB each)
+layer 06: 64 routed (12288KB each)
+layer 07: 64 routed (12288KB each)
+layer 08: 64 routed (12288KB each)
+layer 09: 64 routed (12288KB each)
+layer 10: 64 routed (12288KB each)
+layer 11: 64 routed (12288KB each)
+layer 12: 64 routed (12288KB each)
+layer 13: 64 routed (12288KB each)
+layer 14: 64 routed (12288KB each)
+layer 15: 64 routed (12288KB each)
+
+routed expert bytes = 12582912
+saved -> /home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/expert_store_olmoe
+[06:00:09] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/capture.py --model olmoe --prompts 32 --pcie-period-us 50 --nvme-period-us 50
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_000: host_cap=0, prompt=0, tokens=12
+  captured pcie=61356, nvme=21135; oracle H2D=2266, NVMe=2266
+run_001: host_cap=0, prompt=1, tokens=12
+  captured pcie=53876, nvme=17284; oracle H2D=2323, NVMe=2323
+run_002: host_cap=0, prompt=2, tokens=12
+  captured pcie=55035, nvme=17557; oracle H2D=2394, NVMe=2394
+run_003: host_cap=0, prompt=3, tokens=12
+  captured pcie=51536, nvme=16672; oracle H2D=2190, NVMe=2190
+run_004: host_cap=0, prompt=4, tokens=12
+  captured pcie=53515, nvme=17035; oracle H2D=2325, NVMe=2325
+run_005: host_cap=0, prompt=5, tokens=12
+  captured pcie=52872, nvme=17024; oracle H2D=2293, NVMe=2293
+run_006: host_cap=0, prompt=6, tokens=12
+  captured pcie=53769, nvme=17029; oracle H2D=2343, NVMe=2343
+run_007: host_cap=0, prompt=7, tokens=12
+  captured pcie=53152, nvme=16887; oracle H2D=2309, NVMe=2309
+run_008: host_cap=0, prompt=8, tokens=12
+  captured pcie=53028, nvme=17012; oracle H2D=2298, NVMe=2298
+run_009: host_cap=0, prompt=9, tokens=12
+  captured pcie=53358, nvme=17341; oracle H2D=2297, NVMe=2297
+run_010: host_cap=0, prompt=10, tokens=12
+  captured pcie=51991, nvme=16865; oracle H2D=2230, NVMe=2230
+run_011: host_cap=0, prompt=11, tokens=12
+  captured pcie=54295, nvme=17319; oracle H2D=2373, NVMe=2373
+run_012: host_cap=0, prompt=12, tokens=12
+  captured pcie=53917, nvme=17400; oracle H2D=2321, NVMe=2321
+run_013: host_cap=0, prompt=13, tokens=12
+  captured pcie=49209, nvme=16057; oracle H2D=2092, NVMe=2092
+run_014: host_cap=0, prompt=14, tokens=12
+  captured pcie=54611, nvme=17492; oracle H2D=2364, NVMe=2364
+run_015: host_cap=0, prompt=15, tokens=12
+  captured pcie=50604, nvme=16546; oracle H2D=2149, NVMe=2149
+run_016: host_cap=0, prompt=16, tokens=12
+  captured pcie=54308, nvme=17326; oracle H2D=2360, NVMe=2360
+run_017: host_cap=0, prompt=17, tokens=12
+  captured pcie=52013, nvme=16770; oracle H2D=2243, NVMe=2243
+run_018: host_cap=0, prompt=18, tokens=12
+  captured pcie=53340, nvme=17047; oracle H2D=2324, NVMe=2324
+run_019: host_cap=0, prompt=19, tokens=12
+  captured pcie=53744, nvme=17179; oracle H2D=2337, NVMe=2337
+run_020: host_cap=0, prompt=20, tokens=12
+  captured pcie=52356, nvme=16907; oracle H2D=2261, NVMe=2261
+run_021: host_cap=0, prompt=21, tokens=12
+  captured pcie=52510, nvme=16819; oracle H2D=2269, NVMe=2269
+run_022: host_cap=0, prompt=22, tokens=12
+  captured pcie=53523, nvme=17141; oracle H2D=2321, NVMe=2321
+run_023: host_cap=0, prompt=23, tokens=12
+  captured pcie=52980, nvme=17054; oracle H2D=2291, NVMe=2291
+run_024: host_cap=0, prompt=24, tokens=12
+  captured pcie=51979, nvme=16850; oracle H2D=2228, NVMe=2228
+run_025: host_cap=0, prompt=25, tokens=12
+  captured pcie=49402, nvme=15998; oracle H2D=2109, NVMe=2109
+run_026: host_cap=0, prompt=26, tokens=12
+  captured pcie=47133, nvme=15371; oracle H2D=1989, NVMe=1989
+run_027: host_cap=0, prompt=27, tokens=12
+  captured pcie=47869, nvme=15580; oracle H2D=2030, NVMe=2030
+run_028: host_cap=0, prompt=28, tokens=12
+  captured pcie=47041, nvme=15347; oracle H2D=1991, NVMe=1991
+run_029: host_cap=0, prompt=29, tokens=12
+  captured pcie=51781, nvme=16751; oracle H2D=2217, NVMe=2217
+run_030: host_cap=0, prompt=30, tokens=12
+  captured pcie=54125, nvme=17304; oracle H2D=2351, NVMe=2351
+run_031: host_cap=0, prompt=31, tokens=12
+  captured pcie=52292, nvme=15698; oracle H2D=2246, NVMe=2246
+run_032: host_cap=32, prompt=0, tokens=12
+  captured pcie=67029, nvme=16240; oracle H2D=2266, NVMe=1065
+run_033: host_cap=32, prompt=1, tokens=12
+  captured pcie=72168, nvme=16572; oracle H2D=2323, NVMe=1292
+run_034: host_cap=32, prompt=2, tokens=12
+  captured pcie=69384, nvme=15702; oracle H2D=2394, NVMe=1342
+run_035: host_cap=32, prompt=3, tokens=12
+  captured pcie=54778, nvme=13912; oracle H2D=2190, NVMe=962
+run_036: host_cap=32, prompt=4, tokens=12
+  captured pcie=70604, nvme=15895; oracle H2D=2325, NVMe=1391
+run_037: host_cap=32, prompt=5, tokens=12
+  captured pcie=59919, nvme=14775; oracle H2D=2293, NVMe=1089
+run_038: host_cap=32, prompt=6, tokens=12
+  captured pcie=66440, nvme=15359; oracle H2D=2343, NVMe=1288
+run_039: host_cap=32, prompt=7, tokens=12
+  captured pcie=65893, nvme=18819; oracle H2D=2309, NVMe=1301
+run_040: host_cap=32, prompt=8, tokens=12
+  captured pcie=57509, nvme=27014; oracle H2D=2298, NVMe=1172
+run_041: host_cap=32, prompt=9, tokens=12
+  captured pcie=64357, nvme=15274; oracle H2D=2297, NVMe=1179
+run_042: host_cap=32, prompt=10, tokens=12
+  captured pcie=63144, nvme=15018; oracle H2D=2230, NVMe=1130
+run_043: host_cap=32, prompt=11, tokens=12

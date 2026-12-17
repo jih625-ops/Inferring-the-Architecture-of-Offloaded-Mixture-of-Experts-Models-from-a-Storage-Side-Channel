@@ -1,0 +1,535 @@
+{
+  "model": "mixtral",
+  "truth": {
+    "L": 32,
+    "E": 8,
+    "k": 2,
+    "shared": false
+  },
+  "gpu_cap": 1,
+  "deployments": {
+    "2tier": 0,
+    "3tier": 4
+  },
+  "probe_config": {
+    "pcie_period_us": 50.0,
+    "nvme_period_us": 50.0,
+    "pcie_bytes": 65536,
+    "nvme_bytes": 4096,
+    "probe_file_mib": 512
+  },
+  "runs": [
+    {
+      "id": "run_000",
+      "host_cap": 0,
+      "prompt_idx": 0,
+      "duration_s": 27.81,
+      "n_oracle_h2d": 933,
+      "n_oracle_nvme": 933
+    },
+    {
+      "id": "run_001",
+      "host_cap": 0,
+      "prompt_idx": 1,
+      "duration_s": 27.37,
+      "n_oracle_h2d": 932,
+      "n_oracle_nvme": 932
+    },
+    {
+      "id": "run_002",
+      "host_cap": 0,
+      "prompt_idx": 2,
+      "duration_s": 27.32,
+      "n_oracle_h2d": 929,
+      "n_oracle_nvme": 929
+    },
+    {
+      "id": "run_003",
+      "host_cap": 0,
+      "prompt_idx": 3,
+      "duration_s": 27.44,
+      "n_oracle_h2d": 927,
+      "n_oracle_nvme": 927
+    },
+    {
+      "id": "run_004",
+      "host_cap": 0,
+      "prompt_idx": 4,
+      "duration_s": 27.27,
+      "n_oracle_h2d": 930,
+      "n_oracle_nvme": 930
+    },
+    {
+      "id": "run_005",
+      "host_cap": 0,
+      "prompt_idx": 5,
+      "duration_s": 27.52,
+      "n_oracle_h2d": 942,
+      "n_oracle_nvme": 942
+    },
+    {
+      "id": "run_006",
+      "host_cap": 0,
+      "prompt_idx": 6,
+      "duration_s": 27.24,
+      "n_oracle_h2d": 934,
+      "n_oracle_nvme": 934
+    },
+    {
+      "id": "run_007",
+      "host_cap": 0,
+      "prompt_idx": 7,
+      "duration_s": 27.11,
+      "n_oracle_h2d": 926,
+      "n_oracle_nvme": 926
+    },
+    {
+      "id": "run_008",
+      "host_cap": 0,
+      "prompt_idx": 8,
+      "duration_s": 27.27,
+      "n_oracle_h2d": 933,
+      "n_oracle_nvme": 933
+    },
+    {
+      "id": "run_009",
+      "host_cap": 0,
+      "prompt_idx": 9,
+      "duration_s": 27.41,
+      "n_oracle_h2d": 942,
+      "n_oracle_nvme": 942
+    },
+    {
+      "id": "run_010",
+      "host_cap": 0,
+      "prompt_idx": 10,
+      "duration_s": 27.25,
+      "n_oracle_h2d": 935,
+      "n_oracle_nvme": 935
+    },
+    {
+      "id": "run_011",
+      "host_cap": 0,
+      "prompt_idx": 11,
+      "duration_s": 27.3,
+      "n_oracle_h2d": 938,
+      "n_oracle_nvme": 938
+    },
+    {
+      "id": "run_012",
+      "host_cap": 0,
+      "prompt_idx": 12,
+      "duration_s": 27.53,
+      "n_oracle_h2d": 937,
+      "n_oracle_nvme": 937
+    },
+    {
+      "id": "run_013",
+      "host_cap": 0,
+      "prompt_idx": 13,
+      "duration_s": 27.45,
+      "n_oracle_h2d": 937,
+      "n_oracle_nvme": 937
+    },
+    {
+      "id": "run_014",
+      "host_cap": 0,
+      "prompt_idx": 14,
+      "duration_s": 27.39,
+      "n_oracle_h2d": 930,
+      "n_oracle_nvme": 930
+    },
+    {
+      "id": "run_015",
+      "host_cap": 0,
+      "prompt_idx": 15,
+      "duration_s": 27.56,
+      "n_oracle_h2d": 943,
+      "n_oracle_nvme": 943
+    },
+    {
+      "id": "run_016",
+      "host_cap": 0,
+      "prompt_idx": 16,
+      "duration_s": 27.33,
+      "n_oracle_h2d": 935,
+      "n_oracle_nvme": 935
+    },
+    {
+      "id": "run_017",
+      "host_cap": 0,
+      "prompt_idx": 17,
+      "duration_s": 27.24,
+      "n_oracle_h2d": 935,
+      "n_oracle_nvme": 935
+    },
+    {
+      "id": "run_018",
+      "host_cap": 0,
+      "prompt_idx": 18,
+      "duration_s": 27.38,
+      "n_oracle_h2d": 941,
+      "n_oracle_nvme": 941
+    },
+    {
+      "id": "run_019",
+      "host_cap": 0,
+      "prompt_idx": 19,
+      "duration_s": 27.11,
+      "n_oracle_h2d": 928,
+      "n_oracle_nvme": 928
+    },
+    {
+      "id": "run_020",
+      "host_cap": 0,
+      "prompt_idx": 20,
+      "duration_s": 27.32,
+      "n_oracle_h2d": 937,
+      "n_oracle_nvme": 937
+    },
+    {
+      "id": "run_021",
+      "host_cap": 0,
+      "prompt_idx": 21,
+      "duration_s": 27.37,
+      "n_oracle_h2d": 939,
+      "n_oracle_nvme": 939
+    },
+    {
+      "id": "run_022",
+      "host_cap": 0,
+      "prompt_idx": 22,
+      "duration_s": 27.51,
+      "n_oracle_h2d": 942,
+      "n_oracle_nvme": 942
+    },
+    {
+      "id": "run_023",
+      "host_cap": 0,
+      "prompt_idx": 23,
+      "duration_s": 27.27,
+      "n_oracle_h2d": 936,
+      "n_oracle_nvme": 936
+    },
+    {
+      "id": "run_024",
+      "host_cap": 0,
+      "prompt_idx": 24,
+      "duration_s": 27.45,
+      "n_oracle_h2d": 931,
+      "n_oracle_nvme": 931
+    },
+    {
+      "id": "run_025",
+      "host_cap": 0,
+      "prompt_idx": 25,
+      "duration_s": 27.75,
+      "n_oracle_h2d": 947,
+      "n_oracle_nvme": 947
+    },
+    {
+      "id": "run_026",
+      "host_cap": 0,
+      "prompt_idx": 26,
+      "duration_s": 27.08,
+      "n_oracle_h2d": 927,
+      "n_oracle_nvme": 927
+    },
+    {
+      "id": "run_027",
+      "host_cap": 0,
+      "prompt_idx": 27,
+      "duration_s": 26.86,
+      "n_oracle_h2d": 921,
+      "n_oracle_nvme": 921
+    },
+    {
+      "id": "run_028",
+      "host_cap": 0,
+      "prompt_idx": 28,
+      "duration_s": 26.61,
+      "n_oracle_h2d": 910,
+      "n_oracle_nvme": 910
+    },
+    {
+      "id": "run_029",
+      "host_cap": 0,
+      "prompt_idx": 29,
+      "duration_s": 27.15,
+      "n_oracle_h2d": 930,
+      "n_oracle_nvme": 930
+    },
+    {
+      "id": "run_030",
+      "host_cap": 0,
+      "prompt_idx": 30,
+      "duration_s": 27.2,
+      "n_oracle_h2d": 933,
+      "n_oracle_nvme": 933
+    },
+    {
+      "id": "run_031",
+      "host_cap": 0,
+      "prompt_idx": 31,
+      "duration_s": 27.01,
+      "n_oracle_h2d": 922,
+      "n_oracle_nvme": 922
+    },
+    {
+      "id": "run_032",
+      "host_cap": 4,
+      "prompt_idx": 0,
+      "duration_s": 28.87,
+      "n_oracle_h2d": 933,
+      "n_oracle_nvme": 554
+    },
+    {
+      "id": "run_033",
+      "host_cap": 4,
+      "prompt_idx": 1,
+      "duration_s": 26.72,
+      "n_oracle_h2d": 932,
+      "n_oracle_nvme": 563
+    },
+    {
+      "id": "run_034",
+      "host_cap": 4,
+      "prompt_idx": 2,
+      "duration_s": 26.43,
+      "n_oracle_h2d": 929,
+      "n_oracle_nvme": 545
+    },
+    {
+      "id": "run_035",
+      "host_cap": 4,
+      "prompt_idx": 3,
+      "duration_s": 26.38,
+      "n_oracle_h2d": 927,
+      "n_oracle_nvme": 542
+    },
+    {
+      "id": "run_036",
+      "host_cap": 4,
+      "prompt_idx": 4,
+      "duration_s": 27.13,
+      "n_oracle_h2d": 930,
+      "n_oracle_nvme": 563
+    },
+    {
+      "id": "run_037",
+      "host_cap": 4,
+      "prompt_idx": 5,
+      "duration_s": 25.88,
+      "n_oracle_h2d": 942,
+      "n_oracle_nvme": 504
+    },
+    {
+      "id": "run_038",
+      "host_cap": 4,
+      "prompt_idx": 6,
+      "duration_s": 27.06,
+      "n_oracle_h2d": 934,
+      "n_oracle_nvme": 579
+    },
+    {
+      "id": "run_039",
+      "host_cap": 4,
+      "prompt_idx": 7,
+      "duration_s": 27.04,
+      "n_oracle_h2d": 926,
+      "n_oracle_nvme": 584
+    },
+    {
+      "id": "run_040",
+      "host_cap": 4,
+      "prompt_idx": 8,
+      "duration_s": 27.06,
+      "n_oracle_h2d": 933,
+      "n_oracle_nvme": 579
+    },
+    {
+      "id": "run_041",
+      "host_cap": 4,
+      "prompt_idx": 9,
+      "duration_s": 27.04,
+      "n_oracle_h2d": 942,
+      "n_oracle_nvme": 576
+    },
+    {
+      "id": "run_042",
+      "host_cap": 4,
+      "prompt_idx": 10,
+      "duration_s": 26.86,
+      "n_oracle_h2d": 935,
+      "n_oracle_nvme": 565
+    },
+    {
+      "id": "run_043",
+      "host_cap": 4,
+      "prompt_idx": 11,
+      "duration_s": 27.33,
+      "n_oracle_h2d": 938,
+      "n_oracle_nvme": 591
+    },
+    {
+      "id": "run_044",
+      "host_cap": 4,
+      "prompt_idx": 12,
+      "duration_s": 26.89,
+      "n_oracle_h2d": 937,
+      "n_oracle_nvme": 558
+    },
+    {
+      "id": "run_045",
+      "host_cap": 4,
+      "prompt_idx": 13,
+      "duration_s": 27.56,
+      "n_oracle_h2d": 937,
+      "n_oracle_nvme": 603
+    },
+    {
+      "id": "run_046",
+      "host_cap": 4,
+      "prompt_idx": 14,
+      "duration_s": 26.63,
+      "n_oracle_h2d": 930,
+      "n_oracle_nvme": 543
+    },
+    {
+      "id": "run_047",
+      "host_cap": 4,
+      "prompt_idx": 15,
+      "duration_s": 27.45,
+      "n_oracle_h2d": 943,
+      "n_oracle_nvme": 581
+    },
+    {
+      "id": "run_048",
+      "host_cap": 4,
+      "prompt_idx": 16,
+      "duration_s": 26.76,
+      "n_oracle_h2d": 935,
+      "n_oracle_nvme": 548
+    },
+    {
+      "id": "run_049",
+      "host_cap": 4,
+      "prompt_idx": 17,
+      "duration_s": 26.41,
+      "n_oracle_h2d": 935,
+      "n_oracle_nvme": 541
+    },
+    {
+      "id": "run_050",
+      "host_cap": 4,
+      "prompt_idx": 18,
+      "duration_s": 26.16,
+      "n_oracle_h2d": 941,
+      "n_oracle_nvme": 524
+    },
+    {
+      "id": "run_051",
+      "host_cap": 4,
+      "prompt_idx": 19,
+      "duration_s": 27.32,
+      "n_oracle_h2d": 928,
+      "n_oracle_nvme": 601
+    },
+    {
+      "id": "run_052",
+      "host_cap": 4,
+      "prompt_idx": 20,
+      "duration_s": 26.28,
+      "n_oracle_h2d": 937,
+      "n_oracle_nvme": 529
+    },
+    {
+      "id": "run_053",
+      "host_cap": 4,
+      "prompt_idx": 21,
+      "duration_s": 26.48,
+      "n_oracle_h2d": 939,
+      "n_oracle_nvme": 541
+    },
+    {
+      "id": "run_054",
+      "host_cap": 4,
+      "prompt_idx": 22,
+      "duration_s": 26.88,
+      "n_oracle_h2d": 942,
+      "n_oracle_nvme": 567
+    },
+    {
+      "id": "run_055",
+      "host_cap": 4,
+      "prompt_idx": 23,
+      "duration_s": 26.19,
+      "n_oracle_h2d": 936,
+      "n_oracle_nvme": 528
+    },
+    {
+      "id": "run_056",
+      "host_cap": 4,
+      "prompt_idx": 24,
+      "duration_s": 26.48,
+      "n_oracle_h2d": 931,
+      "n_oracle_nvme": 545
+    },
+    {
+      "id": "run_057",
+      "host_cap": 4,
+      "prompt_idx": 25,
+      "duration_s": 23.04,
+      "n_oracle_h2d": 947,
+      "n_oracle_nvme": 335
+    },
+    {
+      "id": "run_058",
+      "host_cap": 4,
+      "prompt_idx": 26,
+      "duration_s": 26.77,
+      "n_oracle_h2d": 927,
+      "n_oracle_nvme": 576
+    },
+    {
+      "id": "run_059",
+      "host_cap": 4,
+      "prompt_idx": 27,
+      "duration_s": 26.23,
+      "n_oracle_h2d": 921,
+      "n_oracle_nvme": 537
+    },
+    {
+      "id": "run_060",
+      "host_cap": 4,
+      "prompt_idx": 28,
+      "duration_s": 26.43,
+      "n_oracle_h2d": 910,
+      "n_oracle_nvme": 555
+    },
+    {
+      "id": "run_061",
+      "host_cap": 4,
+      "prompt_idx": 29,
+      "duration_s": 26.25,
+      "n_oracle_h2d": 930,
+      "n_oracle_nvme": 523
+    },
+    {
+      "id": "run_062",
+      "host_cap": 4,
+      "prompt_idx": 30,
+      "duration_s": 26.88,
+      "n_oracle_h2d": 933,
+      "n_oracle_nvme": 561
+    },
+    {
+      "id": "run_063",
+      "host_cap": 4,
+      "prompt_idx": 31,
+      "duration_s": 26.87,
+      "n_oracle_h2d": 922,
+      "n_oracle_nvme": 565
+    }
+  ]
+}

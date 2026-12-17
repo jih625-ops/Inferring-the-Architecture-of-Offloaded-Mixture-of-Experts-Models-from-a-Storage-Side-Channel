@@ -1,0 +1,4482 @@
+[
+  {
+    "id": "run_000",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 0,
+    "pcie_detection": {
+      "n_pred": 2323,
+      "n_truth": 2554,
+      "tp": 2009,
+      "precision": 0.8648,
+      "recall": 0.7866,
+      "f1": 0.8239,
+      "onset_mae_ms": 0.1342,
+      "size_mape": 0.1795
+    },
+    "nvme_detection": {
+      "n_pred": 2326,
+      "n_truth": 2554,
+      "tp": 2322,
+      "precision": 0.9983,
+      "recall": 0.9092,
+      "f1": 0.9516,
+      "onset_mae_ms": 0.1513,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 43,
+      "E_estimate": 43,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 22.47,
+      "shared_frac": 0.206,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 265,
+      "n_nvme": 2323,
+      "n_loads_fused": 1315,
+      "n_routed": 2323,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1032,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1032,
+      "decode_loads": 1291,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_001",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 1,
+    "pcie_detection": {
+      "n_pred": 2457,
+      "n_truth": 2551,
+      "tp": 2136,
+      "precision": 0.8694,
+      "recall": 0.8373,
+      "f1": 0.853,
+      "onset_mae_ms": 0.1314,
+      "size_mape": 0.0735
+    },
+    "nvme_detection": {
+      "n_pred": 2457,
+      "n_truth": 2551,
+      "tp": 2454,
+      "precision": 0.9988,
+      "recall": 0.962,
+      "f1": 0.98,
+      "onset_mae_ms": 0.1155,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 51,
+      "E_estimate": 51,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.25,
+      "shared_frac": 0.182,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 265,
+      "n_nvme": 2457,
+      "n_loads_fused": 1453,
+      "n_routed": 2457,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1193,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1193,
+      "decode_loads": 1264,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_002",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 2,
+    "pcie_detection": {
+      "n_pred": 2697,
+      "n_truth": 2777,
+      "tp": 2367,
+      "precision": 0.8776,
+      "recall": 0.8524,
+      "f1": 0.8648,
+      "onset_mae_ms": 0.1288,
+      "size_mape": 0.0698
+    },
+    "nvme_detection": {
+      "n_pred": 2697,
+      "n_truth": 2777,
+      "tp": 2696,
+      "precision": 0.9996,
+      "recall": 0.9708,
+      "f1": 0.985,
+      "onset_mae_ms": 0.1121,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 60,
+      "E_estimate": 60,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.3,
+      "shared_frac": 0.158,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 265,
+      "n_nvme": 2697,
+      "n_loads_fused": 1676,
+      "n_routed": 2697,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1421,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1421,
+      "decode_loads": 1276,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": true,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_003",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 3,
+    "pcie_detection": {
+      "n_pred": 2386,
+      "n_truth": 2452,
+      "tp": 2052,
+      "precision": 0.86,
+      "recall": 0.8369,
+      "f1": 0.8483,
+      "onset_mae_ms": 0.1252,
+      "size_mape": 0.0653
+    },
+    "nvme_detection": {
+      "n_pred": 2386,
+      "n_truth": 2452,
+      "tp": 2386,
+      "precision": 1.0,
+      "recall": 0.9731,
+      "f1": 0.9864,
+      "onset_mae_ms": 0.1144,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 46,
+      "E_estimate": 46,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.29,
+      "shared_frac": 0.197,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 266,
+      "n_nvme": 2386,
+      "n_loads_fused": 1359,
+      "n_routed": 2386,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1103,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1103,
+      "decode_loads": 1283,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_004",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 4,
+    "pcie_detection": {
+      "n_pred": 2530,
+      "n_truth": 2623,
+      "tp": 2212,
+      "precision": 0.8743,
+      "recall": 0.8433,
+      "f1": 0.8585,
+      "onset_mae_ms": 0.124,
+      "size_mape": 0.0706
+    },
+    "nvme_detection": {
+      "n_pred": 2530,
+      "n_truth": 2623,
+      "tp": 2530,
+      "precision": 1.0,
+      "recall": 0.9645,
+      "f1": 0.982,
+      "onset_mae_ms": 0.112,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 23,
+      "E_lower_bound": 55,
+      "E_estimate": 55,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.17,
+      "shared_frac": 0.175,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 265,
+      "n_nvme": 2530,
+      "n_loads_fused": 1527,
+      "n_routed": 2530,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1272,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1272,
+      "decode_loads": 1258,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": false,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 1,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_005",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 5,
+    "pcie_detection": {
+      "n_pred": 2624,
+      "n_truth": 2706,
+      "tp": 2302,
+      "precision": 0.8773,
+      "recall": 0.8507,
+      "f1": 0.8638,
+      "onset_mae_ms": 0.1258,
+      "size_mape": 0.0682
+    },
+    "nvme_detection": {
+      "n_pred": 2624,
+      "n_truth": 2706,
+      "tp": 2624,
+      "precision": 1.0,
+      "recall": 0.9697,
+      "f1": 0.9846,
+      "onset_mae_ms": 0.1112,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 58,
+      "E_estimate": 58,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.21,
+      "shared_frac": 0.165,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 265,
+      "n_nvme": 2624,
+      "n_loads_fused": 1609,
+      "n_routed": 2624,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1354,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1354,
+      "decode_loads": 1270,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_006",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 6,
+    "pcie_detection": {
+      "n_pred": 2601,
+      "n_truth": 2686,
+      "tp": 2256,
+      "precision": 0.8674,
+      "recall": 0.8399,
+      "f1": 0.8534,
+      "onset_mae_ms": 0.1312,
+      "size_mape": 0.0708
+    },
+    "nvme_detection": {
+      "n_pred": 2601,
+      "n_truth": 2686,
+      "tp": 2601,
+      "precision": 1.0,
+      "recall": 0.9684,
+      "f1": 0.9839,
+      "onset_mae_ms": 0.1129,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 56,
+      "E_estimate": 56,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.37,
+      "shared_frac": 0.168,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 265,
+      "n_nvme": 2601,
+      "n_loads_fused": 1582,
+      "n_routed": 2601,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1327,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1327,
+      "decode_loads": 1274,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_007",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 7,
+    "pcie_detection": {
+      "n_pred": 2527,
+      "n_truth": 2603,
+      "tp": 2196,
+      "precision": 0.869,
+      "recall": 0.8436,
+      "f1": 0.8561,
+      "onset_mae_ms": 0.1299,
+      "size_mape": 0.0702
+    },
+    "nvme_detection": {
+      "n_pred": 2527,
+      "n_truth": 2603,
+      "tp": 2526,
+      "precision": 0.9996,
+      "recall": 0.9704,
+      "f1": 0.9848,
+      "onset_mae_ms": 0.113,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 53,
+      "E_estimate": 53,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.2,
+      "shared_frac": 0.176,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 265,
+      "n_nvme": 2527,
+      "n_loads_fused": 1504,
+      "n_routed": 2527,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1249,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1249,
+      "decode_loads": 1278,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_008",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 8,
+    "pcie_detection": {
+      "n_pred": 2694,
+      "n_truth": 2770,
+      "tp": 2364,
+      "precision": 0.8775,
+      "recall": 0.8534,
+      "f1": 0.8653,
+      "onset_mae_ms": 0.1318,
+      "size_mape": 0.0716
+    },
+    "nvme_detection": {
+      "n_pred": 2695,
+      "n_truth": 2770,
+      "tp": 2693,
+      "precision": 0.9993,
+      "recall": 0.9722,
+      "f1": 0.9855,
+      "onset_mae_ms": 0.1087,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 60,
+      "E_estimate": 60,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.15,
+      "shared_frac": 0.161,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 265,
+      "n_nvme": 2694,
+      "n_loads_fused": 1675,
+      "n_routed": 2694,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1420,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1420,
+      "decode_loads": 1274,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": true,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_009",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 9,
+    "pcie_detection": {
+      "n_pred": 2647,
+      "n_truth": 2750,
+      "tp": 2328,
+      "precision": 0.8795,
+      "recall": 0.8465,
+      "f1": 0.8627,
+      "onset_mae_ms": 0.126,
+      "size_mape": 0.0747
+    },
+    "nvme_detection": {
+      "n_pred": 2647,
+      "n_truth": 2750,
+      "tp": 2647,
+      "precision": 1.0,
+      "recall": 0.9625,
+      "f1": 0.9809,
+      "onset_mae_ms": 0.1128,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 59,
+      "E_estimate": 59,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.12,
+      "shared_frac": 0.162,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 266,
+      "n_nvme": 2647,
+      "n_loads_fused": 1640,
+      "n_routed": 2647,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1384,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1384,
+      "decode_loads": 1263,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_010",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 10,
+    "pcie_detection": {
+      "n_pred": 2692,
+      "n_truth": 2758,
+      "tp": 2349,
+      "precision": 0.8726,
+      "recall": 0.8517,
+      "f1": 0.862,
+      "onset_mae_ms": 0.1239,
+      "size_mape": 0.065
+    },
+    "nvme_detection": {
+      "n_pred": 2692,
+      "n_truth": 2758,
+      "tp": 2690,
+      "precision": 0.9993,
+      "recall": 0.9753,
+      "f1": 0.9872,
+      "onset_mae_ms": 0.1079,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 59,
+      "E_estimate": 59,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.23,
+      "shared_frac": 0.16,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 265,
+      "n_nvme": 2692,
+      "n_loads_fused": 1660,
+      "n_routed": 2692,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1405,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1405,
+      "decode_loads": 1287,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_011",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 11,
+    "pcie_detection": {
+      "n_pred": 2675,
+      "n_truth": 2758,
+      "tp": 2343,
+      "precision": 0.8759,
+      "recall": 0.8495,
+      "f1": 0.8625,
+      "onset_mae_ms": 0.1279,
+      "size_mape": 0.0692
+    },
+    "nvme_detection": {
+      "n_pred": 2675,
+      "n_truth": 2758,
+      "tp": 2675,
+      "precision": 1.0,
+      "recall": 0.9699,
+      "f1": 0.9847,
+      "onset_mae_ms": 0.1116,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 59,
+      "E_estimate": 59,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.24,
+      "shared_frac": 0.162,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 266,
+      "n_nvme": 2675,
+      "n_loads_fused": 1657,
+      "n_routed": 2675,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1401,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1401,
+      "decode_loads": 1274,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_012",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 12,
+    "pcie_detection": {
+      "n_pred": 2681,
+      "n_truth": 2770,
+      "tp": 2349,
+      "precision": 0.8762,
+      "recall": 0.848,
+      "f1": 0.8619,
+      "onset_mae_ms": 0.1277,
+      "size_mape": 0.0711
+    },
+    "nvme_detection": {
+      "n_pred": 2681,
+      "n_truth": 2770,
+      "tp": 2681,
+      "precision": 1.0,
+      "recall": 0.9679,
+      "f1": 0.9837,
+      "onset_mae_ms": 0.1102,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 60,
+      "E_estimate": 60,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.28,
+      "shared_frac": 0.16,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 266,
+      "n_nvme": 2681,
+      "n_loads_fused": 1668,
+      "n_routed": 2681,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1412,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1412,
+      "decode_loads": 1269,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": true,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_013",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 13,
+    "pcie_detection": {
+      "n_pred": 2474,
+      "n_truth": 2556,
+      "tp": 2138,
+      "precision": 0.8642,
+      "recall": 0.8365,
+      "f1": 0.8501,
+      "onset_mae_ms": 0.1288,
+      "size_mape": 0.0778
+    },
+    "nvme_detection": {
+      "n_pred": 2474,
+      "n_truth": 2556,
+      "tp": 2473,
+      "precision": 0.9996,
+      "recall": 0.9675,
+      "f1": 0.9833,
+      "onset_mae_ms": 0.1153,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 51,
+      "E_estimate": 51,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.24,
+      "shared_frac": 0.188,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 272,
+      "n_nvme": 2474,
+      "n_loads_fused": 1452,
+      "n_routed": 2474,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1204,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1204,
+      "decode_loads": 1270,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_014",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 14,
+    "pcie_detection": {
+      "n_pred": 2698,
+      "n_truth": 2783,
+      "tp": 2371,
+      "precision": 0.8788,
+      "recall": 0.852,
+      "f1": 0.8652,
+      "onset_mae_ms": 0.1261,
+      "size_mape": 0.0726
+    },
+    "nvme_detection": {
+      "n_pred": 2698,
+      "n_truth": 2783,
+      "tp": 2698,
+      "precision": 1.0,
+      "recall": 0.9695,
+      "f1": 0.9845,
+      "onset_mae_ms": 0.1159,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 61,
+      "E_estimate": 61,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.26,
+      "shared_frac": 0.159,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 269,
+      "n_nvme": 2698,
+      "n_loads_fused": 1690,
+      "n_routed": 2698,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1431,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1431,
+      "decode_loads": 1267,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_015",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 15,
+    "pcie_detection": {
+      "n_pred": 2593,
+      "n_truth": 2665,
+      "tp": 2256,
+      "precision": 0.87,
+      "recall": 0.8465,
+      "f1": 0.8581,
+      "onset_mae_ms": 0.1286,
+      "size_mape": 0.0704
+    },
+    "nvme_detection": {
+      "n_pred": 2593,
+      "n_truth": 2665,
+      "tp": 2592,
+      "precision": 0.9996,
+      "recall": 0.9726,
+      "f1": 0.9859,
+      "onset_mae_ms": 0.1132,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 56,
+      "E_estimate": 56,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.28,
+      "shared_frac": 0.169,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 265,
+      "n_nvme": 2593,
+      "n_loads_fused": 1571,
+      "n_routed": 2593,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1316,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1316,
+      "decode_loads": 1277,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_016",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 16,
+    "pcie_detection": {
+      "n_pred": 2603,
+      "n_truth": 2685,
+      "tp": 2271,
+      "precision": 0.8725,
+      "recall": 0.8458,
+      "f1": 0.8589,
+      "onset_mae_ms": 0.1301,
+      "size_mape": 0.0718
+    },
+    "nvme_detection": {
+      "n_pred": 2603,
+      "n_truth": 2685,
+      "tp": 2602,
+      "precision": 0.9996,
+      "recall": 0.9691,
+      "f1": 0.9841,
+      "onset_mae_ms": 0.1157,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 57,
+      "E_estimate": 57,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.3,
+      "shared_frac": 0.168,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 265,
+      "n_nvme": 2603,
+      "n_loads_fused": 1586,
+      "n_routed": 2603,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1331,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1331,
+      "decode_loads": 1272,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_017",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 17,
+    "pcie_detection": {
+      "n_pred": 2406,
+      "n_truth": 2468,
+      "tp": 2081,
+      "precision": 0.8649,
+      "recall": 0.8432,
+      "f1": 0.8539,
+      "onset_mae_ms": 0.129,
+      "size_mape": 0.0671
+    },
+    "nvme_detection": {
+      "n_pred": 2406,
+      "n_truth": 2468,
+      "tp": 2406,
+      "precision": 1.0,
+      "recall": 0.9749,
+      "f1": 0.9873,
+      "onset_mae_ms": 0.1101,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 46,
+      "E_estimate": 46,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.15,
+      "shared_frac": 0.196,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 265,
+      "n_nvme": 2406,
+      "n_loads_fused": 1369,
+      "n_routed": 2406,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1114,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1114,
+      "decode_loads": 1292,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_018",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 18,
+    "pcie_detection": {
+      "n_pred": 2507,
+      "n_truth": 2581,
+      "tp": 2169,
+      "precision": 0.8652,
+      "recall": 0.8404,
+      "f1": 0.8526,
+      "onset_mae_ms": 0.127,
+      "size_mape": 0.0687
+    },
+    "nvme_detection": {
+      "n_pred": 2507,
+      "n_truth": 2581,
+      "tp": 2507,
+      "precision": 1.0,
+      "recall": 0.9713,
+      "f1": 0.9855,
+      "onset_mae_ms": 0.1091,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 52,
+      "E_estimate": 52,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.11,
+      "shared_frac": 0.181,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 265,
+      "n_nvme": 2507,
+      "n_loads_fused": 1484,
+      "n_routed": 2507,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1229,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1229,
+      "decode_loads": 1278,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_019",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 19,
+    "pcie_detection": {
+      "n_pred": 2525,
+      "n_truth": 2611,
+      "tp": 2196,
+      "precision": 0.8697,
+      "recall": 0.8411,
+      "f1": 0.8551,
+      "onset_mae_ms": 0.1295,
+      "size_mape": 0.075
+    },
+    "nvme_detection": {
+      "n_pred": 2525,
+      "n_truth": 2611,
+      "tp": 2524,
+      "precision": 0.9996,
+      "recall": 0.9667,
+      "f1": 0.9829,
+      "onset_mae_ms": 0.115,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 53,
+      "E_estimate": 53,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.38,
+      "shared_frac": 0.183,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 271,
+      "n_nvme": 2525,
+      "n_loads_fused": 1492,
+      "n_routed": 2525,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1256,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1256,
+      "decode_loads": 1269,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_020",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 20,
+    "pcie_detection": {
+      "n_pred": 2468,
+      "n_truth": 2551,
+      "tp": 2147,
+      "precision": 0.8699,
+      "recall": 0.8416,
+      "f1": 0.8555,
+      "onset_mae_ms": 0.1227,
+      "size_mape": 0.0709
+    },
+    "nvme_detection": {
+      "n_pred": 2468,
+      "n_truth": 2551,
+      "tp": 2468,
+      "precision": 1.0,
+      "recall": 0.9675,
+      "f1": 0.9835,
+      "onset_mae_ms": 0.11,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 50,
+      "E_estimate": 50,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.24,
+      "shared_frac": 0.184,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 267,
+      "n_nvme": 2468,
+      "n_loads_fused": 1448,
+      "n_routed": 2468,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1191,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1191,
+      "decode_loads": 1277,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_021",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 21,
+    "pcie_detection": {
+      "n_pred": 2463,
+      "n_truth": 2534,
+      "tp": 2137,
+      "precision": 0.8676,
+      "recall": 0.8433,
+      "f1": 0.8553,
+      "onset_mae_ms": 0.1295,
+      "size_mape": 0.0708
+    },
+    "nvme_detection": {
+      "n_pred": 2463,
+      "n_truth": 2534,
+      "tp": 2462,
+      "precision": 0.9996,
+      "recall": 0.9716,
+      "f1": 0.9854,
+      "onset_mae_ms": 0.1116,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 50,
+      "E_estimate": 50,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.18,
+      "shared_frac": 0.186,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 265,
+      "n_nvme": 2463,
+      "n_loads_fused": 1436,
+      "n_routed": 2463,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1181,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1181,
+      "decode_loads": 1282,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_022",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 22,
+    "pcie_detection": {
+      "n_pred": 2500,
+      "n_truth": 2574,
+      "tp": 2167,
+      "precision": 0.8668,
+      "recall": 0.8419,
+      "f1": 0.8542,
+      "onset_mae_ms": 0.1279,
+      "size_mape": 0.0728
+    },
+    "nvme_detection": {
+      "n_pred": 2500,
+      "n_truth": 2574,
+      "tp": 2499,
+      "precision": 0.9996,
+      "recall": 0.9709,
+      "f1": 0.985,
+      "onset_mae_ms": 0.114,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 51,
+      "E_estimate": 51,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.29,
+      "shared_frac": 0.182,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 268,
+      "n_nvme": 2500,
+      "n_loads_fused": 1475,
+      "n_routed": 2500,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1217,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1217,
+      "decode_loads": 1283,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_023",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 23,
+    "pcie_detection": {
+      "n_pred": 2494,
+      "n_truth": 2579,
+      "tp": 2155,
+      "precision": 0.8641,
+      "recall": 0.8356,
+      "f1": 0.8496,
+      "onset_mae_ms": 0.1231,
+      "size_mape": 0.0697
+    },
+    "nvme_detection": {
+      "n_pred": 2494,
+      "n_truth": 2579,
+      "tp": 2493,
+      "precision": 0.9996,
+      "recall": 0.9667,
+      "f1": 0.9829,
+      "onset_mae_ms": 0.1115,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 52,
+      "E_estimate": 52,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.13,
+      "shared_frac": 0.18,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 265,
+      "n_nvme": 2494,
+      "n_loads_fused": 1476,
+      "n_routed": 2494,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1221,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1221,
+      "decode_loads": 1273,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_024",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 24,
+    "pcie_detection": {
+      "n_pred": 2297,
+      "n_truth": 2384,
+      "tp": 1969,
+      "precision": 0.8572,
+      "recall": 0.8259,
+      "f1": 0.8413,
+      "onset_mae_ms": 0.1308,
+      "size_mape": 0.0773
+    },
+    "nvme_detection": {
+      "n_pred": 2297,
+      "n_truth": 2384,
+      "tp": 2297,
+      "precision": 1.0,
+      "recall": 0.9635,
+      "f1": 0.9814,
+      "onset_mae_ms": 0.1122,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 43,
+      "E_estimate": 43,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.17,
+      "shared_frac": 0.208,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 265,
+      "n_nvme": 2297,
+      "n_loads_fused": 1282,
+      "n_routed": 2297,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1027,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1027,
+      "decode_loads": 1270,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_025",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 25,
+    "pcie_detection": {
+      "n_pred": 2335,
+      "n_truth": 2409,
+      "tp": 2011,
+      "precision": 0.8612,
+      "recall": 0.8348,
+      "f1": 0.8478,
+      "onset_mae_ms": 0.1235,
+      "size_mape": 0.0698
+    },
+    "nvme_detection": {
+      "n_pred": 2335,
+      "n_truth": 2409,
+      "tp": 2335,
+      "precision": 1.0,
+      "recall": 0.9693,
+      "f1": 0.9844,
+      "onset_mae_ms": 0.1128,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 45,
+      "E_estimate": 45,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.12,
+      "shared_frac": 0.202,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 265,
+      "n_nvme": 2335,
+      "n_loads_fused": 1313,
+      "n_routed": 2335,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1058,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1058,
+      "decode_loads": 1277,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_026",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 26,
+    "pcie_detection": {
+      "n_pred": 1888,
+      "n_truth": 1953,
+      "tp": 1567,
+      "precision": 0.83,
+      "recall": 0.8024,
+      "f1": 0.8159,
+      "onset_mae_ms": 0.134,
+      "size_mape": 0.0717
+    },
+    "nvme_detection": {
+      "n_pred": 1888,
+      "n_truth": 1953,
+      "tp": 1888,
+      "precision": 1.0,
+      "recall": 0.9667,
+      "f1": 0.9831,
+      "onset_mae_ms": 0.1195,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 27,
+      "E_estimate": 27,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.25,
+      "shared_frac": 0.354,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 274,
+      "n_nvme": 1888,
+      "n_loads_fused": 774,
+      "n_routed": 1888,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 616,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 616,
+      "decode_loads": 1272,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_027",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 27,
+    "pcie_detection": {
+      "n_pred": 1994,
+      "n_truth": 2052,
+      "tp": 1668,
+      "precision": 0.8365,
+      "recall": 0.8129,
+      "f1": 0.8245,
+      "onset_mae_ms": 0.1251,
+      "size_mape": 0.0706
+    },
+    "nvme_detection": {
+      "n_pred": 1994,
+      "n_truth": 2052,
+      "tp": 1993,
+      "precision": 0.9995,
+      "recall": 0.9712,
+      "f1": 0.9852,
+      "onset_mae_ms": 0.1179,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 31,
+      "E_estimate": 31,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.22,
+      "shared_frac": 0.276,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 265,
+      "n_nvme": 1994,
+      "n_loads_fused": 967,
+      "n_routed": 1994,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 712,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 712,
+      "decode_loads": 1282,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_028",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 28,
+    "pcie_detection": {
+      "n_pred": 1916,
+      "n_truth": 1974,
+      "tp": 1597,
+      "precision": 0.8335,
+      "recall": 0.809,
+      "f1": 0.8211,
+      "onset_mae_ms": 0.1292,
+      "size_mape": 0.0685
+    },
+    "nvme_detection": {
+      "n_pred": 1916,
+      "n_truth": 1974,
+      "tp": 1915,
+      "precision": 0.9995,
+      "recall": 0.9701,
+      "f1": 0.9846,
+      "onset_mae_ms": 0.1215,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 27,
+      "E_estimate": 27,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.19,
+      "shared_frac": 0.34,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 273,
+      "n_nvme": 1916,
+      "n_loads_fused": 803,
+      "n_routed": 1916,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 635,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 635,
+      "decode_loads": 1281,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_029",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 29,
+    "pcie_detection": {
+      "n_pred": 2147,
+      "n_truth": 2215,
+      "tp": 1825,
+      "precision": 0.85,
+      "recall": 0.8239,
+      "f1": 0.8368,
+      "onset_mae_ms": 0.1347,
+      "size_mape": 0.07
+    },
+    "nvme_detection": {
+      "n_pred": 2147,
+      "n_truth": 2215,
+      "tp": 2145,
+      "precision": 0.9991,
+      "recall": 0.9684,
+      "f1": 0.9835,
+      "onset_mae_ms": 0.1169,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 36,
+      "E_estimate": 36,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.06,
+      "shared_frac": 0.237,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 265,
+      "n_nvme": 2147,
+      "n_loads_fused": 1123,
+      "n_routed": 2147,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 868,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 868,
+      "decode_loads": 1279,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_030",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 30,
+    "pcie_detection": {
+      "n_pred": 2496,
+      "n_truth": 2581,
+      "tp": 2168,
+      "precision": 0.8686,
+      "recall": 0.84,
+      "f1": 0.854,
+      "onset_mae_ms": 0.1252,
+      "size_mape": 0.0694
+    },
+    "nvme_detection": {
+      "n_pred": 2496,
+      "n_truth": 2581,
+      "tp": 2495,
+      "precision": 0.9996,
+      "recall": 0.9667,
+      "f1": 0.9829,
+      "onset_mae_ms": 0.1196,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 52,
+      "E_estimate": 52,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.25,
+      "shared_frac": 0.181,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 268,
+      "n_nvme": 2496,
+      "n_loads_fused": 1479,
+      "n_routed": 2496,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 1221,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 1221,
+      "decode_loads": 1275,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_031",
+    "model": "qwen",
+    "host_cap": 0,
+    "prompt_idx": 31,
+    "pcie_detection": {
+      "n_pred": 2245,
+      "n_truth": 2316,
+      "tp": 1919,
+      "precision": 0.8548,
+      "recall": 0.8286,
+      "f1": 0.8415,
+      "onset_mae_ms": 0.1281,
+      "size_mape": 0.0684
+    },
+    "nvme_detection": {
+      "n_pred": 2245,
+      "n_truth": 2316,
+      "tp": 2245,
+      "precision": 1.0,
+      "recall": 0.9693,
+      "f1": 0.9844,
+      "onset_mae_ms": 0.1128,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok",
+      "L": 24,
+      "E_lower_bound": 40,
+      "E_estimate": 40,
+      "k": 4,
+      "shared": true,
+      "size_ratio": 23.2,
+      "shared_frac": 0.22,
+      "regime": "2tier",
+      "dram_hit_fraction_est": 0.0,
+      "n_h2d": 265,
+      "n_nvme": 2245,
+      "n_loads_fused": 1219,
+      "n_routed": 2245,
+      "n_shared": 0,
+      "decoder": "period_pooled",
+      "decode_period": 5,
+      "phase_index": 964,
+      "E_source": "recall_free_ratio",
+      "prefill_loads": 964,
+      "decode_loads": 1281,
+      "assumption": "attacker knows 12 generated tokens from the query protocol",
+      "pooled_period": 5
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": true,
+      "L_exact": true,
+      "k": true,
+      "shared": true,
+      "E_lb_le_E": true,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": 0,
+      "k": 0
+    }
+  },
+  {
+    "id": "run_032",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 0,
+    "pcie_detection": {
+      "n_pred": 2467,
+      "n_truth": 2554,
+      "tp": 2230,
+      "precision": 0.9039,
+      "recall": 0.8731,
+      "f1": 0.8883,
+      "onset_mae_ms": 0.5112,
+      "size_mape": 1.6234
+    },
+    "nvme_detection": {
+      "n_pred": 1784,
+      "n_truth": 1795,
+      "tp": 1783,
+      "precision": 0.9994,
+      "recall": 0.9933,
+      "f1": 0.9964,
+      "onset_mae_ms": 0.1302,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.23,
+      "shared_frac": 0.473,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.2769,
+      "n_h2d": 2467,
+      "n_nvme": 1784,
+      "n_loads_fused": 2467,
+      "n_routed": 2467,
+      "n_shared": 0,
+      "Lk_product": 84,
+      "prefill_h2d": 1547,
+      "decode_h2d": 920,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_033",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 1,
+    "pcie_detection": {
+      "n_pred": 2445,
+      "n_truth": 2551,
+      "tp": 2216,
+      "precision": 0.9063,
+      "recall": 0.8687,
+      "f1": 0.8871,
+      "onset_mae_ms": 0.696,
+      "size_mape": 1.8851
+    },
+    "nvme_detection": {
+      "n_pred": 1795,
+      "n_truth": 1815,
+      "tp": 1795,
+      "precision": 1.0,
+      "recall": 0.989,
+      "f1": 0.9945,
+      "onset_mae_ms": 0.1356,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.46,
+      "shared_frac": 0.677,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.2658,
+      "n_h2d": 2445,
+      "n_nvme": 1795,
+      "n_loads_fused": 2445,
+      "n_routed": 2445,
+      "n_shared": 0,
+      "Lk_product": 80,
+      "prefill_h2d": 1561,
+      "decode_h2d": 884,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_034",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 2,
+    "pcie_detection": {
+      "n_pred": 2689,
+      "n_truth": 2777,
+      "tp": 2428,
+      "precision": 0.9029,
+      "recall": 0.8743,
+      "f1": 0.8884,
+      "onset_mae_ms": 0.7267,
+      "size_mape": 1.8369
+    },
+    "nvme_detection": {
+      "n_pred": 2003,
+      "n_truth": 2027,
+      "tp": 2003,
+      "precision": 1.0,
+      "recall": 0.9882,
+      "f1": 0.994,
+      "onset_mae_ms": 0.1352,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.55,
+      "shared_frac": 0.699,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.2551,
+      "n_h2d": 2689,
+      "n_nvme": 2003,
+      "n_loads_fused": 2689,
+      "n_routed": 2689,
+      "n_shared": 0,
+      "Lk_product": 81,
+      "prefill_h2d": 1803,
+      "decode_h2d": 886,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_035",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 3,
+    "pcie_detection": {
+      "n_pred": 2432,
+      "n_truth": 2452,
+      "tp": 2162,
+      "precision": 0.889,
+      "recall": 0.8817,
+      "f1": 0.8853,
+      "onset_mae_ms": 0.7124,
+      "size_mape": 1.7488
+    },
+    "nvme_detection": {
+      "n_pred": 1720,
+      "n_truth": 1734,
+      "tp": 1720,
+      "precision": 1.0,
+      "recall": 0.9919,
+      "f1": 0.9959,
+      "onset_mae_ms": 0.1366,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.76,
+      "shared_frac": 0.698,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.2928,
+      "n_h2d": 2432,
+      "n_nvme": 1720,
+      "n_loads_fused": 2432,
+      "n_routed": 2432,
+      "n_shared": 0,
+      "Lk_product": 107,
+      "prefill_h2d": 1259,
+      "decode_h2d": 1173,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_036",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 4,
+    "pcie_detection": {
+      "n_pred": 2580,
+      "n_truth": 2623,
+      "tp": 2299,
+      "precision": 0.8911,
+      "recall": 0.8765,
+      "f1": 0.8837,
+      "onset_mae_ms": 0.7178,
+      "size_mape": 1.8262
+    },
+    "nvme_detection": {
+      "n_pred": 1826,
+      "n_truth": 1846,
+      "tp": 1825,
+      "precision": 0.9995,
+      "recall": 0.9886,
+      "f1": 0.994,
+      "onset_mae_ms": 0.1361,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.58,
+      "shared_frac": 0.689,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.2922,
+      "n_h2d": 2580,
+      "n_nvme": 1826,
+      "n_loads_fused": 2580,
+      "n_routed": 2580,
+      "n_shared": 0,
+      "Lk_product": 79,
+      "prefill_h2d": 1714,
+      "decode_h2d": 866,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_037",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 5,
+    "pcie_detection": {
+      "n_pred": 2690,
+      "n_truth": 2706,
+      "tp": 2367,
+      "precision": 0.8799,
+      "recall": 0.8747,
+      "f1": 0.8773,
+      "onset_mae_ms": 0.6202,
+      "size_mape": 1.6986
+    },
+    "nvme_detection": {
+      "n_pred": 1928,
+      "n_truth": 1945,
+      "tp": 1928,
+      "precision": 1.0,
+      "recall": 0.9913,
+      "f1": 0.9956,
+      "onset_mae_ms": 0.1395,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.45,
+      "shared_frac": 0.577,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.2833,
+      "n_h2d": 2690,
+      "n_nvme": 1928,
+      "n_loads_fused": 2690,
+      "n_routed": 2690,
+      "n_shared": 0,
+      "Lk_product": 81,
+      "prefill_h2d": 1796,
+      "decode_h2d": 894,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_038",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 6,
+    "pcie_detection": {
+      "n_pred": 2626,
+      "n_truth": 2686,
+      "tp": 2344,
+      "precision": 0.8926,
+      "recall": 0.8727,
+      "f1": 0.8825,
+      "onset_mae_ms": 0.6829,
+      "size_mape": 1.7418
+    },
+    "nvme_detection": {
+      "n_pred": 1949,
+      "n_truth": 1969,
+      "tp": 1948,
+      "precision": 0.9995,
+      "recall": 0.9893,
+      "f1": 0.9944,
+      "onset_mae_ms": 0.1369,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.5,
+      "shared_frac": 0.659,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.2578,
+      "n_h2d": 2626,
+      "n_nvme": 1949,
+      "n_loads_fused": 2626,
+      "n_routed": 2626,
+      "n_shared": 0,
+      "Lk_product": 79,
+      "prefill_h2d": 1761,
+      "decode_h2d": 865,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_039",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 7,
+    "pcie_detection": {
+      "n_pred": 2570,
+      "n_truth": 2603,
+      "tp": 2263,
+      "precision": 0.8805,
+      "recall": 0.8694,
+      "f1": 0.8749,
+      "onset_mae_ms": 0.7592,
+      "size_mape": 1.9295
+    },
+    "nvme_detection": {
+      "n_pred": 1830,
+      "n_truth": 1850,
+      "tp": 1830,
+      "precision": 1.0,
+      "recall": 0.9892,
+      "f1": 0.9946,
+      "onset_mae_ms": 0.138,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.81,
+      "shared_frac": 0.705,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.2879,
+      "n_h2d": 2570,
+      "n_nvme": 1830,
+      "n_loads_fused": 2570,
+      "n_routed": 2570,
+      "n_shared": 0,
+      "Lk_product": 92,
+      "prefill_h2d": 1558,
+      "decode_h2d": 1012,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_040",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 8,
+    "pcie_detection": {
+      "n_pred": 2790,
+      "n_truth": 2770,
+      "tp": 2458,
+      "precision": 0.881,
+      "recall": 0.8874,
+      "f1": 0.8842,
+      "onset_mae_ms": 0.7082,
+      "size_mape": 1.7337
+    },
+    "nvme_detection": {
+      "n_pred": 2033,
+      "n_truth": 2058,
+      "tp": 2033,
+      "precision": 1.0,
+      "recall": 0.9879,
+      "f1": 0.9939,
+      "onset_mae_ms": 0.1307,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.58,
+      "shared_frac": 0.681,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.2713,
+      "n_h2d": 2790,
+      "n_nvme": 2033,
+      "n_loads_fused": 2790,
+      "n_routed": 2790,
+      "n_shared": 0,
+      "Lk_product": 160,
+      "prefill_h2d": 1030,
+      "decode_h2d": 1760,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_041",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 9,
+    "pcie_detection": {
+      "n_pred": 2687,
+      "n_truth": 2750,
+      "tp": 2419,
+      "precision": 0.9003,
+      "recall": 0.8796,
+      "f1": 0.8898,
+      "onset_mae_ms": 0.7361,
+      "size_mape": 1.8248
+    },
+    "nvme_detection": {
+      "n_pred": 2002,
+      "n_truth": 2036,
+      "tp": 2002,
+      "precision": 1.0,
+      "recall": 0.9833,
+      "f1": 0.9916,
+      "onset_mae_ms": 0.135,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.55,
+      "shared_frac": 0.723,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.2549,
+      "n_h2d": 2687,
+      "n_nvme": 2002,
+      "n_loads_fused": 2687,
+      "n_routed": 2687,
+      "n_shared": 0,
+      "Lk_product": 90,
+      "prefill_h2d": 1698,
+      "decode_h2d": 989,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_042",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 10,
+    "pcie_detection": {
+      "n_pred": 2644,
+      "n_truth": 2758,
+      "tp": 2370,
+      "precision": 0.8964,
+      "recall": 0.8593,
+      "f1": 0.8775,
+      "onset_mae_ms": 0.7135,
+      "size_mape": 1.8218
+    },
+    "nvme_detection": {
+      "n_pred": 1888,
+      "n_truth": 1912,
+      "tp": 1888,
+      "precision": 1.0,
+      "recall": 0.9874,
+      "f1": 0.9937,
+      "onset_mae_ms": 0.1327,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.56,
+      "shared_frac": 0.691,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.2859,
+      "n_h2d": 2644,
+      "n_nvme": 1888,
+      "n_loads_fused": 2644,
+      "n_routed": 2644,
+      "n_shared": 0,
+      "Lk_product": 211,
+      "prefill_h2d": 321,
+      "decode_h2d": 2323,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_043",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 11,
+    "pcie_detection": {
+      "n_pred": 2727,
+      "n_truth": 2758,
+      "tp": 2464,
+      "precision": 0.9036,
+      "recall": 0.8934,
+      "f1": 0.8985,
+      "onset_mae_ms": 0.7207,
+      "size_mape": 1.7642
+    },
+    "nvme_detection": {
+      "n_pred": 2006,
+      "n_truth": 2033,
+      "tp": 2005,
+      "precision": 0.9995,
+      "recall": 0.9862,
+      "f1": 0.9928,
+      "onset_mae_ms": 0.1336,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.5,
+      "shared_frac": 0.707,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.2644,
+      "n_h2d": 2727,
+      "n_nvme": 2006,
+      "n_loads_fused": 2727,
+      "n_routed": 2727,
+      "n_shared": 0,
+      "Lk_product": 91,
+      "prefill_h2d": 1728,
+      "decode_h2d": 999,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_044",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 12,
+    "pcie_detection": {
+      "n_pred": 2688,
+      "n_truth": 2770,
+      "tp": 2414,
+      "precision": 0.8981,
+      "recall": 0.8715,
+      "f1": 0.8846,
+      "onset_mae_ms": 0.7257,
+      "size_mape": 1.8282
+    },
+    "nvme_detection": {
+      "n_pred": 1983,
+      "n_truth": 2006,
+      "tp": 1982,
+      "precision": 0.9995,
+      "recall": 0.988,
+      "f1": 0.9937,
+      "onset_mae_ms": 0.1308,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.68,
+      "shared_frac": 0.722,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.2623,
+      "n_h2d": 2688,
+      "n_nvme": 1983,
+      "n_loads_fused": 2688,
+      "n_routed": 2688,
+      "n_shared": 0,
+      "Lk_product": 75,
+      "prefill_h2d": 1863,
+      "decode_h2d": 825,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_045",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 13,
+    "pcie_detection": {
+      "n_pred": 2563,
+      "n_truth": 2556,
+      "tp": 2264,
+      "precision": 0.8833,
+      "recall": 0.8858,
+      "f1": 0.8845,
+      "onset_mae_ms": 0.7047,
+      "size_mape": 1.7366
+    },
+    "nvme_detection": {
+      "n_pred": 1854,
+      "n_truth": 1874,
+      "tp": 1854,
+      "precision": 1.0,
+      "recall": 0.9893,
+      "f1": 0.9946,
+      "onset_mae_ms": 0.135,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.53,
+      "shared_frac": 0.689,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.2766,
+      "n_h2d": 2563,
+      "n_nvme": 1854,
+      "n_loads_fused": 2563,
+      "n_routed": 2563,
+      "n_shared": 0,
+      "Lk_product": 102,
+      "prefill_h2d": 1441,
+      "decode_h2d": 1122,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_046",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 14,
+    "pcie_detection": {
+      "n_pred": 2595,
+      "n_truth": 2783,
+      "tp": 2323,
+      "precision": 0.8952,
+      "recall": 0.8347,
+      "f1": 0.8639,
+      "onset_mae_ms": 0.7167,
+      "size_mape": 1.871
+    },
+    "nvme_detection": {
+      "n_pred": 1816,
+      "n_truth": 1832,
+      "tp": 1816,
+      "precision": 1.0,
+      "recall": 0.9913,
+      "f1": 0.9956,
+      "onset_mae_ms": 0.1297,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.61,
+      "shared_frac": 0.687,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.3002,
+      "n_h2d": 2595,
+      "n_nvme": 1816,
+      "n_loads_fused": 2595,
+      "n_routed": 2595,
+      "n_shared": 0,
+      "Lk_product": 126,
+      "prefill_h2d": 1205,
+      "decode_h2d": 1390,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_047",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 15,
+    "pcie_detection": {
+      "n_pred": 2613,
+      "n_truth": 2665,
+      "tp": 2347,
+      "precision": 0.8982,
+      "recall": 0.8807,
+      "f1": 0.8894,
+      "onset_mae_ms": 0.7486,
+      "size_mape": 1.9055
+    },
+    "nvme_detection": {
+      "n_pred": 1887,
+      "n_truth": 1906,
+      "tp": 1885,
+      "precision": 0.9989,
+      "recall": 0.989,
+      "f1": 0.9939,
+      "onset_mae_ms": 0.1313,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.64,
+      "shared_frac": 0.723,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.2778,
+      "n_h2d": 2613,
+      "n_nvme": 1887,
+      "n_loads_fused": 2613,
+      "n_routed": 2613,
+      "n_shared": 0,
+      "Lk_product": 79,
+      "prefill_h2d": 1741,
+      "decode_h2d": 872,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_048",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 16,
+    "pcie_detection": {
+      "n_pred": 2608,
+      "n_truth": 2685,
+      "tp": 2332,
+      "precision": 0.8942,
+      "recall": 0.8685,
+      "f1": 0.8812,
+      "onset_mae_ms": 0.7302,
+      "size_mape": 1.8342
+    },
+    "nvme_detection": {
+      "n_pred": 1857,
+      "n_truth": 1880,
+      "tp": 1857,
+      "precision": 1.0,
+      "recall": 0.9878,
+      "f1": 0.9938,
+      "onset_mae_ms": 0.1342,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.58,
+      "shared_frac": 0.702,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.288,
+      "n_h2d": 2608,
+      "n_nvme": 1857,
+      "n_loads_fused": 2608,
+      "n_routed": 2608,
+      "n_shared": 0,
+      "Lk_product": 91,
+      "prefill_h2d": 1606,
+      "decode_h2d": 1002,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_049",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 17,
+    "pcie_detection": {
+      "n_pred": 2436,
+      "n_truth": 2468,
+      "tp": 2135,
+      "precision": 0.8764,
+      "recall": 0.8651,
+      "f1": 0.8707,
+      "onset_mae_ms": 0.6881,
+      "size_mape": 1.8081
+    },
+    "nvme_detection": {
+      "n_pred": 1668,
+      "n_truth": 1684,
+      "tp": 1667,
+      "precision": 0.9994,
+      "recall": 0.9899,
+      "f1": 0.9946,
+      "onset_mae_ms": 0.1359,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.57,
+      "shared_frac": 0.654,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.3153,
+      "n_h2d": 2436,
+      "n_nvme": 1668,
+      "n_loads_fused": 2436,
+      "n_routed": 2436,
+      "n_shared": 0,
+      "Lk_product": 83,
+      "prefill_h2d": 1523,
+      "decode_h2d": 913,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_050",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 18,
+    "pcie_detection": {
+      "n_pred": 2489,
+      "n_truth": 2581,
+      "tp": 2240,
+      "precision": 0.9,
+      "recall": 0.8679,
+      "f1": 0.8836,
+      "onset_mae_ms": 0.7218,
+      "size_mape": 1.9077
+    },
+    "nvme_detection": {
+      "n_pred": 1807,
+      "n_truth": 1820,
+      "tp": 1807,
+      "precision": 1.0,
+      "recall": 0.9929,
+      "f1": 0.9964,
+      "onset_mae_ms": 0.1375,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.59,
+      "shared_frac": 0.7,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.274,
+      "n_h2d": 2489,
+      "n_nvme": 1807,
+      "n_loads_fused": 2489,
+      "n_routed": 2489,
+      "n_shared": 0,
+      "Lk_product": 91,
+      "prefill_h2d": 1483,
+      "decode_h2d": 1006,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_051",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 19,
+    "pcie_detection": {
+      "n_pred": 2506,
+      "n_truth": 2611,
+      "tp": 2275,
+      "precision": 0.9078,
+      "recall": 0.8713,
+      "f1": 0.8892,
+      "onset_mae_ms": 0.7408,
+      "size_mape": 1.8788
+    },
+    "nvme_detection": {
+      "n_pred": 1851,
+      "n_truth": 1870,
+      "tp": 1851,
+      "precision": 1.0,
+      "recall": 0.9898,
+      "f1": 0.9949,
+      "onset_mae_ms": 0.132,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.55,
+      "shared_frac": 0.73,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.2614,
+      "n_h2d": 2506,
+      "n_nvme": 1851,
+      "n_loads_fused": 2506,
+      "n_routed": 2506,
+      "n_shared": 0,
+      "Lk_product": 160,
+      "prefill_h2d": 743,
+      "decode_h2d": 1763,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_052",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 20,
+    "pcie_detection": {
+      "n_pred": 2488,
+      "n_truth": 2551,
+      "tp": 2209,
+      "precision": 0.8879,
+      "recall": 0.8659,
+      "f1": 0.8768,
+      "onset_mae_ms": 0.7147,
+      "size_mape": 1.8385
+    },
+    "nvme_detection": {
+      "n_pred": 1725,
+      "n_truth": 1741,
+      "tp": 1724,
+      "precision": 0.9994,
+      "recall": 0.9902,
+      "f1": 0.9948,
+      "onset_mae_ms": 0.1359,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.72,
+      "shared_frac": 0.686,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.3067,
+      "n_h2d": 2488,
+      "n_nvme": 1725,
+      "n_loads_fused": 2488,
+      "n_routed": 2488,
+      "n_shared": 0,
+      "Lk_product": 98,
+      "prefill_h2d": 1411,
+      "decode_h2d": 1077,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_053",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 21,
+    "pcie_detection": {
+      "n_pred": 2437,
+      "n_truth": 2534,
+      "tp": 2153,
+      "precision": 0.8835,
+      "recall": 0.8496,
+      "f1": 0.8662,
+      "onset_mae_ms": 0.6983,
+      "size_mape": 1.871
+    },
+    "nvme_detection": {
+      "n_pred": 1678,
+      "n_truth": 1694,
+      "tp": 1676,
+      "precision": 0.9988,
+      "recall": 0.9894,
+      "f1": 0.9941,
+      "onset_mae_ms": 0.1365,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.63,
+      "shared_frac": 0.648,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.3114,
+      "n_h2d": 2437,
+      "n_nvme": 1678,
+      "n_loads_fused": 2437,
+      "n_routed": 2437,
+      "n_shared": 0,
+      "Lk_product": 77,
+      "prefill_h2d": 1591,
+      "decode_h2d": 846,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_054",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 22,
+    "pcie_detection": {
+      "n_pred": 2514,
+      "n_truth": 2574,
+      "tp": 2230,
+      "precision": 0.887,
+      "recall": 0.8664,
+      "f1": 0.8766,
+      "onset_mae_ms": 0.6448,
+      "size_mape": 1.801
+    },
+    "nvme_detection": {
+      "n_pred": 1763,
+      "n_truth": 1787,
+      "tp": 1762,
+      "precision": 0.9994,
+      "recall": 0.986,
+      "f1": 0.9927,
+      "onset_mae_ms": 0.1368,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.46,
+      "shared_frac": 0.593,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.2987,
+      "n_h2d": 2514,
+      "n_nvme": 1763,
+      "n_loads_fused": 2514,
+      "n_routed": 2514,
+      "n_shared": 0,
+      "Lk_product": 132,
+      "prefill_h2d": 1061,
+      "decode_h2d": 1453,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_055",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 23,
+    "pcie_detection": {
+      "n_pred": 2571,
+      "n_truth": 2579,
+      "tp": 2276,
+      "precision": 0.8853,
+      "recall": 0.8825,
+      "f1": 0.8839,
+      "onset_mae_ms": 0.7554,
+      "size_mape": 1.8412
+    },
+    "nvme_detection": {
+      "n_pred": 1862,
+      "n_truth": 1886,
+      "tp": 1861,
+      "precision": 0.9995,
+      "recall": 0.9867,
+      "f1": 0.9931,
+      "onset_mae_ms": 0.1308,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.65,
+      "shared_frac": 0.718,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.2758,
+      "n_h2d": 2571,
+      "n_nvme": 1862,
+      "n_loads_fused": 2571,
+      "n_routed": 2571,
+      "n_shared": 0,
+      "Lk_product": 159,
+      "prefill_h2d": 819,
+      "decode_h2d": 1752,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_056",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 24,
+    "pcie_detection": {
+      "n_pred": 2280,
+      "n_truth": 2384,
+      "tp": 2038,
+      "precision": 0.8939,
+      "recall": 0.8549,
+      "f1": 0.8739,
+      "onset_mae_ms": 0.7472,
+      "size_mape": 1.962
+    },
+    "nvme_detection": {
+      "n_pred": 1576,
+      "n_truth": 1594,
+      "tp": 1576,
+      "precision": 1.0,
+      "recall": 0.9887,
+      "f1": 0.9943,
+      "onset_mae_ms": 0.1358,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.79,
+      "shared_frac": 0.729,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.3088,
+      "n_h2d": 2280,
+      "n_nvme": 1576,
+      "n_loads_fused": 2280,
+      "n_routed": 2280,
+      "n_shared": 0,
+      "Lk_product": 92,
+      "prefill_h2d": 1264,
+      "decode_h2d": 1016,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_057",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 25,
+    "pcie_detection": {
+      "n_pred": 2340,
+      "n_truth": 2409,
+      "tp": 2086,
+      "precision": 0.8915,
+      "recall": 0.8659,
+      "f1": 0.8785,
+      "onset_mae_ms": 0.727,
+      "size_mape": 1.9185
+    },
+    "nvme_detection": {
+      "n_pred": 1651,
+      "n_truth": 1664,
+      "tp": 1650,
+      "precision": 0.9994,
+      "recall": 0.9916,
+      "f1": 0.9955,
+      "onset_mae_ms": 0.1377,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.57,
+      "shared_frac": 0.69,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.2944,
+      "n_h2d": 2340,
+      "n_nvme": 1651,
+      "n_loads_fused": 2340,
+      "n_routed": 2340,
+      "n_shared": 0,
+      "Lk_product": 96,
+      "prefill_h2d": 1286,
+      "decode_h2d": 1054,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_058",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 26,
+    "pcie_detection": {
+      "n_pred": 1855,
+      "n_truth": 1953,
+      "tp": 1627,
+      "precision": 0.8771,
+      "recall": 0.8331,
+      "f1": 0.8545,
+      "onset_mae_ms": 0.6498,
+      "size_mape": 1.9373
+    },
+    "nvme_detection": {
+      "n_pred": 1196,
+      "n_truth": 1205,
+      "tp": 1195,
+      "precision": 0.9992,
+      "recall": 0.9917,
+      "f1": 0.9954,
+      "onset_mae_ms": 0.1541,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.67,
+      "shared_frac": 0.628,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.3553,
+      "n_h2d": 1855,
+      "n_nvme": 1196,
+      "n_loads_fused": 1855,
+      "n_routed": 1855,
+      "n_shared": 0,
+      "Lk_product": 104,
+      "prefill_h2d": 710,
+      "decode_h2d": 1145,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_059",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 27,
+    "pcie_detection": {
+      "n_pred": 1900,
+      "n_truth": 2052,
+      "tp": 1711,
+      "precision": 0.9005,
+      "recall": 0.8338,
+      "f1": 0.8659,
+      "onset_mae_ms": 0.6695,
+      "size_mape": 1.9743
+    },
+    "nvme_detection": {
+      "n_pred": 1240,
+      "n_truth": 1250,
+      "tp": 1239,
+      "precision": 0.9992,
+      "recall": 0.9912,
+      "f1": 0.9952,
+      "onset_mae_ms": 0.1394,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.59,
+      "shared_frac": 0.664,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.3474,
+      "n_h2d": 1900,
+      "n_nvme": 1240,
+      "n_loads_fused": 1900,
+      "n_routed": 1900,
+      "n_shared": 0,
+      "Lk_product": 93,
+      "prefill_h2d": 877,
+      "decode_h2d": 1023,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_060",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 28,
+    "pcie_detection": {
+      "n_pred": 1913,
+      "n_truth": 1974,
+      "tp": 1671,
+      "precision": 0.8735,
+      "recall": 0.8465,
+      "f1": 0.8598,
+      "onset_mae_ms": 0.7158,
+      "size_mape": 1.9652
+    },
+    "nvme_detection": {
+      "n_pred": 1235,
+      "n_truth": 1253,
+      "tp": 1234,
+      "precision": 0.9992,
+      "recall": 0.9848,
+      "f1": 0.992,
+      "onset_mae_ms": 0.1422,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.81,
+      "shared_frac": 0.651,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.3544,
+      "n_h2d": 1913,
+      "n_nvme": 1235,
+      "n_loads_fused": 1913,
+      "n_routed": 1913,
+      "n_shared": 0,
+      "Lk_product": 85,
+      "prefill_h2d": 983,
+      "decode_h2d": 930,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_061",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 29,
+    "pcie_detection": {
+      "n_pred": 2032,
+      "n_truth": 2215,
+      "tp": 1827,
+      "precision": 0.8991,
+      "recall": 0.8248,
+      "f1": 0.8604,
+      "onset_mae_ms": 0.708,
+      "size_mape": 2.004
+    },
+    "nvme_detection": {
+      "n_pred": 1345,
+      "n_truth": 1354,
+      "tp": 1345,
+      "precision": 1.0,
+      "recall": 0.9934,
+      "f1": 0.9967,
+      "onset_mae_ms": 0.1431,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.77,
+      "shared_frac": 0.681,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.3381,
+      "n_h2d": 2032,
+      "n_nvme": 1345,
+      "n_loads_fused": 2032,
+      "n_routed": 2032,
+      "n_shared": 0,
+      "Lk_product": 132,
+      "prefill_h2d": 576,
+      "decode_h2d": 1456,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_062",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 30,
+    "pcie_detection": {
+      "n_pred": 2491,
+      "n_truth": 2581,
+      "tp": 2254,
+      "precision": 0.9049,
+      "recall": 0.8733,
+      "f1": 0.8888,
+      "onset_mae_ms": 0.7171,
+      "size_mape": 1.8405
+    },
+    "nvme_detection": {
+      "n_pred": 1823,
+      "n_truth": 1834,
+      "tp": 1823,
+      "precision": 1.0,
+      "recall": 0.994,
+      "f1": 0.997,
+      "onset_mae_ms": 0.1345,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.52,
+      "shared_frac": 0.7,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.2682,
+      "n_h2d": 2491,
+      "n_nvme": 1823,
+      "n_loads_fused": 2491,
+      "n_routed": 2491,
+      "n_shared": 0,
+      "Lk_product": 100,
+      "prefill_h2d": 1394,
+      "decode_h2d": 1097,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  },
+  {
+    "id": "run_063",
+    "model": "qwen",
+    "host_cap": 24,
+    "prompt_idx": 31,
+    "pcie_detection": {
+      "n_pred": 2200,
+      "n_truth": 2316,
+      "tp": 1909,
+      "precision": 0.8677,
+      "recall": 0.8243,
+      "f1": 0.8454,
+      "onset_mae_ms": 0.7147,
+      "size_mape": 2.0265
+    },
+    "nvme_detection": {
+      "n_pred": 1515,
+      "n_truth": 1536,
+      "tp": 1515,
+      "precision": 1.0,
+      "recall": 0.9863,
+      "f1": 0.9931,
+      "onset_mae_ms": 0.1387,
+      "size_mape": null
+    },
+    "architecture": {
+      "status": "ok_3tier_counts",
+      "L": null,
+      "E_lower_bound": null,
+      "E_estimate": null,
+      "k": null,
+      "shared": false,
+      "size_ratio": 2.69,
+      "shared_frac": 0.654,
+      "regime": "3tier",
+      "dram_hit_fraction_est": 0.3114,
+      "n_h2d": 2200,
+      "n_nvme": 1515,
+      "n_loads_fused": 2200,
+      "n_routed": 2200,
+      "n_shared": 0,
+      "Lk_product": 72,
+      "prefill_h2d": 1409,
+      "decode_h2d": 791,
+      "decoder": "3tier_cache_immune",
+      "decode_period": null,
+      "assumption": "3-tier steady state: decode-H2D/(T-1)=L*k is cache-immune; L/E/k separate only with a cold-start (2-tier) observation of L (attacker knows T=12 from the query protocol)"
+    },
+    "truth": {
+      "L": 24,
+      "E": 60,
+      "k": 4,
+      "shared": true
+    },
+    "L_compare_target": 24,
+    "arch_ok": {
+      "L_near": false,
+      "L_exact": false,
+      "k": false,
+      "shared": false,
+      "E_lb_le_E": false,
+      "E_lb_eq_E": false,
+      "regime": true
+    },
+    "arch_abs_error": {
+      "L": null,
+      "k": null
+    }
+  }
+]

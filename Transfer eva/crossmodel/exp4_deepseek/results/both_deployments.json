@@ -1,0 +1,557 @@
+{
+  "model": "deepseek",
+  "truth": {
+    "L": 27,
+    "L_moe": 26,
+    "E": 64,
+    "k": 6,
+    "shared": true
+  },
+  "L_compare_target": 26,
+  "deployments": {
+    "2tier_ssd_gpu": {
+      "host_cap": 0,
+      "regime": "2tier",
+      "L": 26,
+      "k": 6,
+      "shared": true,
+      "E_lb": 55,
+      "size_ratio": 2.0,
+      "per_prompt": [
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 55,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 55,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 64,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 50,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 59,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 59,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 61,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 57,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 64,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 61,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 62,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 63,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 62,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 56,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 64,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 60,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 60,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 51,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 56,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 57,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 52,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 55,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 54,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 57,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 50,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 51,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 29,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 36,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 34,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 47,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 58,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "2tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 48,
+          "size_ratio": 2.0
+        }
+      ],
+      "regime_ok": true,
+      "L_ok": true,
+      "k_ok": true,
+      "shared_ok": true
+    },
+    "3tier_ssd_dram_gpu": {
+      "host_cap": 16,
+      "regime": "3tier",
+      "L": 26,
+      "k": 6,
+      "shared": true,
+      "E_lb": 55,
+      "size_ratio": 2.0,
+      "per_prompt": [
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 55,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 55,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 64,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 50,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 59,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 59,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 61,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 57,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 64,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 61,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 62,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 63,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 62,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 56,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 64,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 60,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 60,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 51,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 56,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 57,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 52,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 55,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 54,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 57,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 50,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 51,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 29,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 36,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 34,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 47,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 58,
+          "size_ratio": 2.0
+        },
+        {
+          "regime": "3tier",
+          "L": 26,
+          "k": 6,
+          "shared": true,
+          "E_lb": 48,
+          "size_ratio": 2.0
+        }
+      ],
+      "regime_ok": true,
+      "L_ok": true,
+      "k_ok": true,
+      "shared_ok": true
+    }
+  },
+  "cross_deployment_consistent_Lk_shared": true,
+  "regime_split_ok": true
+}

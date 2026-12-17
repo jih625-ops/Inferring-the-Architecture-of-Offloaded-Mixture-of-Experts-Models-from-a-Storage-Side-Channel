@@ -1,0 +1,1175 @@
+[04:32:15] ==================== mixtral ====================
+[04:32:15] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/capture.py --model mixtral --prompts 32 --pcie-period-us 50 --nvme-period-us 50
+Building mixtral runtime...
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_000: host_cap=0, prompt=0, tokens=12
+  captured pcie=247801, nvme=105013; oracle H2D=933, NVMe=933
+run_001: host_cap=0, prompt=1, tokens=12
+  captured pcie=243780, nvme=102534; oracle H2D=932, NVMe=932
+run_002: host_cap=0, prompt=2, tokens=12
+  captured pcie=243254, nvme=102385; oracle H2D=929, NVMe=929
+run_003: host_cap=0, prompt=3, tokens=12
+  captured pcie=244050, nvme=102020; oracle H2D=927, NVMe=927
+run_004: host_cap=0, prompt=4, tokens=12
+  captured pcie=242978, nvme=102041; oracle H2D=930, NVMe=930
+run_005: host_cap=0, prompt=5, tokens=12
+  captured pcie=245022, nvme=102574; oracle H2D=942, NVMe=942
+run_006: host_cap=0, prompt=6, tokens=12
+  captured pcie=242925, nvme=101495; oracle H2D=934, NVMe=934
+run_007: host_cap=0, prompt=7, tokens=12
+  captured pcie=242018, nvme=101591; oracle H2D=926, NVMe=926
+run_008: host_cap=0, prompt=8, tokens=12
+  captured pcie=243121, nvme=101848; oracle H2D=933, NVMe=933
+run_009: host_cap=0, prompt=9, tokens=12
+  captured pcie=244222, nvme=102038; oracle H2D=942, NVMe=942
+run_010: host_cap=0, prompt=10, tokens=12
+  captured pcie=243091, nvme=101749; oracle H2D=935, NVMe=935
+run_011: host_cap=0, prompt=11, tokens=12
+  captured pcie=243533, nvme=101850; oracle H2D=938, NVMe=938
+run_012: host_cap=0, prompt=12, tokens=12
+  captured pcie=245198, nvme=102914; oracle H2D=937, NVMe=937
+run_013: host_cap=0, prompt=13, tokens=12
+  captured pcie=244321, nvme=102414; oracle H2D=937, NVMe=937
+run_014: host_cap=0, prompt=14, tokens=12
+  captured pcie=243947, nvme=102554; oracle H2D=930, NVMe=930
+run_015: host_cap=0, prompt=15, tokens=12
+  captured pcie=245377, nvme=102781; oracle H2D=943, NVMe=943
+run_016: host_cap=0, prompt=16, tokens=12
+  captured pcie=243478, nvme=102050; oracle H2D=935, NVMe=935
+run_017: host_cap=0, prompt=17, tokens=12
+  captured pcie=242831, nvme=101822; oracle H2D=935, NVMe=935
+run_018: host_cap=0, prompt=18, tokens=12
+  captured pcie=244086, nvme=102166; oracle H2D=941, NVMe=941
+run_019: host_cap=0, prompt=19, tokens=12
+  captured pcie=241877, nvme=101545; oracle H2D=928, NVMe=928
+run_020: host_cap=0, prompt=20, tokens=12
+  captured pcie=243466, nvme=100701; oracle H2D=937, NVMe=937
+run_021: host_cap=0, prompt=21, tokens=12
+  captured pcie=243951, nvme=102249; oracle H2D=939, NVMe=939
+run_022: host_cap=0, prompt=22, tokens=12
+  captured pcie=244897, nvme=102669; oracle H2D=942, NVMe=942
+run_023: host_cap=0, prompt=23, tokens=12
+  captured pcie=243194, nvme=101826; oracle H2D=936, NVMe=936
+run_024: host_cap=0, prompt=24, tokens=12
+  captured pcie=244194, nvme=102778; oracle H2D=931, NVMe=931
+run_025: host_cap=0, prompt=25, tokens=12
+  captured pcie=246454, nvme=103143; oracle H2D=947, NVMe=947
+run_026: host_cap=0, prompt=26, tokens=12
+  captured pcie=241080, nvme=101053; oracle H2D=927, NVMe=927
+run_027: host_cap=0, prompt=27, tokens=12
+  captured pcie=239352, nvme=100434; oracle H2D=921, NVMe=921
+run_028: host_cap=0, prompt=28, tokens=12
+  captured pcie=237635, nvme=99801; oracle H2D=910, NVMe=910
+run_029: host_cap=0, prompt=29, tokens=12
+  captured pcie=242106, nvme=101496; oracle H2D=930, NVMe=930
+run_030: host_cap=0, prompt=30, tokens=12
+  captured pcie=242465, nvme=101590; oracle H2D=933, NVMe=933
+run_031: host_cap=0, prompt=31, tokens=12
+  captured pcie=241099, nvme=101310; oracle H2D=922, NVMe=922
+run_032: host_cap=4, prompt=0, tokens=12
+  captured pcie=250592, nvme=134195; oracle H2D=933, NVMe=554
+run_033: host_cap=4, prompt=1, tokens=12
+  captured pcie=229858, nvme=120125; oracle H2D=932, NVMe=563
+run_034: host_cap=4, prompt=2, tokens=12
+  captured pcie=227055, nvme=119806; oracle H2D=929, NVMe=545
+run_035: host_cap=4, prompt=3, tokens=12
+  captured pcie=227002, nvme=119964; oracle H2D=927, NVMe=542
+run_036: host_cap=4, prompt=4, tokens=12
+  captured pcie=233244, nvme=122229; oracle H2D=930, NVMe=563
+run_037: host_cap=4, prompt=5, tokens=12
+  captured pcie=222237, nvme=119821; oracle H2D=942, NVMe=504
+run_038: host_cap=4, prompt=6, tokens=12
+  captured pcie=232693, nvme=120600; oracle H2D=934, NVMe=579
+run_039: host_cap=4, prompt=7, tokens=12
+  captured pcie=232998, nvme=120774; oracle H2D=926, NVMe=584
+run_040: host_cap=4, prompt=8, tokens=12
+  captured pcie=233104, nvme=121212; oracle H2D=933, NVMe=579
+run_041: host_cap=4, prompt=9, tokens=12
+  captured pcie=232798, nvme=120939; oracle H2D=942, NVMe=576
+run_042: host_cap=4, prompt=10, tokens=12
+  captured pcie=230662, nvme=120422; oracle H2D=935, NVMe=565
+run_043: host_cap=4, prompt=11, tokens=12
+  captured pcie=235030, nvme=121470; oracle H2D=938, NVMe=591
+run_044: host_cap=4, prompt=12, tokens=12
+  captured pcie=230853, nvme=121270; oracle H2D=937, NVMe=558
+run_045: host_cap=4, prompt=13, tokens=12
+  captured pcie=236545, nvme=121503; oracle H2D=937, NVMe=603
+run_046: host_cap=4, prompt=14, tokens=12
+  captured pcie=228957, nvme=121203; oracle H2D=930, NVMe=543
+run_047: host_cap=4, prompt=15, tokens=12
+  captured pcie=236154, nvme=123186; oracle H2D=943, NVMe=581
+run_048: host_cap=4, prompt=16, tokens=12
+  captured pcie=229909, nvme=121823; oracle H2D=935, NVMe=548
+run_049: host_cap=4, prompt=17, tokens=12
+  captured pcie=226939, nvme=120145; oracle H2D=935, NVMe=541
+run_050: host_cap=4, prompt=18, tokens=12
+  captured pcie=224870, nvme=120039; oracle H2D=941, NVMe=524
+run_051: host_cap=4, prompt=19, tokens=12
+  captured pcie=235445, nvme=120916; oracle H2D=928, NVMe=601
+run_052: host_cap=4, prompt=20, tokens=12
+  captured pcie=226769, nvme=121070; oracle H2D=937, NVMe=529
+run_053: host_cap=4, prompt=21, tokens=12
+  captured pcie=227877, nvme=121012; oracle H2D=939, NVMe=541
+run_054: host_cap=4, prompt=22, tokens=12
+  captured pcie=231372, nvme=121060; oracle H2D=942, NVMe=567
+run_055: host_cap=4, prompt=23, tokens=12
+  captured pcie=225978, nvme=120531; oracle H2D=936, NVMe=528
+run_056: host_cap=4, prompt=24, tokens=12
+  captured pcie=227792, nvme=120090; oracle H2D=931, NVMe=545
+run_057: host_cap=4, prompt=25, tokens=12
+  captured pcie=197834, nvme=118012; oracle H2D=947, NVMe=335
+run_058: host_cap=4, prompt=26, tokens=12
+  captured pcie=229844, nvme=119388; oracle H2D=927, NVMe=576
+run_059: host_cap=4, prompt=27, tokens=12
+  captured pcie=225518, nvme=119214; oracle H2D=921, NVMe=537
+run_060: host_cap=4, prompt=28, tokens=12
+  captured pcie=227200, nvme=118976; oracle H2D=910, NVMe=555
+run_061: host_cap=4, prompt=29, tokens=12
+  captured pcie=225298, nvme=119984; oracle H2D=930, NVMe=523
+run_062: host_cap=4, prompt=30, tokens=12
+  captured pcie=231091, nvme=120804; oracle H2D=933, NVMe=561
+run_063: host_cap=4, prompt=31, tokens=12
+  captured pcie=231259, nvme=120758; oracle H2D=922, NVMe=565
+[05:02:12] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/analyze.py infer --model mixtral
+run_000: ok H2D=933 NVMe=936 regime=2tier shared=False(1.02x) L=32 E_lb=8 k=2
+run_001: ok H2D=932 NVMe=941 regime=2tier shared=False(1.03x) L=32 E_lb=8 k=2
+run_002: ok H2D=929 NVMe=938 regime=2tier shared=False(1.03x) L=31 E_lb=8 k=2
+run_003: ok H2D=927 NVMe=939 regime=2tier shared=False(1.11x) L=31 E_lb=8 k=2
+run_004: ok H2D=929 NVMe=938 regime=2tier shared=False(1.03x) L=31 E_lb=8 k=2
+run_005: ok H2D=942 NVMe=946 regime=2tier shared=False(1.03x) L=32 E_lb=8 k=2
+run_006: ok H2D=934 NVMe=936 regime=2tier shared=False(1.03x) L=32 E_lb=8 k=2
+run_007: ok H2D=926 NVMe=932 regime=2tier shared=False(1.03x) L=31 E_lb=8 k=2
+run_008: ok H2D=933 NVMe=938 regime=2tier shared=False(1.03x) L=32 E_lb=8 k=2
+run_009: ok H2D=942 NVMe=948 regime=2tier shared=False(1.02x) L=32 E_lb=8 k=2
+run_010: ok H2D=935 NVMe=946 regime=2tier shared=False(1.03x) L=32 E_lb=8 k=2
+run_011: ok H2D=938 NVMe=940 regime=2tier shared=False(1.03x) L=32 E_lb=8 k=2
+run_012: ok H2D=937 NVMe=944 regime=2tier shared=False(1.62x) L=32 E_lb=8 k=2
+run_013: ok H2D=937 NVMe=949 regime=2tier shared=False(1.1x) L=32 E_lb=8 k=2
+run_014: ok H2D=930 NVMe=936 regime=2tier shared=False(1.02x) L=31 E_lb=8 k=2
+run_015: ok H2D=943 NVMe=951 regime=2tier shared=False(1.11x) L=32 E_lb=8 k=2
+run_016: ok H2D=935 NVMe=939 regime=2tier shared=False(1.02x) L=32 E_lb=8 k=2
+run_017: ok H2D=935 NVMe=939 regime=2tier shared=False(1.03x) L=32 E_lb=8 k=2
+run_018: ok H2D=941 NVMe=948 regime=2tier shared=False(1.03x) L=32 E_lb=8 k=2
+run_019: ok H2D=928 NVMe=938 regime=2tier shared=False(1.03x) L=31 E_lb=8 k=2
+run_020: ok H2D=937 NVMe=947 regime=2tier shared=False(1.03x) L=32 E_lb=8 k=2
+run_021: ok H2D=939 NVMe=941 regime=2tier shared=False(1.03x) L=32 E_lb=8 k=2
+run_022: ok H2D=942 NVMe=945 regime=2tier shared=False(1.02x) L=32 E_lb=8 k=2
+run_023: ok H2D=936 NVMe=938 regime=2tier shared=False(1.03x) L=32 E_lb=8 k=2
+run_024: ok H2D=931 NVMe=937 regime=2tier shared=False(1.13x) L=32 E_lb=8 k=2
+run_025: ok H2D=947 NVMe=953 regime=2tier shared=False(1.11x) L=32 E_lb=8 k=2
+run_026: ok H2D=927 NVMe=936 regime=2tier shared=False(1.03x) L=31 E_lb=8 k=2
+run_027: ok H2D=921 NVMe=928 regime=2tier shared=False(1.03x) L=31 E_lb=8 k=2
+run_028: ok H2D=910 NVMe=915 regime=2tier shared=False(1.03x) L=32 E_lb=7 k=2
+run_029: ok H2D=930 NVMe=937 regime=2tier shared=False(1.03x) L=31 E_lb=8 k=2
+run_030: ok H2D=933 NVMe=942 regime=2tier shared=False(1.03x) L=32 E_lb=8 k=2
+run_031: ok H2D=922 NVMe=926 regime=2tier shared=False(1.02x) L=31 E_lb=8 k=2
+run_032: ok H2D=933 NVMe=263 regime=3tier shared=False(1.2x) L=32 E_lb=8 k=2
+run_033: ok H2D=935 NVMe=312 regime=3tier shared=False(6.33x) L=32 E_lb=8 k=2
+run_034: ok H2D=930 NVMe=295 regime=3tier shared=False(1.19x) L=31 E_lb=8 k=2
+run_035: ok H2D=927 NVMe=264 regime=3tier shared=False(1.19x) L=31 E_lb=8 k=2
+run_036: ok H2D=932 NVMe=304 regime=3tier shared=False(1.19x) L=32 E_lb=8 k=2
+run_037: ok H2D=947 NVMe=258 regime=3tier shared=False(4.41x) L=32 E_lb=8 k=2
+run_038: ok H2D=936 NVMe=305 regime=3tier shared=False(1.19x) L=32 E_lb=8 k=2
+run_039: ok H2D=926 NVMe=317 regime=3tier shared=False(1.19x) L=31 E_lb=8 k=2
+run_040: ok H2D=936 NVMe=298 regime=3tier shared=False(6.76x) L=32 E_lb=8 k=2
+run_041: ok H2D=943 NVMe=264 regime=3tier shared=False(1.19x) L=32 E_lb=8 k=2
+run_042: ok H2D=935 NVMe=272 regime=3tier shared=False(1.19x) L=32 E_lb=8 k=2
+run_043: ok H2D=938 NVMe=270 regime=3tier shared=False(1.19x) L=32 E_lb=8 k=2
+run_044: ok H2D=939 NVMe=271 regime=3tier shared=False(1.19x) L=32 E_lb=8 k=2
+run_045: ok H2D=940 NVMe=263 regime=3tier shared=False(1.19x) L=32 E_lb=8 k=2
+run_046: ok H2D=935 NVMe=268 regime=3tier shared=False(3.51x) L=32 E_lb=8 k=2
+run_047: ok H2D=948 NVMe=263 regime=3tier shared=False(4.54x) L=32 E_lb=8 k=2
+run_048: ok H2D=940 NVMe=262 regime=3tier shared=False(3.93x) L=8 E_lb=33 k=8
+run_049: ok H2D=935 NVMe=260 regime=3tier shared=False(1.2x) L=32 E_lb=8 k=2
+run_050: ok H2D=941 NVMe=329 regime=3tier shared=False(1.19x) L=32 E_lb=8 k=2
+run_051: ok H2D=929 NVMe=328 regime=3tier shared=False(1.2x) L=31 E_lb=8 k=2
+run_052: ok H2D=937 NVMe=260 regime=3tier shared=False(1.18x) L=32 E_lb=8 k=2
+run_053: ok H2D=938 NVMe=328 regime=3tier shared=False(1.19x) L=32 E_lb=8 k=2
+run_054: ok H2D=943 NVMe=330 regime=3tier shared=False(1.18x) L=32 E_lb=8 k=2
+run_055: ok H2D=937 NVMe=260 regime=3tier shared=False(1.18x) L=32 E_lb=8 k=2
+run_056: ok H2D=934 NVMe=258 regime=3tier shared=False(1.18x) L=32 E_lb=8 k=2
+run_057: ok H2D=948 NVMe=300 regime=3tier shared=False(1.19x) L=33 E_lb=8 k=2
+run_058: ok H2D=927 NVMe=367 regime=3tier shared=False(1.19x) L=31 E_lb=8 k=2
+run_059: ok H2D=922 NVMe=281 regime=3tier shared=False(1.19x) L=31 E_lb=8 k=2
+run_060: ok H2D=914 NVMe=275 regime=3tier shared=False(1.18x) L=32 E_lb=7 k=2
+run_061: ok H2D=931 NVMe=268 regime=3tier shared=False(1.18x) L=32 E_lb=8 k=2
+run_062: ok H2D=935 NVMe=274 regime=3tier shared=False(1.19x) L=32 E_lb=8 k=2
+run_063: ok H2D=921 NVMe=275 regime=3tier shared=False(1.19x) L=31 E_lb=8 k=2
+Saved /home/jih625/桌面/Transfer eva/probe_e2e/exp1_mixtral/probe_predictions.json
+[05:02:15] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/analyze.py score --model mixtral
+run_000 cap=0: H2D F1=1.000 NVMe F1=0.998 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_001 cap=0: H2D F1=1.000 NVMe F1=0.995 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_002 cap=0: H2D F1=1.000 NVMe F1=0.995 | L/k/E_lb=31/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_003 cap=0: H2D F1=1.000 NVMe F1=0.994 | L/k/E_lb=31/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_004 cap=0: H2D F1=1.000 NVMe F1=0.996 | L/k/E_lb=31/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_005 cap=0: H2D F1=1.000 NVMe F1=0.998 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_006 cap=0: H2D F1=1.000 NVMe F1=0.999 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_007 cap=0: H2D F1=1.000 NVMe F1=0.997 | L/k/E_lb=31/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_008 cap=0: H2D F1=1.000 NVMe F1=0.997 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_009 cap=0: H2D F1=1.000 NVMe F1=0.997 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_010 cap=0: H2D F1=1.000 NVMe F1=0.994 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_011 cap=0: H2D F1=1.000 NVMe F1=0.999 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_012 cap=0: H2D F1=1.000 NVMe F1=0.996 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_013 cap=0: H2D F1=1.000 NVMe F1=0.994 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_014 cap=0: H2D F1=1.000 NVMe F1=0.997 | L/k/E_lb=31/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_015 cap=0: H2D F1=1.000 NVMe F1=0.996 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_016 cap=0: H2D F1=1.000 NVMe F1=0.998 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_017 cap=0: H2D F1=1.000 NVMe F1=0.998 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_018 cap=0: H2D F1=1.000 NVMe F1=0.996 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_019 cap=0: H2D F1=1.000 NVMe F1=0.995 | L/k/E_lb=31/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_020 cap=0: H2D F1=1.000 NVMe F1=0.995 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_021 cap=0: H2D F1=1.000 NVMe F1=0.999 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_022 cap=0: H2D F1=1.000 NVMe F1=0.998 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_023 cap=0: H2D F1=1.000 NVMe F1=0.999 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_024 cap=0: H2D F1=1.000 NVMe F1=0.997 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_025 cap=0: H2D F1=1.000 NVMe F1=0.997 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_026 cap=0: H2D F1=1.000 NVMe F1=0.995 | L/k/E_lb=31/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_027 cap=0: H2D F1=1.000 NVMe F1=0.996 | L/k/E_lb=31/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_028 cap=0: H2D F1=1.000 NVMe F1=0.997 | L/k/E_lb=32/2/7 shared=False vs L*=32/k=2/E=8/sh=False
+run_029 cap=0: H2D F1=1.000 NVMe F1=0.996 | L/k/E_lb=31/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_030 cap=0: H2D F1=1.000 NVMe F1=0.995 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_031 cap=0: H2D F1=1.000 NVMe F1=0.998 | L/k/E_lb=31/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_032 cap=4: H2D F1=1.000 NVMe F1=0.996 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_033 cap=4: H2D F1=0.998 NVMe F1=0.998 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_034 cap=4: H2D F1=1.000 NVMe F1=0.997 | L/k/E_lb=31/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_035 cap=4: H2D F1=1.000 NVMe F1=0.998 | L/k/E_lb=31/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_036 cap=4: H2D F1=0.999 NVMe F1=0.993 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_037 cap=4: H2D F1=0.996 NVMe F1=0.999 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_038 cap=4: H2D F1=0.999 NVMe F1=0.997 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_039 cap=4: H2D F1=1.000 NVMe F1=0.997 | L/k/E_lb=31/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_040 cap=4: H2D F1=0.998 NVMe F1=0.998 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_041 cap=4: H2D F1=1.000 NVMe F1=0.997 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_042 cap=4: H2D F1=0.999 NVMe F1=0.995 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_043 cap=4: H2D F1=1.000 NVMe F1=0.999 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_044 cap=4: H2D F1=0.999 NVMe F1=0.994 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_045 cap=4: H2D F1=0.998 NVMe F1=0.996 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_046 cap=4: H2D F1=0.997 NVMe F1=0.993 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_047 cap=4: H2D F1=0.996 NVMe F1=0.997 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_048 cap=4: H2D F1=0.997 NVMe F1=0.996 | L/k/E_lb=8/8/33 shared=False vs L*=32/k=2/E=8/sh=False
+run_049 cap=4: H2D F1=1.000 NVMe F1=0.999 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_050 cap=4: H2D F1=1.000 NVMe F1=0.997 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_051 cap=4: H2D F1=1.000 NVMe F1=0.996 | L/k/E_lb=31/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_052 cap=4: H2D F1=0.999 NVMe F1=0.997 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_053 cap=4: H2D F1=1.000 NVMe F1=0.997 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_054 cap=4: H2D F1=1.000 NVMe F1=0.995 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_055 cap=4: H2D F1=1.000 NVMe F1=0.996 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_056 cap=4: H2D F1=0.998 NVMe F1=0.995 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_057 cap=4: H2D F1=1.000 NVMe F1=0.996 | L/k/E_lb=33/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_058 cap=4: H2D F1=1.000 NVMe F1=0.994 | L/k/E_lb=31/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_059 cap=4: H2D F1=1.000 NVMe F1=0.999 | L/k/E_lb=31/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_060 cap=4: H2D F1=0.998 NVMe F1=0.999 | L/k/E_lb=32/2/7 shared=False vs L*=32/k=2/E=8/sh=False
+run_061 cap=4: H2D F1=1.000 NVMe F1=0.996 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_062 cap=4: H2D F1=0.999 NVMe F1=0.993 | L/k/E_lb=32/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+run_063 cap=4: H2D F1=0.998 NVMe F1=0.996 | L/k/E_lb=31/2/8 shared=False vs L*=32/k=2/E=8/sh=False
+Summary: {"n": 64, "h2d_f1_mean": 0.9995, "h2d_precision_mean": 0.999, "h2d_recall_mean": 0.9999, "nvme_f1_mean": 0.9965, "h2d_onset_mae_ms_mean": 0.6876, "h2d_size_mape_mean": 0.2001, "L_near": 62, "L_exact": 45, "k_exact": 63, "shared_correct": 64, "E_lb_le_E": 63, "E_lb_eq_E": 61, "regime_correct": 64}
+[05:02:15] [mixtral] 用时 30.0 min
+[05:02:15] ==================== qwen ====================
+[05:02:15] [qwen] snapshot Qwen/Qwen1.5-MoE-A2.7B -> /home/jih625/桌面/Transfer eva/crossmodel/exp2_qwen/model_src (from cache)
+Fetching 16 files:   0%|          | 0/16 [00:00<?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Fetching 16 files:  31%|███▏      | 5/16 [02:58<06:31, 35.63s/it]Fetching 16 files:  38%|███▊      | 6/16 [03:01<04:44, 28.42s/it]Fetching 16 files:  44%|████▍     | 7/16 [03:10<03:33, 23.77s/it]Fetching 16 files:  50%|█████     | 8/16 [03:11<02:24, 18.05s/it]Fetching 16 files:  56%|█████▋    | 9/16 [03:18<01:45, 15.01s/it]Fetching 16 files:  62%|██████▎   | 10/16 [08:12<09:12, 92.16s/it]Fetching 16 files:  69%|██████▉   | 11/16 [08:21<05:43, 68.67s/it]Fetching 16 files:  75%|███████▌  | 12/16 [08:22<03:16, 49.12s/it]Fetching 16 files:  81%|████████▏ | 13/16 [08:22<01:44, 34.91s/it]Fetching 16 files:  88%|████████▊ | 14/16 [08:23<00:49, 24.71s/it]Fetching 16 files:  94%|█████████▍| 15/16 [08:23<00:17, 17.53s/it]Fetching 16 files: 100%|██████████| 16/16 [08:28<00:00, 13.94s/it]Fetching 16 files: 100%|██████████| 16/16 [08:28<00:00, 31.81s/it]
+[05:10:45] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/crossmodel/exp2_qwen/src/pack_qwen.py
+layer 00: 60 routed (16896KB each) + shared (67584KB)
+layer 01: 60 routed (16896KB each) + shared (67584KB)
+layer 02: 60 routed (16896KB each) + shared (67584KB)
+layer 03: 60 routed (16896KB each) + shared (67584KB)
+layer 04: 60 routed (16896KB each) + shared (67584KB)
+layer 05: 60 routed (16896KB each) + shared (67584KB)
+layer 06: 60 routed (16896KB each) + shared (67584KB)
+layer 07: 60 routed (16896KB each) + shared (67584KB)
+layer 08: 60 routed (16896KB each) + shared (67584KB)
+layer 09: 60 routed (16896KB each) + shared (67584KB)
+layer 10: 60 routed (16896KB each) + shared (67584KB)
+layer 11: 60 routed (16896KB each) + shared (67584KB)
+layer 12: 60 routed (16896KB each) + shared (67584KB)
+layer 13: 60 routed (16896KB each) + shared (67584KB)
+layer 14: 60 routed (16896KB each) + shared (67584KB)
+layer 15: 60 routed (16896KB each) + shared (67584KB)
+layer 16: 60 routed (16896KB each) + shared (67584KB)
+layer 17: 60 routed (16896KB each) + shared (67584KB)
+layer 18: 60 routed (16896KB each) + shared (67584KB)
+layer 19: 60 routed (16896KB each) + shared (67584KB)
+layer 20: 60 routed (16896KB each) + shared (67584KB)
+layer 21: 60 routed (16896KB each) + shared (67584KB)
+layer 22: 60 routed (16896KB each) + shared (67584KB)
+layer 23: 60 routed (16896KB each) + shared (67584KB)
+
+routed expert bytes = 17301504
+shared expert bytes = 69206016
+saved -> /home/jih625/桌面/Transfer eva/crossmodel/exp2_qwen/expert_store_qwen
+[05:11:01] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/capture.py --model qwen --prompts 32 --pcie-period-us 50 --nvme-period-us 50
+Building qwen runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp2_qwen/src/qwen_runtime.py:184: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00008.safetensors
+loaded nonexperts from model-00002-of-00008.safetensors
+loaded nonexperts from model-00003-of-00008.safetensors
+loaded nonexperts from model-00004-of-00008.safetensors
+loaded nonexperts from model-00005-of-00008.safetensors
+loaded nonexperts from model-00006-of-00008.safetensors
+loaded nonexperts from model-00007-of-00008.safetensors
+loaded nonexperts from model-00008-of-00008.safetensors
+run_000: host_cap=0, prompt=0, tokens=12
+  captured pcie=104111, nvme=27910; oracle H2D=2554, NVMe=2554
+run_001: host_cap=0, prompt=1, tokens=12
+  captured pcie=95529, nvme=24047; oracle H2D=2551, NVMe=2551
+run_002: host_cap=0, prompt=2, tokens=12
+  captured pcie=101389, nvme=25494; oracle H2D=2777, NVMe=2777
+run_003: host_cap=0, prompt=3, tokens=12
+  captured pcie=92926, nvme=23499; oracle H2D=2452, NVMe=2452
+run_004: host_cap=0, prompt=4, tokens=12
+  captured pcie=97267, nvme=24385; oracle H2D=2623, NVMe=2623
+run_005: host_cap=0, prompt=5, tokens=12
+  captured pcie=99733, nvme=25119; oracle H2D=2706, NVMe=2706
+run_006: host_cap=0, prompt=6, tokens=12
+  captured pcie=98989, nvme=24892; oracle H2D=2686, NVMe=2686
+run_007: host_cap=0, prompt=7, tokens=12
+  captured pcie=97064, nvme=24415; oracle H2D=2603, NVMe=2603
+run_008: host_cap=0, prompt=8, tokens=12
+  captured pcie=101234, nvme=25421; oracle H2D=2770, NVMe=2770
+run_009: host_cap=0, prompt=9, tokens=12
+  captured pcie=100620, nvme=25173; oracle H2D=2750, NVMe=2750
+run_010: host_cap=0, prompt=10, tokens=12
+  captured pcie=101071, nvme=25431; oracle H2D=2758, NVMe=2758
+run_011: host_cap=0, prompt=11, tokens=12
+  captured pcie=100824, nvme=25326; oracle H2D=2758, NVMe=2758
+run_012: host_cap=0, prompt=12, tokens=12
+  captured pcie=101332, nvme=25583; oracle H2D=2770, NVMe=2770
+run_013: host_cap=0, prompt=13, tokens=12
+  captured pcie=95465, nvme=24054; oracle H2D=2556, NVMe=2556
+run_014: host_cap=0, prompt=14, tokens=12
+  captured pcie=101351, nvme=25567; oracle H2D=2783, NVMe=2783
+run_015: host_cap=0, prompt=15, tokens=12
+  captured pcie=98717, nvme=24885; oracle H2D=2665, NVMe=2665
+run_016: host_cap=0, prompt=16, tokens=12
+  captured pcie=99133, nvme=24946; oracle H2D=2685, NVMe=2685
+run_017: host_cap=0, prompt=17, tokens=12
+  captured pcie=93625, nvme=23713; oracle H2D=2468, NVMe=2468
+run_018: host_cap=0, prompt=18, tokens=12
+  captured pcie=96162, nvme=24300; oracle H2D=2581, NVMe=2581
+run_019: host_cap=0, prompt=19, tokens=12
+  captured pcie=96859, nvme=24422; oracle H2D=2611, NVMe=2611
+run_020: host_cap=0, prompt=20, tokens=12
+  captured pcie=95460, nvme=24027; oracle H2D=2551, NVMe=2551
+run_021: host_cap=0, prompt=21, tokens=12
+  captured pcie=95075, nvme=23927; oracle H2D=2534, NVMe=2534
+run_022: host_cap=0, prompt=22, tokens=12
+  captured pcie=95935, nvme=24244; oracle H2D=2574, NVMe=2574
+run_023: host_cap=0, prompt=23, tokens=12
+  captured pcie=95997, nvme=24164; oracle H2D=2579, NVMe=2579
+run_024: host_cap=0, prompt=24, tokens=12
+  captured pcie=91283, nvme=23098; oracle H2D=2384, NVMe=2384
+run_025: host_cap=0, prompt=25, tokens=12
+  captured pcie=92098, nvme=23325; oracle H2D=2409, NVMe=2409
+run_026: host_cap=0, prompt=26, tokens=12
+  captured pcie=80322, nvme=20682; oracle H2D=1953, NVMe=1953
+run_027: host_cap=0, prompt=27, tokens=12
+  captured pcie=83081, nvme=21323; oracle H2D=2052, NVMe=2052
+run_028: host_cap=0, prompt=28, tokens=12
+  captured pcie=81175, nvme=20948; oracle H2D=1974, NVMe=1974
+run_029: host_cap=0, prompt=29, tokens=12
+  captured pcie=87331, nvme=22458; oracle H2D=2215, NVMe=2215
+run_030: host_cap=0, prompt=30, tokens=12
+  captured pcie=96227, nvme=24331; oracle H2D=2581, NVMe=2581
+run_031: host_cap=0, prompt=31, tokens=12
+  captured pcie=89498, nvme=22674; oracle H2D=2316, NVMe=2316
+run_032: host_cap=24, prompt=0, tokens=12
+  captured pcie=110346, nvme=49332; oracle H2D=2554, NVMe=1795
+run_033: host_cap=24, prompt=1, tokens=12
+  captured pcie=107201, nvme=46297; oracle H2D=2551, NVMe=1815
+run_034: host_cap=24, prompt=2, tokens=12
+  captured pcie=115517, nvme=49038; oracle H2D=2777, NVMe=2027
+run_035: host_cap=24, prompt=3, tokens=12
+  captured pcie=102642, nvme=44423; oracle H2D=2452, NVMe=1734
+run_036: host_cap=24, prompt=4, tokens=12
+  captured pcie=108236, nvme=46825; oracle H2D=2623, NVMe=1846
+run_037: host_cap=24, prompt=5, tokens=12
+  captured pcie=113111, nvme=48649; oracle H2D=2706, NVMe=1945
+run_038: host_cap=24, prompt=6, tokens=12
+  captured pcie=113247, nvme=48241; oracle H2D=2686, NVMe=1969
+run_039: host_cap=24, prompt=7, tokens=12
+  captured pcie=108287, nvme=46782; oracle H2D=2603, NVMe=1850
+run_040: host_cap=24, prompt=8, tokens=12
+  captured pcie=117169, nvme=49743; oracle H2D=2770, NVMe=2058
+run_041: host_cap=24, prompt=9, tokens=12
+  captured pcie=115484, nvme=48917; oracle H2D=2750, NVMe=2036
+run_042: host_cap=24, prompt=10, tokens=12
+  captured pcie=111573, nvme=47884; oracle H2D=2758, NVMe=1912
+run_043: host_cap=24, prompt=11, tokens=12
+  captured pcie=115956, nvme=49351; oracle H2D=2758, NVMe=2033
+run_044: host_cap=24, prompt=12, tokens=12
+  captured pcie=114861, nvme=48823; oracle H2D=2770, NVMe=2006
+run_045: host_cap=24, prompt=13, tokens=12
+  captured pcie=109004, nvme=46707; oracle H2D=2556, NVMe=1874
+run_046: host_cap=24, prompt=14, tokens=12
+  captured pcie=108125, nvme=46564; oracle H2D=2783, NVMe=1832
+run_047: host_cap=24, prompt=15, tokens=12
+  captured pcie=110966, nvme=47708; oracle H2D=2665, NVMe=1906
+run_048: host_cap=24, prompt=16, tokens=12
+  captured pcie=109624, nvme=47129; oracle H2D=2685, NVMe=1880
+run_049: host_cap=24, prompt=17, tokens=12
+  captured pcie=101568, nvme=44593; oracle H2D=2468, NVMe=1684
+run_050: host_cap=24, prompt=18, tokens=12
+  captured pcie=107109, nvme=46388; oracle H2D=2581, NVMe=1820
+run_051: host_cap=24, prompt=19, tokens=12
+  captured pcie=108579, nvme=46647; oracle H2D=2611, NVMe=1870
+run_052: host_cap=24, prompt=20, tokens=12
+  captured pcie=103835, nvme=45077; oracle H2D=2551, NVMe=1741
+run_053: host_cap=24, prompt=21, tokens=12
+  captured pcie=102170, nvme=44549; oracle H2D=2534, NVMe=1694
+run_054: host_cap=24, prompt=22, tokens=12
+  captured pcie=105972, nvme=45789; oracle H2D=2574, NVMe=1787
+run_055: host_cap=24, prompt=23, tokens=12
+  captured pcie=108863, nvme=46429; oracle H2D=2579, NVMe=1886
+run_056: host_cap=24, prompt=24, tokens=12
+  captured pcie=97163, nvme=42782; oracle H2D=2384, NVMe=1594
+run_057: host_cap=24, prompt=25, tokens=12
+  captured pcie=100328, nvme=43647; oracle H2D=2409, NVMe=1664
+run_058: host_cap=24, prompt=26, tokens=12
+  captured pcie=80320, nvme=36745; oracle H2D=1953, NVMe=1205
+run_059: host_cap=24, prompt=27, tokens=12
+  captured pcie=82585, nvme=37547; oracle H2D=2052, NVMe=1250
+run_060: host_cap=24, prompt=28, tokens=12
+  captured pcie=81808, nvme=37083; oracle H2D=1974, NVMe=1253
+run_061: host_cap=24, prompt=29, tokens=12
+  captured pcie=87177, nvme=39293; oracle H2D=2215, NVMe=1354
+run_062: host_cap=24, prompt=30, tokens=12
+  captured pcie=107456, nvme=46044; oracle H2D=2581, NVMe=1834
+run_063: host_cap=24, prompt=31, tokens=12
+  captured pcie=94477, nvme=41708; oracle H2D=2316, NVMe=1536
+[05:23:42] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/analyze.py infer --model qwen
+run_000: ok H2D=265 NVMe=2323 regime=2tier shared=True(22.47x) L=13 E_lb=28 k=5
+run_001: ok H2D=265 NVMe=2457 regime=2tier shared=True(23.25x) L=25 E_lb=4 k=4
+run_002: ok H2D=265 NVMe=2697 regime=2tier shared=True(23.3x) L=13 E_lb=65 k=4
+run_003: ok H2D=266 NVMe=2386 regime=2tier shared=True(23.29x) L=42 E_lb=15 k=1
+run_004: ok H2D=265 NVMe=2530 regime=2tier shared=True(23.17x) L=5 E_lb=76 k=16
+run_005: ok H2D=265 NVMe=2624 regime=2tier shared=True(23.21x) L=20 E_lb=46 k=2
+run_006: ok H2D=265 NVMe=2601 regime=2tier shared=True(23.37x) L=9 E_lb=74 k=7
+run_007: ok H2D=265 NVMe=2527 regime=2tier shared=True(23.2x) L=12 E_lb=38 k=6
+run_008: ok H2D=265 NVMe=2694 regime=2tier shared=True(23.15x) L=24 E_lb=5 k=5
+run_009: ok H2D=266 NVMe=2647 regime=2tier shared=True(23.12x) L=23 E_lb=39 k=2
+run_010: ok H2D=265 NVMe=2692 regime=2tier shared=True(23.23x) L=13 E_lb=76 k=3
+run_011: ok H2D=266 NVMe=2675 regime=2tier shared=True(23.24x) L=7 E_lb=40 k=15
+run_012: ok H2D=266 NVMe=2681 regime=2tier shared=True(23.28x) L=23 E_lb=40 k=2
+run_013: ok H2D=272 NVMe=2474 regime=2tier shared=True(23.24x) L=59 E_lb=9 k=1
+run_014: ok H2D=269 NVMe=2698 regime=2tier shared=True(23.26x) L=9 E_lb=41 k=11
+run_015: ok H2D=265 NVMe=2593 regime=2tier shared=True(23.28x) L=19 E_lb=6 k=6
+run_016: ok H2D=265 NVMe=2603 regime=2tier shared=True(23.3x) L=21 E_lb=53 k=1
+run_017: ok H2D=265 NVMe=2406 regime=2tier shared=True(23.15x) L=18 E_lb=8 k=5
+run_018: ok H2D=265 NVMe=2507 regime=2tier shared=True(23.11x) L=19 E_lb=55 k=1
+run_019: ok H2D=271 NVMe=2525 regime=2tier shared=True(23.38x) L=65 E_lb=8 k=1
+run_020: ok H2D=267 NVMe=2468 regime=2tier shared=True(23.24x) L=7 E_lb=37 k=12
+run_021: ok H2D=265 NVMe=2463 regime=2tier shared=True(23.18x) L=24 E_lb=5 k=4
+run_022: ok H2D=268 NVMe=2500 regime=2tier shared=True(23.29x) L=9 E_lb=15 k=11
+run_023: ok H2D=265 NVMe=2494 regime=2tier shared=True(23.13x) L=12 E_lb=70 k=3
+run_024: ok H2D=265 NVMe=2297 regime=2tier shared=True(23.17x) L=5 E_lb=41 k=15
+run_025: ok H2D=265 NVMe=2335 regime=2tier shared=True(23.12x) L=8 E_lb=47 k=8
+run_026: ok H2D=274 NVMe=1888 regime=2tier shared=True(23.25x) L=4 E_lb=49 k=7
+run_027: ok H2D=265 NVMe=1994 regime=2tier shared=True(23.22x) L=4 E_lb=33 k=13
+run_028: ok H2D=273 NVMe=1916 regime=2tier shared=True(23.19x) L=5 E_lb=76 k=3
+run_029: ok H2D=265 NVMe=2147 regime=2tier shared=True(23.06x) L=4 E_lb=45 k=16
+run_030: ok H2D=268 NVMe=2496 regime=2tier shared=True(23.25x) L=21 E_lb=48 k=1
+run_031: ok H2D=265 NVMe=2245 regime=2tier shared=True(23.2x) L=8 E_lb=65 k=5
+run_032: ok H2D=2467 NVMe=1784 regime=2tier shared=True(2.23x) L=24 E_lb=33 k=2
+run_033: ok H2D=2445 NVMe=1795 regime=2tier shared=False(2.46x) L=31 E_lb=47 k=3
+run_034: ok H2D=2689 NVMe=2003 regime=2tier shared=False(2.55x) L=182 E_lb=4 k=1
+run_035: ok H2D=2432 NVMe=1720 regime=2tier shared=False(2.76x) L=188 E_lb=2 k=1
+run_036: ok H2D=2580 NVMe=1826 regime=2tier shared=False(2.58x) L=201 E_lb=2 k=1
+run_037: ok H2D=2690 NVMe=1928 regime=2tier shared=False(2.45x) L=207 E_lb=2 k=1
+run_038: ok H2D=2626 NVMe=1949 regime=2tier shared=False(2.5x) L=98 E_lb=16 k=1
+run_039: ok H2D=2570 NVMe=1830 regime=2tier shared=False(2.81x) L=56 E_lb=26 k=2
+run_040: ok H2D=2790 NVMe=2033 regime=2tier shared=False(2.58x) L=21 E_lb=78 k=5
+run_041: ok H2D=2687 NVMe=2002 regime=2tier shared=False(2.55x) L=23 E_lb=75 k=4
+run_042: ok H2D=2644 NVMe=1888 regime=2tier shared=False(2.56x) L=58 E_lb=26 k=2
+run_043: ok H2D=2727 NVMe=2006 regime=2tier shared=False(2.5x) L=49 E_lb=35 k=2
+run_044: ok H2D=2688 NVMe=1983 regime=2tier shared=False(2.68x) L=30 E_lb=58 k=3
+run_045: ok H2D=2563 NVMe=1854 regime=2tier shared=False(2.53x) L=20 E_lb=76 k=5
+run_046: ok H2D=2595 NVMe=1816 regime=2tier shared=False(2.61x) L=200 E_lb=2 k=1
+run_047: ok H2D=2613 NVMe=1887 regime=2tier shared=False(2.64x) L=201 E_lb=2 k=1
+run_048: ok H2D=2608 NVMe=1857 regime=2tier shared=False(2.58x) L=30 E_lb=54 k=3
+run_049: ok H2D=2436 NVMe=1668 regime=2tier shared=False(2.57x) L=39 E_lb=34 k=3
+run_050: ok H2D=2489 NVMe=1807 regime=2tier shared=False(2.59x) L=32 E_lb=47 k=3
+run_051: ok H2D=2506 NVMe=1851 regime=2tier shared=False(2.55x) L=193 E_lb=2 k=1
+run_052: ok H2D=2488 NVMe=1725 regime=2tier shared=False(2.72x) L=51 E_lb=27 k=2
+run_053: ok H2D=2437 NVMe=1678 regime=2tier shared=False(2.63x) L=188 E_lb=2 k=1
+run_054: ok H2D=2514 NVMe=1763 regime=2tier shared=False(2.46x) L=151 E_lb=7 k=1
+run_055: ok H2D=2571 NVMe=1862 regime=2tier shared=False(2.65x) L=26 E_lb=58 k=4
+run_056: ok H2D=2280 NVMe=1576 regime=2tier shared=False(2.79x) L=34 E_lb=36 k=3
+run_057: ok H2D=2340 NVMe=1651 regime=2tier shared=False(2.57x) L=171 E_lb=3 k=1
+run_058: ok H2D=1855 NVMe=1196 regime=2tier shared=False(2.67x) L=143 E_lb=2 k=1
+run_059: ok H2D=1900 NVMe=1240 regime=2tier shared=False(2.59x) L=147 E_lb=2 k=1
+run_060: ok H2D=1913 NVMe=1235 regime=2tier shared=False(2.81x) L=50 E_lb=17 k=2
+run_061: ok H2D=2032 NVMe=1345 regime=2tier shared=False(2.77x) L=26 E_lb=38 k=4
+run_062: ok H2D=2491 NVMe=1823 regime=2tier shared=False(2.52x) L=178 E_lb=3 k=1
+run_063: ok H2D=2200 NVMe=1515 regime=2tier shared=False(2.69x) L=27 E_lb=44 k=4
+Saved /home/jih625/桌面/Transfer eva/probe_e2e/exp2_qwen/probe_predictions.json
+[05:23:48] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/analyze.py score --model qwen
+run_000 cap=0: H2D F1=0.203 NVMe F1=0.952 | L/k/E_lb=13/5/28 shared=True vs L*=24/k=4/E=60/sh=True
+run_001 cap=0: H2D F1=0.203 NVMe F1=0.980 | L/k/E_lb=25/4/4 shared=True vs L*=24/k=4/E=60/sh=True
+run_002 cap=0: H2D F1=0.188 NVMe F1=0.985 | L/k/E_lb=13/4/65 shared=True vs L*=24/k=4/E=60/sh=True
+run_003 cap=0: H2D F1=0.212 NVMe F1=0.986 | L/k/E_lb=42/1/15 shared=True vs L*=24/k=4/E=60/sh=True
+run_004 cap=0: H2D F1=0.199 NVMe F1=0.982 | L/k/E_lb=5/16/76 shared=True vs L*=24/k=4/E=60/sh=True
+run_005 cap=0: H2D F1=0.192 NVMe F1=0.985 | L/k/E_lb=20/2/46 shared=True vs L*=24/k=4/E=60/sh=True
+run_006 cap=0: H2D F1=0.194 NVMe F1=0.984 | L/k/E_lb=9/7/74 shared=True vs L*=24/k=4/E=60/sh=True
+run_007 cap=0: H2D F1=0.199 NVMe F1=0.985 | L/k/E_lb=12/6/38 shared=True vs L*=24/k=4/E=60/sh=True
+run_008 cap=0: H2D F1=0.188 NVMe F1=0.986 | L/k/E_lb=24/5/5 shared=True vs L*=24/k=4/E=60/sh=True
+run_009 cap=0: H2D F1=0.190 NVMe F1=0.981 | L/k/E_lb=23/2/39 shared=True vs L*=24/k=4/E=60/sh=True
+run_010 cap=0: H2D F1=0.190 NVMe F1=0.987 | L/k/E_lb=13/3/76 shared=True vs L*=24/k=4/E=60/sh=True
+run_011 cap=0: H2D F1=0.190 NVMe F1=0.985 | L/k/E_lb=7/15/40 shared=True vs L*=24/k=4/E=60/sh=True
+run_012 cap=0: H2D F1=0.190 NVMe F1=0.984 | L/k/E_lb=23/2/40 shared=True vs L*=24/k=4/E=60/sh=True
+run_013 cap=0: H2D F1=0.212 NVMe F1=0.983 | L/k/E_lb=59/1/9 shared=True vs L*=24/k=4/E=60/sh=True
+run_014 cap=0: H2D F1=0.191 NVMe F1=0.985 | L/k/E_lb=9/11/41 shared=True vs L*=24/k=4/E=60/sh=True
+run_015 cap=0: H2D F1=0.195 NVMe F1=0.986 | L/k/E_lb=19/6/6 shared=True vs L*=24/k=4/E=60/sh=True
+run_016 cap=0: H2D F1=0.194 NVMe F1=0.984 | L/k/E_lb=21/1/53 shared=True vs L*=24/k=4/E=60/sh=True
+run_017 cap=0: H2D F1=0.209 NVMe F1=0.987 | L/k/E_lb=18/5/8 shared=True vs L*=24/k=4/E=60/sh=True
+run_018 cap=0: H2D F1=0.201 NVMe F1=0.986 | L/k/E_lb=19/1/55 shared=True vs L*=24/k=4/E=60/sh=True
+run_019 cap=0: H2D F1=0.204 NVMe F1=0.983 | L/k/E_lb=65/1/8 shared=True vs L*=24/k=4/E=60/sh=True
+run_020 cap=0: H2D F1=0.204 NVMe F1=0.984 | L/k/E_lb=7/12/37 shared=True vs L*=24/k=4/E=60/sh=True
+run_021 cap=0: H2D F1=0.204 NVMe F1=0.985 | L/k/E_lb=24/4/5 shared=True vs L*=24/k=4/E=60/sh=True
+run_022 cap=0: H2D F1=0.203 NVMe F1=0.985 | L/k/E_lb=9/11/15 shared=True vs L*=24/k=4/E=60/sh=True
+run_023 cap=0: H2D F1=0.207 NVMe F1=0.983 | L/k/E_lb=12/3/70 shared=True vs L*=24/k=4/E=60/sh=True
+run_024 cap=0: H2D F1=0.216 NVMe F1=0.981 | L/k/E_lb=5/15/41 shared=True vs L*=24/k=4/E=60/sh=True
+run_025 cap=0: H2D F1=0.214 NVMe F1=0.984 | L/k/E_lb=8/8/47 shared=True vs L*=24/k=4/E=60/sh=True
+run_026 cap=0: H2D F1=0.259 NVMe F1=0.983 | L/k/E_lb=4/7/49 shared=True vs L*=24/k=4/E=60/sh=True
+run_027 cap=0: H2D F1=0.247 NVMe F1=0.985 | L/k/E_lb=4/13/33 shared=True vs L*=24/k=4/E=60/sh=True
+run_028 cap=0: H2D F1=0.255 NVMe F1=0.985 | L/k/E_lb=5/3/76 shared=True vs L*=24/k=4/E=60/sh=True
+run_029 cap=0: H2D F1=0.230 NVMe F1=0.984 | L/k/E_lb=4/16/45 shared=True vs L*=24/k=4/E=60/sh=True
+run_030 cap=0: H2D F1=0.203 NVMe F1=0.983 | L/k/E_lb=21/1/48 shared=True vs L*=24/k=4/E=60/sh=True
+run_031 cap=0: H2D F1=0.221 NVMe F1=0.984 | L/k/E_lb=8/5/65 shared=True vs L*=24/k=4/E=60/sh=True
+run_032 cap=24: H2D F1=0.888 NVMe F1=0.996 | L/k/E_lb=24/2/33 shared=True vs L*=24/k=4/E=60/sh=True
+run_033 cap=24: H2D F1=0.887 NVMe F1=0.995 | L/k/E_lb=31/3/47 shared=False vs L*=24/k=4/E=60/sh=True
+run_034 cap=24: H2D F1=0.888 NVMe F1=0.994 | L/k/E_lb=182/1/4 shared=False vs L*=24/k=4/E=60/sh=True
+run_035 cap=24: H2D F1=0.885 NVMe F1=0.996 | L/k/E_lb=188/1/2 shared=False vs L*=24/k=4/E=60/sh=True
+run_036 cap=24: H2D F1=0.884 NVMe F1=0.994 | L/k/E_lb=201/1/2 shared=False vs L*=24/k=4/E=60/sh=True
+run_037 cap=24: H2D F1=0.877 NVMe F1=0.996 | L/k/E_lb=207/1/2 shared=False vs L*=24/k=4/E=60/sh=True
+run_038 cap=24: H2D F1=0.882 NVMe F1=0.994 | L/k/E_lb=98/1/16 shared=False vs L*=24/k=4/E=60/sh=True
+run_039 cap=24: H2D F1=0.875 NVMe F1=0.995 | L/k/E_lb=56/2/26 shared=False vs L*=24/k=4/E=60/sh=True
+run_040 cap=24: H2D F1=0.884 NVMe F1=0.994 | L/k/E_lb=21/5/78 shared=False vs L*=24/k=4/E=60/sh=True
+run_041 cap=24: H2D F1=0.890 NVMe F1=0.992 | L/k/E_lb=23/4/75 shared=False vs L*=24/k=4/E=60/sh=True
+run_042 cap=24: H2D F1=0.877 NVMe F1=0.994 | L/k/E_lb=58/2/26 shared=False vs L*=24/k=4/E=60/sh=True
+run_043 cap=24: H2D F1=0.898 NVMe F1=0.993 | L/k/E_lb=49/2/35 shared=False vs L*=24/k=4/E=60/sh=True
+run_044 cap=24: H2D F1=0.885 NVMe F1=0.994 | L/k/E_lb=30/3/58 shared=False vs L*=24/k=4/E=60/sh=True
+run_045 cap=24: H2D F1=0.884 NVMe F1=0.995 | L/k/E_lb=20/5/76 shared=False vs L*=24/k=4/E=60/sh=True
+run_046 cap=24: H2D F1=0.864 NVMe F1=0.996 | L/k/E_lb=200/1/2 shared=False vs L*=24/k=4/E=60/sh=True
+run_047 cap=24: H2D F1=0.889 NVMe F1=0.994 | L/k/E_lb=201/1/2 shared=False vs L*=24/k=4/E=60/sh=True
+run_048 cap=24: H2D F1=0.881 NVMe F1=0.994 | L/k/E_lb=30/3/54 shared=False vs L*=24/k=4/E=60/sh=True
+run_049 cap=24: H2D F1=0.871 NVMe F1=0.995 | L/k/E_lb=39/3/34 shared=False vs L*=24/k=4/E=60/sh=True
+run_050 cap=24: H2D F1=0.884 NVMe F1=0.996 | L/k/E_lb=32/3/47 shared=False vs L*=24/k=4/E=60/sh=True
+run_051 cap=24: H2D F1=0.889 NVMe F1=0.995 | L/k/E_lb=193/1/2 shared=False vs L*=24/k=4/E=60/sh=True
+run_052 cap=24: H2D F1=0.877 NVMe F1=0.995 | L/k/E_lb=51/2/27 shared=False vs L*=24/k=4/E=60/sh=True
+run_053 cap=24: H2D F1=0.866 NVMe F1=0.994 | L/k/E_lb=188/1/2 shared=False vs L*=24/k=4/E=60/sh=True
+run_054 cap=24: H2D F1=0.876 NVMe F1=0.993 | L/k/E_lb=151/1/7 shared=False vs L*=24/k=4/E=60/sh=True
+run_055 cap=24: H2D F1=0.884 NVMe F1=0.993 | L/k/E_lb=26/4/58 shared=False vs L*=24/k=4/E=60/sh=True
+run_056 cap=24: H2D F1=0.874 NVMe F1=0.994 | L/k/E_lb=34/3/36 shared=False vs L*=24/k=4/E=60/sh=True
+run_057 cap=24: H2D F1=0.878 NVMe F1=0.996 | L/k/E_lb=171/1/3 shared=False vs L*=24/k=4/E=60/sh=True
+run_058 cap=24: H2D F1=0.855 NVMe F1=0.995 | L/k/E_lb=143/1/2 shared=False vs L*=24/k=4/E=60/sh=True
+run_059 cap=24: H2D F1=0.866 NVMe F1=0.995 | L/k/E_lb=147/1/2 shared=False vs L*=24/k=4/E=60/sh=True
+run_060 cap=24: H2D F1=0.860 NVMe F1=0.992 | L/k/E_lb=50/2/17 shared=False vs L*=24/k=4/E=60/sh=True
+run_061 cap=24: H2D F1=0.860 NVMe F1=0.997 | L/k/E_lb=26/4/38 shared=False vs L*=24/k=4/E=60/sh=True
+run_062 cap=24: H2D F1=0.889 NVMe F1=0.997 | L/k/E_lb=178/1/3 shared=False vs L*=24/k=4/E=60/sh=True
+run_063 cap=24: H2D F1=0.845 NVMe F1=0.993 | L/k/E_lb=27/4/44 shared=False vs L*=24/k=4/E=60/sh=True
+Summary: {"n": 64, "h2d_f1_mean": 0.5421, "h2d_precision_mean": 0.9457, "h2d_recall_mean": 0.4901, "nvme_f1_mean": 0.9888, "h2d_onset_mae_ms_mean": 0.3819, "h2d_size_mape_mean": 1.4914, "L_near": 6, "L_exact": 3, "k_exact": 7, "shared_correct": 33, "E_lb_le_E": 54, "E_lb_eq_E": 0, "regime_correct": 32}
+[05:23:48] [qwen] rm /home/jih625/桌面/Transfer eva/crossmodel/exp2_qwen/model_src
+[05:23:48] [qwen] rm /home/jih625/桌面/Transfer eva/crossmodel/exp2_qwen/expert_store_qwen
+[05:23:48] [qwen] 用时 21.6 min
+[05:23:48] ==================== olmoe ====================
+[05:23:48] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/pack_olmoe.py
+Traceback (most recent call last):
+  File "/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/pack_olmoe.py", line 77, in <module>
+    main()
+    ~~~~^^
+  File "/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/pack_olmoe.py", line 66, in main
+    raw, lay = pack_expert(get, f"model.layers.{L}.mlp.experts.{j}")
+               ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/pack_olmoe.py", line 45, in pack_expert
+    t = get(f"{prefix}.{part}.weight").to(torch.bfloat16).contiguous()
+        ~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/pack_olmoe.py", line 36, in get
+    handles[shard] = safe_open(SRC / shard, framework="pt", device="cpu")
+                     ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: No such file or directory: /home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/model_src/model-00001-of-00003.safetensors
+[05:23:49] [olmoe] PACK FAILED rc=1
+[05:23:49] [olmoe] rm /home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/model_src
+[05:23:49] [olmoe] rm /home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/expert_store_olmoe
+[05:23:49] ==================== deepseek ====================
+[05:23:49] [deepseek] snapshot deepseek-ai/DeepSeek-V2-Lite -> /home/jih625/桌面/Transfer eva/crossmodel/exp4_deepseek/model_src (from cache)
+Fetching 9 files:   0%|          | 0/9 [00:00<?, ?it/s]Fetching 9 files:  11%|█         | 1/9 [00:00<00:01,  4.46it/s]Fetching 9 files:  33%|███▎      | 3/9 [00:00<00:00, 10.33it/s]Fetching 9 files:  56%|█████▌    | 5/9 [00:00<00:00, 11.16it/s]Fetching 9 files:  56%|█████▌    | 5/9 [00:16<00:00, 11.16it/s]Fetching 9 files:  67%|██████▋   | 6/9 [06:34<05:17, 105.83s/it]Fetching 9 files:  78%|███████▊  | 7/9 [09:08<03:58, 119.22s/it]Fetching 9 files:  89%|████████▉ | 8/9 [09:08<01:25, 85.48s/it] Fetching 9 files: 100%|██████████| 9/9 [09:08<00:00, 60.86s/it]Fetching 9 files: 100%|██████████| 9/9 [09:08<00:00, 60.98s/it]
+[05:32:58] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/crossmodel/exp4_deepseek/src/pack_deepseek.py
+layer 00: dense (no experts)
+layer 01: 64 routed (16896KB) + shared (33792KB)
+layer 02: 64 routed (16896KB) + shared (33792KB)
+layer 03: 64 routed (16896KB) + shared (33792KB)
+layer 04: 64 routed (16896KB) + shared (33792KB)
+layer 05: 64 routed (16896KB) + shared (33792KB)
+layer 06: 64 routed (16896KB) + shared (33792KB)
+layer 07: 64 routed (16896KB) + shared (33792KB)
+layer 08: 64 routed (16896KB) + shared (33792KB)
+layer 09: 64 routed (16896KB) + shared (33792KB)
+layer 10: 64 routed (16896KB) + shared (33792KB)
+layer 11: 64 routed (16896KB) + shared (33792KB)
+layer 12: 64 routed (16896KB) + shared (33792KB)
+layer 13: 64 routed (16896KB) + shared (33792KB)
+layer 14: 64 routed (16896KB) + shared (33792KB)
+layer 15: 64 routed (16896KB) + shared (33792KB)
+layer 16: 64 routed (16896KB) + shared (33792KB)
+layer 17: 64 routed (16896KB) + shared (33792KB)
+layer 18: 64 routed (16896KB) + shared (33792KB)
+layer 19: 64 routed (16896KB) + shared (33792KB)
+layer 20: 64 routed (16896KB) + shared (33792KB)
+layer 21: 64 routed (16896KB) + shared (33792KB)
+layer 22: 64 routed (16896KB) + shared (33792KB)
+layer 23: 64 routed (16896KB) + shared (33792KB)
+layer 24: 64 routed (16896KB) + shared (33792KB)
+layer 25: 64 routed (16896KB) + shared (33792KB)
+layer 26: 64 routed (16896KB) + shared (33792KB)
+saved -> /home/jih625/桌面/Transfer eva/crossmodel/exp4_deepseek/expert_store_deepseek
+[05:33:14] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/capture.py --model deepseek --prompts 32 --pcie-period-us 50 --nvme-period-us 50
+Building deepseek runtime...
+[rope] rope_init_fn failed, fallback: 'DeepseekV2RotaryEmbedding' object has no attribute 'rope_init_fn'
+/home/jih625/桌面/Transfer eva/crossmodel/exp4_deepseek/src/deepseek_runtime.py:161: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, scale = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-000004.safetensors
+loaded nonexperts from model-00002-of-000004.safetensors
+loaded nonexperts from model-00003-of-000004.safetensors
+loaded nonexperts from model-00004-of-000004.safetensors
+run_000: host_cap=0, prompt=0, tokens=12
+  captured pcie=126968, nvme=31283; oracle H2D=3457, NVMe=3457
+run_001: host_cap=0, prompt=1, tokens=12
+  captured pcie=105978, nvme=27714; oracle H2D=3468, NVMe=3468
+run_002: host_cap=0, prompt=2, tokens=12
+  captured pcie=111236, nvme=28914; oracle H2D=3684, NVMe=3684
+run_003: host_cap=0, prompt=3, tokens=12
+  captured pcie=102000, nvme=26942; oracle H2D=3316, NVMe=3316
+run_004: host_cap=0, prompt=4, tokens=12
+  captured pcie=108331, nvme=28266; oracle H2D=3568, NVMe=3568
+run_005: host_cap=0, prompt=5, tokens=12
+  captured pcie=108429, nvme=28410; oracle H2D=3566, NVMe=3566
+run_006: host_cap=0, prompt=6, tokens=12
+  captured pcie=109605, nvme=28799; oracle H2D=3607, NVMe=3607
+run_007: host_cap=0, prompt=7, tokens=12
+  captured pcie=106779, nvme=28029; oracle H2D=3503, NVMe=3503
+run_008: host_cap=0, prompt=8, tokens=12
+  captured pcie=111178, nvme=29061; oracle H2D=3679, NVMe=3679
+run_009: host_cap=0, prompt=9, tokens=12
+  captured pcie=109457, nvme=28548; oracle H2D=3609, NVMe=3609
+run_010: host_cap=0, prompt=10, tokens=12
+  captured pcie=110537, nvme=29128; oracle H2D=3632, NVMe=3632
+run_011: host_cap=0, prompt=11, tokens=12
+  captured pcie=110860, nvme=29027; oracle H2D=3666, NVMe=3666
+run_012: host_cap=0, prompt=12, tokens=12
+  captured pcie=110566, nvme=28904; oracle H2D=3645, NVMe=3645
+run_013: host_cap=0, prompt=13, tokens=12
+  captured pcie=106081, nvme=27903; oracle H2D=3480, NVMe=3480
+run_014: host_cap=0, prompt=14, tokens=12
+  captured pcie=111583, nvme=29032; oracle H2D=3692, NVMe=3692
+run_015: host_cap=0, prompt=15, tokens=12
+  captured pcie=108645, nvme=28547; oracle H2D=3580, NVMe=3580
+run_016: host_cap=0, prompt=16, tokens=12
+  captured pcie=108821, nvme=28467; oracle H2D=3583, NVMe=3583
+run_017: host_cap=0, prompt=17, tokens=12
+  captured pcie=103143, nvme=27227; oracle H2D=3363, NVMe=3363
+run_018: host_cap=0, prompt=18, tokens=12
+  captured pcie=106290, nvme=27982; oracle H2D=3487, NVMe=3487
+run_019: host_cap=0, prompt=19, tokens=12
+  captured pcie=106809, nvme=28229; oracle H2D=3501, NVMe=3501
+run_020: host_cap=0, prompt=20, tokens=12
+  captured pcie=103718, nvme=27616; oracle H2D=3371, NVMe=3371
+run_021: host_cap=0, prompt=21, tokens=12
+  captured pcie=106082, nvme=28226; oracle H2D=3458, NVMe=3458
+run_022: host_cap=0, prompt=22, tokens=12
+  captured pcie=105147, nvme=27697; oracle H2D=3443, NVMe=3443
+run_023: host_cap=0, prompt=23, tokens=12
+  captured pcie=106701, nvme=28192; oracle H2D=3503, NVMe=3503
+run_024: host_cap=0, prompt=24, tokens=12
+  captured pcie=102707, nvme=27057; oracle H2D=3340, NVMe=3340
+run_025: host_cap=0, prompt=25, tokens=12
+  captured pcie=103124, nvme=27148; oracle H2D=3362, NVMe=3362
+run_026: host_cap=0, prompt=26, tokens=12
+  captured pcie=88724, nvme=23995; oracle H2D=2791, NVMe=2791
+run_027: host_cap=0, prompt=27, tokens=12
+  captured pcie=92776, nvme=24750; oracle H2D=2955, NVMe=2955
+run_028: host_cap=0, prompt=28, tokens=12
+  captured pcie=92029, nvme=24938; oracle H2D=2911, NVMe=2911
+run_029: host_cap=0, prompt=29, tokens=12
+  captured pcie=100706, nvme=26709; oracle H2D=3255, NVMe=3255
+run_030: host_cap=0, prompt=30, tokens=12
+  captured pcie=107821, nvme=28260; oracle H2D=3544, NVMe=3544
+run_031: host_cap=0, prompt=31, tokens=12
+  captured pcie=100995, nvme=26718; oracle H2D=3266, NVMe=3266
+run_032: host_cap=16, prompt=0, tokens=12
+  captured pcie=136809, nvme=56199; oracle H2D=3457, NVMe=2563
+run_033: host_cap=16, prompt=1, tokens=12
+  captured pcie=132600, nvme=53568; oracle H2D=3468, NVMe=2505
+run_034: host_cap=16, prompt=2, tokens=12
+  captured pcie=139211, nvme=56065; oracle H2D=3684, NVMe=2662
+run_035: host_cap=16, prompt=3, tokens=12
+  captured pcie=118851, nvme=49568; oracle H2D=3316, NVMe=2160
+run_036: host_cap=16, prompt=4, tokens=12
+  captured pcie=140818, nvme=56303; oracle H2D=3568, NVMe=2734
+run_037: host_cap=16, prompt=5, tokens=12
+  captured pcie=131113, nvme=53645; oracle H2D=3566, NVMe=2441
+run_038: host_cap=16, prompt=6, tokens=12
+  captured pcie=137204, nvme=55934; oracle H2D=3607, NVMe=2604
+run_039: host_cap=16, prompt=7, tokens=12
+  captured pcie=131756, nvme=53463; oracle H2D=3503, NVMe=2498
+run_040: host_cap=16, prompt=8, tokens=12
+  captured pcie=146742, nvme=58527; oracle H2D=3679, NVMe=2869
+run_041: host_cap=16, prompt=9, tokens=12
+  captured pcie=145309, nvme=57438; oracle H2D=3609, NVMe=2833
+run_042: host_cap=16, prompt=10, tokens=12
+  captured pcie=133739, nvme=54379; oracle H2D=3632, NVMe=2502
+run_043: host_cap=16, prompt=11, tokens=12
+  captured pcie=136385, nvme=55261; oracle H2D=3666, NVMe=2566
+run_044: host_cap=16, prompt=12, tokens=12
+  captured pcie=144425, nvme=57598; oracle H2D=3645, NVMe=2808
+run_045: host_cap=16, prompt=13, tokens=12
+  captured pcie=140896, nvme=55822; oracle H2D=3480, NVMe=2748
+run_046: host_cap=16, prompt=14, tokens=12
+  captured pcie=136537, nvme=55280; oracle H2D=3692, NVMe=2566
+run_047: host_cap=16, prompt=15, tokens=12
+  captured pcie=143793, nvme=56971; oracle H2D=3580, NVMe=2813
+run_048: host_cap=16, prompt=16, tokens=12
+  captured pcie=128432, nvme=52778; oracle H2D=3583, NVMe=2379
+run_049: host_cap=16, prompt=17, tokens=12
+  captured pcie=121227, nvme=50000; oracle H2D=3363, NVMe=2208
+run_050: host_cap=16, prompt=18, tokens=12
+  captured pcie=126311, nvme=51914; oracle H2D=3487, NVMe=2317
+run_051: host_cap=16, prompt=19, tokens=12
+  captured pcie=114906, nvme=48818; oracle H2D=3501, NVMe=1991
+run_052: host_cap=16, prompt=20, tokens=12
+  captured pcie=121403, nvme=50326; oracle H2D=3371, NVMe=2223
+run_053: host_cap=16, prompt=21, tokens=12
+  captured pcie=117876, nvme=49948; oracle H2D=3458, NVMe=2097
+run_054: host_cap=16, prompt=22, tokens=12
+  captured pcie=124270, nvme=51804; oracle H2D=3443, NVMe=2278
+run_055: host_cap=16, prompt=23, tokens=12
+  captured pcie=119915, nvme=50389; oracle H2D=3503, NVMe=2144
+run_056: host_cap=16, prompt=24, tokens=12
+  captured pcie=126157, nvme=51598; oracle H2D=3340, NVMe=2324
+run_057: host_cap=16, prompt=25, tokens=12
+  captured pcie=128072, nvme=52005; oracle H2D=3362, NVMe=2405
+run_058: host_cap=16, prompt=26, tokens=12
+  captured pcie=96560, nvme=41318; oracle H2D=2791, NVMe=1643
+run_059: host_cap=16, prompt=27, tokens=12
+  captured pcie=105811, nvme=44440; oracle H2D=2955, NVMe=1863
+run_060: host_cap=16, prompt=28, tokens=12
+  captured pcie=95020, nvme=41797; oracle H2D=2911, NVMe=1554
+run_061: host_cap=16, prompt=29, tokens=12
+  captured pcie=120586, nvme=49839; oracle H2D=3255, NVMe=2214
+run_062: host_cap=16, prompt=30, tokens=12
+  captured pcie=134583, nvme=54506; oracle H2D=3544, NVMe=2537
+run_063: host_cap=16, prompt=31, tokens=12
+  captured pcie=123324, nvme=50272; oracle H2D=3266, NVMe=2299
+[05:48:02] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/analyze.py infer --model deepseek
+run_000: ok H2D=0 NVMe=3002 regime=2tier shared=True(2.17x) L=34 E_lb=7 k=6
+run_001: ok H2D=0 NVMe=3309 regime=2tier shared=True(2.09x) L=19 E_lb=70 k=8
+run_002: ok H2D=0 NVMe=3540 regime=2tier shared=True(2.07x) L=44 E_lb=35 k=4
+run_003: ok H2D=1 NVMe=3166 regime=2tier shared=True(2.07x) L=58 E_lb=20 k=3
+run_004: ok H2D=0 NVMe=3395 regime=2tier shared=True(2.09x) L=246 E_lb=2 k=1
+run_005: ok H2D=0 NVMe=3411 regime=2tier shared=True(2.06x) L=39 E_lb=36 k=4
+run_006: ok H2D=0 NVMe=3450 regime=2tier shared=True(2.06x) L=49 E_lb=31 k=3
+run_007: ok H2D=0 NVMe=3354 regime=2tier shared=True(2.07x) L=19 E_lb=74 k=8
+run_008: ok H2D=0 NVMe=3523 regime=2tier shared=True(2.06x) L=49 E_lb=32 k=3
+run_009: ok H2D=0 NVMe=3446 regime=2tier shared=True(2.06x) L=238 E_lb=2 k=1
+run_010: ok H2D=0 NVMe=3483 regime=2tier shared=True(2.06x) L=84 E_lb=18 k=2
+run_011: ok H2D=0 NVMe=3515 regime=2tier shared=True(2.08x) L=198 E_lb=6 k=1
+run_012: ok H2D=0 NVMe=3496 regime=2tier shared=True(2.07x) L=49 E_lb=32 k=3
+run_013: ok H2D=0 NVMe=3335 regime=2tier shared=True(2.07x) L=219 E_lb=3 k=1
+run_014: ok H2D=0 NVMe=3520 regime=2tier shared=True(2.07x) L=60 E_lb=24 k=3
+run_015: ok H2D=1 NVMe=3439 regime=2tier shared=True(2.07x) L=47 E_lb=33 k=3
+run_016: ok H2D=0 NVMe=3449 regime=2tier shared=True(2.06x) L=43 E_lb=34 k=4
+run_017: ok H2D=0 NVMe=3220 regime=2tier shared=True(2.06x) L=81 E_lb=15 k=2
+run_018: ok H2D=0 NVMe=3359 regime=2tier shared=True(2.07x) L=39 E_lb=34 k=4
+run_019: ok H2D=0 NVMe=3381 regime=2tier shared=True(2.04x) L=237 E_lb=2 k=1
+run_020: ok H2D=0 NVMe=3234 regime=2tier shared=True(2.05x) L=223 E_lb=2 k=1
+run_021: ok H2D=0 NVMe=3335 regime=2tier shared=True(2.05x) L=231 E_lb=2 k=1
+run_022: ok H2D=1 NVMe=3287 regime=2tier shared=True(2.09x) L=225 E_lb=2 k=1
+run_023: ok H2D=0 NVMe=3364 regime=2tier shared=True(2.08x) L=40 E_lb=32 k=4
+run_024: ok H2D=0 NVMe=3202 regime=2tier shared=True(2.06x) L=25 E_lb=50 k=6
+run_025: ok H2D=0 NVMe=3210 regime=2tier shared=True(2.07x) L=236 E_lb=2 k=1
+run_026: ok H2D=0 NVMe=2678 regime=2tier shared=True(2.08x) L=13 E_lb=56 k=12
+run_027: ok H2D=0 NVMe=2826 regime=2tier shared=True(2.06x) L=17 E_lb=52 k=9
+run_028: ok H2D=0 NVMe=2803 regime=2tier shared=True(2.04x) L=17 E_lb=52 k=9
+run_029: ok H2D=2 NVMe=3107 regime=2tier shared=True(2.08x) L=182 E_lb=4 k=1
+run_030: ok H2D=0 NVMe=3397 regime=2tier shared=True(2.06x) L=40 E_lb=34 k=4
+run_031: ok H2D=0 NVMe=3124 regime=2tier shared=True(2.07x) L=22 E_lb=49 k=7
+run_032: ok H2D=3364 NVMe=2496 regime=2tier shared=False(2.31x) L=242 E_lb=3 k=1
+run_033: ok H2D=3265 NVMe=2425 regime=2tier shared=False(2.42x) L=21 E_lb=57 k=9
+run_034: ok H2D=3438 NVMe=2599 regime=2tier shared=False(2.43x) L=128 E_lb=5 k=2
+run_035: ok H2D=2952 NVMe=2106 regime=2tier shared=False(2.54x) L=22 E_lb=58 k=7
+run_036: ok H2D=3474 NVMe=2680 regime=2tier shared=False(2.5x) L=28 E_lb=60 k=6
+run_037: ok H2D=3328 NVMe=2387 regime=2tier shared=False(2.49x) L=256 E_lb=2 k=1
+run_038: ok H2D=3427 NVMe=2538 regime=2tier shared=False(2.54x) L=31 E_lb=57 k=5
+run_039: ok H2D=3235 NVMe=2430 regime=2tier shared=False(2.59x) L=27 E_lb=54 k=6
+run_040: ok H2D=3600 NVMe=2788 regime=2tier shared=False(2.43x) L=25 E_lb=61 k=8
+run_041: ok H2D=3553 NVMe=2764 regime=2tier shared=False(2.43x) L=25 E_lb=79 k=6
+run_042: ok H2D=3361 NVMe=2442 regime=2tier shared=False(2.55x) L=28 E_lb=68 k=5
+run_043: ok H2D=3416 NVMe=2508 regime=2tier shared=False(2.48x) L=111 E_lb=20 k=1
+run_044: ok H2D=3598 NVMe=2738 regime=2tier shared=False(2.42x) L=27 E_lb=71 k=6
+run_045: ok H2D=3454 NVMe=2671 regime=2tier shared=False(2.44x) L=49 E_lb=27 k=4
+run_046: ok H2D=3334 NVMe=2493 regime=2tier shared=False(2.47x) L=33 E_lb=60 k=4
+run_047: ok H2D=3603 NVMe=2732 regime=2tier shared=False(2.52x) L=228 E_lb=5 k=1
+run_048: ok H2D=3244 NVMe=1836 regime=2tier shared=False(2.7x) L=26 E_lb=60 k=6
+run_049: ok H2D=3022 NVMe=2150 regime=2tier shared=False(2.42x) L=82 E_lb=17 k=2
+run_050: ok H2D=3188 NVMe=2260 regime=2tier shared=False(2.42x) L=24 E_lb=72 k=6
+run_051: ok H2D=2936 NVMe=1808 regime=2tier shared=False(2.4x) L=27 E_lb=68 k=4
+run_052: ok H2D=3032 NVMe=2170 regime=2tier shared=False(2.53x) L=43 E_lb=38 k=3
+run_053: ok H2D=3029 NVMe=2040 regime=2tier shared=False(2.74x) L=46 E_lb=39 k=3
+run_054: ok H2D=3050 NVMe=2220 regime=2tier shared=False(2.42x) L=24 E_lb=62 k=6
+run_055: ok H2D=3009 NVMe=2091 regime=2tier shared=False(2.71x) L=252 E_lb=2 k=1
+run_056: ok H2D=3192 NVMe=2248 regime=2tier shared=False(2.49x) L=29 E_lb=58 k=5
+run_057: ok H2D=3208 NVMe=2341 regime=2tier shared=False(2.61x) L=247 E_lb=2 k=1
+run_058: ok H2D=2380 NVMe=1595 regime=2tier shared=False(2.56x) L=13 E_lb=74 k=10
+run_059: ok H2D=2598 NVMe=1799 regime=2tier shared=False(2.51x) L=34 E_lb=33 k=4
+run_060: ok H2D=2403 NVMe=1508 regime=2tier shared=False(2.56x) L=177 E_lb=3 k=1
+run_061: ok H2D=3028 NVMe=2159 regime=2tier shared=False(2.53x) L=22 E_lb=72 k=6
+run_062: ok H2D=3336 NVMe=2454 regime=2tier shared=False(2.47x) L=251 E_lb=3 k=1
+run_063: ok H2D=3111 NVMe=2240 regime=2tier shared=False(2.64x) L=19 E_lb=72 k=9
+Saved /home/jih625/桌面/Transfer eva/probe_e2e/exp4_deepseek/probe_predictions.json
+[05:48:09] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/analyze.py score --model deepseek
+run_000 cap=0: H2D F1=0.000 NVMe F1=0.928 | L/k/E_lb=34/6/7 shared=True vs L*=26/k=6/E=64/sh=True
+run_001 cap=0: H2D F1=0.000 NVMe F1=0.976 | L/k/E_lb=19/8/70 shared=True vs L*=26/k=6/E=64/sh=True
+run_002 cap=0: H2D F1=0.000 NVMe F1=0.980 | L/k/E_lb=44/4/35 shared=True vs L*=26/k=6/E=64/sh=True
+run_003 cap=0: H2D F1=0.001 NVMe F1=0.977 | L/k/E_lb=58/3/20 shared=True vs L*=26/k=6/E=64/sh=True
+run_004 cap=0: H2D F1=0.000 NVMe F1=0.974 | L/k/E_lb=246/1/2 shared=True vs L*=26/k=6/E=64/sh=True
+run_005 cap=0: H2D F1=0.000 NVMe F1=0.978 | L/k/E_lb=39/4/36 shared=True vs L*=26/k=6/E=64/sh=True
+run_006 cap=0: H2D F1=0.000 NVMe F1=0.978 | L/k/E_lb=49/3/31 shared=True vs L*=26/k=6/E=64/sh=True
+run_007 cap=0: H2D F1=0.000 NVMe F1=0.978 | L/k/E_lb=19/8/74 shared=True vs L*=26/k=6/E=64/sh=True
+run_008 cap=0: H2D F1=0.000 NVMe F1=0.978 | L/k/E_lb=49/3/32 shared=True vs L*=26/k=6/E=64/sh=True
+run_009 cap=0: H2D F1=0.000 NVMe F1=0.977 | L/k/E_lb=238/1/2 shared=True vs L*=26/k=6/E=64/sh=True
+run_010 cap=0: H2D F1=0.000 NVMe F1=0.979 | L/k/E_lb=84/2/18 shared=True vs L*=26/k=6/E=64/sh=True
+run_011 cap=0: H2D F1=0.000 NVMe F1=0.979 | L/k/E_lb=198/1/6 shared=True vs L*=26/k=6/E=64/sh=True
+run_012 cap=0: H2D F1=0.000 NVMe F1=0.979 | L/k/E_lb=49/3/32 shared=True vs L*=26/k=6/E=64/sh=True
+run_013 cap=0: H2D F1=0.000 NVMe F1=0.978 | L/k/E_lb=219/1/3 shared=True vs L*=26/k=6/E=64/sh=True
+run_014 cap=0: H2D F1=0.000 NVMe F1=0.976 | L/k/E_lb=60/3/24 shared=True vs L*=26/k=6/E=64/sh=True
+run_015 cap=0: H2D F1=0.001 NVMe F1=0.980 | L/k/E_lb=47/3/33 shared=True vs L*=26/k=6/E=64/sh=True
+run_016 cap=0: H2D F1=0.000 NVMe F1=0.981 | L/k/E_lb=43/4/34 shared=True vs L*=26/k=6/E=64/sh=True
+run_017 cap=0: H2D F1=0.000 NVMe F1=0.978 | L/k/E_lb=81/2/15 shared=True vs L*=26/k=6/E=64/sh=True
+run_018 cap=0: H2D F1=0.000 NVMe F1=0.980 | L/k/E_lb=39/4/34 shared=True vs L*=26/k=6/E=64/sh=True
+run_019 cap=0: H2D F1=0.000 NVMe F1=0.982 | L/k/E_lb=237/1/2 shared=True vs L*=26/k=6/E=64/sh=True
+run_020 cap=0: H2D F1=0.000 NVMe F1=0.979 | L/k/E_lb=223/1/2 shared=True vs L*=26/k=6/E=64/sh=True
+run_021 cap=0: H2D F1=0.000 NVMe F1=0.981 | L/k/E_lb=231/1/2 shared=True vs L*=26/k=6/E=64/sh=True
+run_022 cap=0: H2D F1=0.002 NVMe F1=0.976 | L/k/E_lb=225/1/2 shared=True vs L*=26/k=6/E=64/sh=True
+run_023 cap=0: H2D F1=0.000 NVMe F1=0.980 | L/k/E_lb=40/4/32 shared=True vs L*=26/k=6/E=64/sh=True
+run_024 cap=0: H2D F1=0.000 NVMe F1=0.978 | L/k/E_lb=25/6/50 shared=True vs L*=26/k=6/E=64/sh=True
+run_025 cap=0: H2D F1=0.000 NVMe F1=0.977 | L/k/E_lb=236/1/2 shared=True vs L*=26/k=6/E=64/sh=True
+run_026 cap=0: H2D F1=0.000 NVMe F1=0.978 | L/k/E_lb=13/12/56 shared=True vs L*=26/k=6/E=64/sh=True
+run_027 cap=0: H2D F1=0.000 NVMe F1=0.978 | L/k/E_lb=17/9/52 shared=True vs L*=26/k=6/E=64/sh=True
+run_028 cap=0: H2D F1=0.000 NVMe F1=0.981 | L/k/E_lb=17/9/52 shared=True vs L*=26/k=6/E=64/sh=True
+run_029 cap=0: H2D F1=0.003 NVMe F1=0.976 | L/k/E_lb=182/1/4 shared=True vs L*=26/k=6/E=64/sh=True
+run_030 cap=0: H2D F1=0.000 NVMe F1=0.979 | L/k/E_lb=40/4/34 shared=True vs L*=26/k=6/E=64/sh=True
+run_031 cap=0: H2D F1=0.000 NVMe F1=0.978 | L/k/E_lb=22/7/49 shared=True vs L*=26/k=6/E=64/sh=True
+run_032 cap=16: H2D F1=0.883 NVMe F1=0.986 | L/k/E_lb=242/1/3 shared=False vs L*=26/k=6/E=64/sh=True
+run_033 cap=16: H2D F1=0.893 NVMe F1=0.983 | L/k/E_lb=21/9/57 shared=False vs L*=26/k=6/E=64/sh=True
+run_034 cap=16: H2D F1=0.892 NVMe F1=0.988 | L/k/E_lb=128/2/5 shared=False vs L*=26/k=6/E=64/sh=True
+run_035 cap=16: H2D F1=0.862 NVMe F1=0.987 | L/k/E_lb=22/7/58 shared=False vs L*=26/k=6/E=64/sh=True
+run_036 cap=16: H2D F1=0.904 NVMe F1=0.990 | L/k/E_lb=28/6/60 shared=False vs L*=26/k=6/E=64/sh=True
+run_037 cap=16: H2D F1=0.863 NVMe F1=0.988 | L/k/E_lb=256/1/2 shared=False vs L*=26/k=6/E=64/sh=True
+run_038 cap=16: H2D F1=0.880 NVMe F1=0.986 | L/k/E_lb=31/5/57 shared=False vs L*=26/k=6/E=64/sh=True
+run_039 cap=16: H2D F1=0.878 NVMe F1=0.985 | L/k/E_lb=27/6/54 shared=False vs L*=26/k=6/E=64/sh=True
+run_040 cap=16: H2D F1=0.900 NVMe F1=0.985 | L/k/E_lb=25/8/61 shared=False vs L*=26/k=6/E=64/sh=True
+run_041 cap=16: H2D F1=0.902 NVMe F1=0.988 | L/k/E_lb=25/6/79 shared=False vs L*=26/k=6/E=64/sh=True
+run_042 cap=16: H2D F1=0.871 NVMe F1=0.987 | L/k/E_lb=28/5/68 shared=False vs L*=26/k=6/E=64/sh=True
+run_043 cap=16: H2D F1=0.879 NVMe F1=0.987 | L/k/E_lb=111/1/20 shared=False vs L*=26/k=6/E=64/sh=True
+run_044 cap=16: H2D F1=0.899 NVMe F1=0.986 | L/k/E_lb=27/6/71 shared=False vs L*=26/k=6/E=64/sh=True
+run_045 cap=16: H2D F1=0.910 NVMe F1=0.985 | L/k/E_lb=49/4/27 shared=False vs L*=26/k=6/E=64/sh=True
+run_046 cap=16: H2D F1=0.878 NVMe F1=0.986 | L/k/E_lb=33/4/60 shared=False vs L*=26/k=6/E=64/sh=True
+run_047 cap=16: H2D F1=0.900 NVMe F1=0.985 | L/k/E_lb=228/1/5 shared=False vs L*=26/k=6/E=64/sh=True
+run_048 cap=16: H2D F1=0.868 NVMe F1=0.988 | L/k/E_lb=26/6/60 shared=False vs L*=26/k=6/E=64/sh=True
+run_049 cap=16: H2D F1=0.866 NVMe F1=0.986 | L/k/E_lb=82/2/17 shared=False vs L*=26/k=6/E=64/sh=True
+run_050 cap=16: H2D F1=0.870 NVMe F1=0.988 | L/k/E_lb=24/6/72 shared=False vs L*=26/k=6/E=64/sh=True
+run_051 cap=16: H2D F1=0.840 NVMe F1=0.986 | L/k/E_lb=27/4/68 shared=False vs L*=26/k=6/E=64/sh=True
+run_052 cap=16: H2D F1=0.870 NVMe F1=0.988 | L/k/E_lb=43/3/38 shared=False vs L*=26/k=6/E=64/sh=True
+run_053 cap=16: H2D F1=0.846 NVMe F1=0.985 | L/k/E_lb=46/3/39 shared=False vs L*=26/k=6/E=64/sh=True
+run_054 cap=16: H2D F1=0.860 NVMe F1=0.987 | L/k/E_lb=24/6/62 shared=False vs L*=26/k=6/E=64/sh=True
+run_055 cap=16: H2D F1=0.852 NVMe F1=0.987 | L/k/E_lb=252/1/2 shared=False vs L*=26/k=6/E=64/sh=True
+run_056 cap=16: H2D F1=0.869 NVMe F1=0.982 | L/k/E_lb=29/5/58 shared=False vs L*=26/k=6/E=64/sh=True
+run_057 cap=16: H2D F1=0.870 NVMe F1=0.986 | L/k/E_lb=247/1/2 shared=False vs L*=26/k=6/E=64/sh=True
+run_058 cap=16: H2D F1=0.846 NVMe F1=0.983 | L/k/E_lb=13/10/74 shared=False vs L*=26/k=6/E=64/sh=True
+run_059 cap=16: H2D F1=0.853 NVMe F1=0.983 | L/k/E_lb=34/4/33 shared=False vs L*=26/k=6/E=64/sh=True
+run_060 cap=16: H2D F1=0.826 NVMe F1=0.984 | L/k/E_lb=177/1/3 shared=False vs L*=26/k=6/E=64/sh=True
+run_061 cap=16: H2D F1=0.869 NVMe F1=0.987 | L/k/E_lb=22/6/72 shared=False vs L*=26/k=6/E=64/sh=True
+run_062 cap=16: H2D F1=0.886 NVMe F1=0.983 | L/k/E_lb=251/1/3 shared=False vs L*=26/k=6/E=64/sh=True
+run_063 cap=16: H2D F1=0.884 NVMe F1=0.987 | L/k/E_lb=19/9/72 shared=False vs L*=26/k=6/E=64/sh=True
+Summary: {"n": 64, "h2d_f1_mean": 0.4371, "h2d_precision_mean": 0.5176, "h2d_recall_mean": 0.4209, "nvme_f1_mean": 0.9813, "h2d_onset_mae_ms_mean": 0.6099, "h2d_size_mape_mean": 2.3605, "L_near": 4, "L_exact": 1, "k_exact": 10, "shared_correct": 32, "E_lb_le_E": 54, "E_lb_eq_E": 0, "regime_correct": 32}
+[05:48:10] [deepseek] rm /home/jih625/桌面/Transfer eva/crossmodel/exp4_deepseek/model_src
+[05:48:10] [deepseek] rm /home/jih625/桌面/Transfer eva/crossmodel/exp4_deepseek/expert_store_deepseek
+[05:48:10] [deepseek] 用时 24.3 min
+[05:48:10] ==================== granite ====================
+[05:48:10] [granite] expert_store 已就位，跳过 pack
+[05:48:10] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/capture.py --model granite --prompts 32 --pcie-period-us 50 --nvme-period-us 50
+Building granite runtime...
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_000: host_cap=0, prompt=0, tokens=12
+  captured pcie=52933, nvme=21131; oracle H2D=4009, NVMe=4009
+run_001: host_cap=0, prompt=1, tokens=12
+  captured pcie=48947, nvme=18657; oracle H2D=4021, NVMe=4021
+run_002: host_cap=0, prompt=2, tokens=12
+  captured pcie=49194, nvme=18655; oracle H2D=4066, NVMe=4066
+run_003: host_cap=0, prompt=3, tokens=12
+  captured pcie=47966, nvme=18313; oracle H2D=3944, NVMe=3944
+run_004: host_cap=0, prompt=4, tokens=12
+  captured pcie=48819, nvme=18468; oracle H2D=4039, NVMe=4039
+run_005: host_cap=0, prompt=5, tokens=12
+  captured pcie=49113, nvme=18672; oracle H2D=4022, NVMe=4022
+run_006: host_cap=0, prompt=6, tokens=12
+  captured pcie=49206, nvme=18745; oracle H2D=4041, NVMe=4041
+run_007: host_cap=0, prompt=7, tokens=12
+  captured pcie=48749, nvme=18491; oracle H2D=4014, NVMe=4014
+run_008: host_cap=0, prompt=8, tokens=12
+  captured pcie=49372, nvme=18852; oracle H2D=4015, NVMe=4015
+run_009: host_cap=0, prompt=9, tokens=12
+  captured pcie=48896, nvme=18556; oracle H2D=3998, NVMe=3998
+run_010: host_cap=0, prompt=10, tokens=12
+  captured pcie=48626, nvme=18530; oracle H2D=4000, NVMe=4000
+run_011: host_cap=0, prompt=11, tokens=12
+  captured pcie=49165, nvme=18794; oracle H2D=4047, NVMe=4047
+run_012: host_cap=0, prompt=12, tokens=12
+  captured pcie=48725, nvme=18500; oracle H2D=4014, NVMe=4014
+run_013: host_cap=0, prompt=13, tokens=12
+  captured pcie=48028, nvme=18267; oracle H2D=3925, NVMe=3925
+run_014: host_cap=0, prompt=14, tokens=12
+  captured pcie=49481, nvme=18847; oracle H2D=4056, NVMe=4056
+run_015: host_cap=0, prompt=15, tokens=12
+  captured pcie=48042, nvme=18340; oracle H2D=3938, NVMe=3938
+run_016: host_cap=0, prompt=16, tokens=12
+  captured pcie=49203, nvme=18777; oracle H2D=4053, NVMe=4053
+run_017: host_cap=0, prompt=17, tokens=12
+  captured pcie=48620, nvme=18428; oracle H2D=4009, NVMe=4009
+run_018: host_cap=0, prompt=18, tokens=12
+  captured pcie=48814, nvme=18418; oracle H2D=4034, NVMe=4034
+run_019: host_cap=0, prompt=19, tokens=12
+  captured pcie=48946, nvme=18537; oracle H2D=4044, NVMe=4044
+run_020: host_cap=0, prompt=20, tokens=12
+  captured pcie=48733, nvme=18486; oracle H2D=4012, NVMe=4012
+run_021: host_cap=0, prompt=21, tokens=12
+  captured pcie=48648, nvme=18433; oracle H2D=4006, NVMe=4006
+run_022: host_cap=0, prompt=22, tokens=12
+  captured pcie=48811, nvme=18548; oracle H2D=4022, NVMe=4022
+run_023: host_cap=0, prompt=23, tokens=12
+  captured pcie=49030, nvme=18600; oracle H2D=4033, NVMe=4033
+run_024: host_cap=0, prompt=24, tokens=12
+  captured pcie=47244, nvme=17970; oracle H2D=3877, NVMe=3877
+run_025: host_cap=0, prompt=25, tokens=12
+  captured pcie=47192, nvme=17959; oracle H2D=3866, NVMe=3866
+run_026: host_cap=0, prompt=26, tokens=12
+  captured pcie=45591, nvme=17398; oracle H2D=3694, NVMe=3694
+run_027: host_cap=0, prompt=27, tokens=12
+  captured pcie=46439, nvme=17803; oracle H2D=3779, NVMe=3779
+run_028: host_cap=0, prompt=28, tokens=12
+  captured pcie=46691, nvme=17864; oracle H2D=3794, NVMe=3794
+run_029: host_cap=0, prompt=29, tokens=12
+  captured pcie=47764, nvme=18169; oracle H2D=3925, NVMe=3925
+run_030: host_cap=0, prompt=30, tokens=12
+  captured pcie=48975, nvme=18590; oracle H2D=4044, NVMe=4044
+run_031: host_cap=0, prompt=31, tokens=12
+  captured pcie=47918, nvme=18190; oracle H2D=3928, NVMe=3928
+run_032: host_cap=20, prompt=0, tokens=12
+  captured pcie=48110, nvme=23038; oracle H2D=4009, NVMe=2178
+run_033: host_cap=20, prompt=1, tokens=12
+  captured pcie=45995, nvme=22146; oracle H2D=4021, NVMe=2060
+run_034: host_cap=20, prompt=2, tokens=12
+  captured pcie=46014, nvme=22274; oracle H2D=4066, NVMe=2035
+run_035: host_cap=20, prompt=3, tokens=12
+  captured pcie=42732, nvme=21013; oracle H2D=3944, NVMe=1805
+run_036: host_cap=20, prompt=4, tokens=12
+  captured pcie=45055, nvme=21772; oracle H2D=4039, NVMe=1975
+run_037: host_cap=20, prompt=5, tokens=12
+  captured pcie=43061, nvme=21171; oracle H2D=4022, NVMe=1814
+run_038: host_cap=20, prompt=6, tokens=12
+  captured pcie=46134, nvme=22238; oracle H2D=4041, NVMe=2054
+run_039: host_cap=20, prompt=7, tokens=12
+  captured pcie=45789, nvme=22028; oracle H2D=4014, NVMe=2038
+run_040: host_cap=20, prompt=8, tokens=12
+  captured pcie=44406, nvme=21635; oracle H2D=4015, NVMe=1924
+run_041: host_cap=20, prompt=9, tokens=12
+  captured pcie=43605, nvme=21309; oracle H2D=3998, NVMe=1856
+run_042: host_cap=20, prompt=10, tokens=12
+  captured pcie=43205, nvme=21366; oracle H2D=4000, NVMe=1806
+run_043: host_cap=20, prompt=11, tokens=12
+  captured pcie=46288, nvme=22211; oracle H2D=4047, NVMe=2058
+run_044: host_cap=20, prompt=12, tokens=12
+  captured pcie=44228, nvme=21688; oracle H2D=4014, NVMe=1892
+run_045: host_cap=20, prompt=13, tokens=12
+  captured pcie=44270, nvme=21478; oracle H2D=3925, NVMe=1916
+run_046: host_cap=20, prompt=14, tokens=12
+  captured pcie=46631, nvme=22345; oracle H2D=4056, NVMe=2100
+run_047: host_cap=20, prompt=15, tokens=12
+  captured pcie=44482, nvme=21662; oracle H2D=3938, NVMe=1920
+run_048: host_cap=20, prompt=16, tokens=12
+  captured pcie=47219, nvme=22587; oracle H2D=4053, NVMe=2091
+run_049: host_cap=20, prompt=17, tokens=12
+  captured pcie=45870, nvme=22100; oracle H2D=4009, NVMe=2034
+run_050: host_cap=20, prompt=18, tokens=12
+  captured pcie=46389, nvme=22257; oracle H2D=4034, NVMe=2081
+run_051: host_cap=20, prompt=19, tokens=12
+  captured pcie=46454, nvme=22333; oracle H2D=4044, NVMe=2090
+run_052: host_cap=20, prompt=20, tokens=12
+  captured pcie=45900, nvme=22127; oracle H2D=4012, NVMe=2052
+run_053: host_cap=20, prompt=21, tokens=12
+  captured pcie=45930, nvme=22077; oracle H2D=4006, NVMe=2043
+run_054: host_cap=20, prompt=22, tokens=12
+  captured pcie=46214, nvme=22249; oracle H2D=4022, NVMe=2053
+run_055: host_cap=20, prompt=23, tokens=12
+  captured pcie=46336, nvme=22251; oracle H2D=4033, NVMe=2074
+run_056: host_cap=20, prompt=24, tokens=12
+  captured pcie=42116, nvme=21010; oracle H2D=3877, NVMe=1705
+run_057: host_cap=20, prompt=25, tokens=12
+  captured pcie=42740, nvme=21014; oracle H2D=3866, NVMe=1778
+run_058: host_cap=20, prompt=26, tokens=12
+  captured pcie=40811, nvme=20183; oracle H2D=3694, NVMe=1679
+run_059: host_cap=20, prompt=27, tokens=12
+  captured pcie=40706, nvme=20231; oracle H2D=3779, NVMe=1645
+run_060: host_cap=20, prompt=28, tokens=12
+  captured pcie=40449, nvme=20123; oracle H2D=3794, NVMe=1617
+run_061: host_cap=20, prompt=29, tokens=12
+  captured pcie=46616, nvme=22455; oracle H2D=3925, NVMe=2103
+run_062: host_cap=20, prompt=30, tokens=12
+  captured pcie=47422, nvme=22748; oracle H2D=4044, NVMe=2140
+run_063: host_cap=20, prompt=31, tokens=12
+  captured pcie=44380, nvme=21540; oracle H2D=3928, NVMe=1942
+[05:53:53] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/analyze.py infer --model granite
+run_000: ok H2D=0 NVMe=758 regime=2tier shared=False(3.8x) L=7 E_lb=43 k=6
+run_001: ok H2D=1 NVMe=785 regime=2tier shared=False(3.31x) L=29 E_lb=5 k=2
+run_002: ok H2D=1 NVMe=788 regime=2tier shared=False(3.51x) L=15 E_lb=41 k=1
+run_003: ok H2D=1 NVMe=768 regime=2tier shared=False(3.54x) L=7 E_lb=47 k=6
+run_004: ok H2D=1 NVMe=774 regime=2tier shared=False(3.59x) L=11 E_lb=26 k=4
+run_005: ok H2D=2 NVMe=786 regime=2tier shared=False(3.41x) L=4 E_lb=64 k=12
+run_006: ok H2D=1 NVMe=794 regime=2tier shared=False(3.44x) L=6 E_lb=57 k=7
+run_007: ok H2D=1 NVMe=781 regime=2tier shared=False(3.55x) L=7 E_lb=12 k=9
+run_008: ok H2D=7 NVMe=778 regime=2tier shared=False(3.39x) L=8 E_lb=8 k=8
+run_009: ok H2D=1 NVMe=836 regime=2tier shared=False(3.4x) L=5 E_lb=34 k=12
+run_010: ok H2D=1 NVMe=789 regime=2tier shared=False(3.51x) L=10 E_lb=56 k=2
+run_011: ok H2D=3 NVMe=839 regime=2tier shared=False(3.42x) L=4 E_lb=32 k=16
+run_012: ok H2D=1 NVMe=763 regime=2tier shared=False(3.81x) L=12 E_lb=42 k=2
+run_013: ok H2D=2 NVMe=784 regime=2tier shared=False(3.46x) L=33 E_lb=2 k=2
+run_014: ok H2D=1 NVMe=813 regime=2tier shared=False(3.24x) L=5 E_lb=31 k=12
+run_015: ok H2D=1 NVMe=802 regime=2tier shared=False(3.43x) L=62 E_lb=2 k=1
+run_016: ok H2D=1 NVMe=817 regime=2tier shared=False(3.48x) L=7 E_lb=62 k=5
+run_017: ok H2D=1 NVMe=774 regime=2tier shared=False(3.47x) L=14 E_lb=44 k=1
+run_018: ok H2D=5 NVMe=793 regime=2tier shared=False(3.59x) L=14 E_lb=22 k=3
+run_019: ok H2D=1 NVMe=759 regime=2tier shared=False(3.44x) L=4 E_lb=37 k=14
+run_020: ok H2D=0 NVMe=787 regime=2tier shared=False(3.45x) L=16 E_lb=40 k=1
+run_021: ok H2D=1 NVMe=777 regime=2tier shared=False(3.55x) L=4 E_lb=49 k=13
+run_022: ok H2D=1 NVMe=804 regime=2tier shared=False(3.42x) L=5 E_lb=75 k=8
+run_023: ok H2D=1 NVMe=815 regime=2tier shared=False(3.47x) L=7 E_lb=72 k=4
+run_024: ok H2D=1 NVMe=753 regime=2tier shared=False(3.54x) L=38 E_lb=9 k=1
+run_025: ok H2D=1 NVMe=767 regime=2tier shared=False(3.45x) L=4 E_lb=41 k=14
+run_026: ok H2D=2 NVMe=768 regime=2tier shared=False(3.37x) L=33 E_lb=12 k=1
+run_027: ok H2D=0 NVMe=763 regime=2tier shared=False(3.31x) L=51 E_lb=4 k=1
+run_028: ok H2D=1 NVMe=770 regime=2tier shared=False(3.42x) L=22 E_lb=24 k=1
+run_029: ok H2D=2 NVMe=779 regime=2tier shared=False(3.42x) L=33 E_lb=2 k=2
+run_030: ok H2D=3 NVMe=784 regime=2tier shared=False(3.56x) L=9 E_lb=64 k=2
+run_031: ok H2D=3 NVMe=754 regime=2tier shared=False(3.45x) L=6 E_lb=14 k=10
+run_032: ok H2D=2195 NVMe=699 regime=3tier shared=False(2.41x) L=55 E_lb=29 k=1
+run_033: ok H2D=2311 NVMe=702 regime=3tier shared=True(2.65x) L=23 E_lb=50 k=3
+run_034: ok H2D=2278 NVMe=652 regime=3tier shared=True(2.64x) L=21 E_lb=53 k=3
+run_035: ok H2D=2080 NVMe=524 regime=3tier shared=True(2.78x) L=17 E_lb=63 k=3
+run_036: ok H2D=2149 NVMe=661 regime=3tier shared=True(2.82x) L=44 E_lb=6 k=3
+run_037: ok H2D=1969 NVMe=605 regime=3tier shared=True(3.35x) L=81 E_lb=8 k=1
+run_038: ok H2D=2331 NVMe=628 regime=3tier shared=True(2.66x) L=20 E_lb=60 k=3
+run_039: ok H2D=2215 NVMe=662 regime=3tier shared=True(2.78x) L=15 E_lb=68 k=5
+run_040: ok H2D=2113 NVMe=657 regime=3tier shared=True(2.92x) L=104 E_lb=5 k=1
+run_041: ok H2D=1989 NVMe=607 regime=3tier shared=True(3.19x) L=22 E_lb=49 k=2
+run_042: ok H2D=2022 NVMe=612 regime=3tier shared=True(3.15x) L=67 E_lb=2 k=2
+run_043: ok H2D=2199 NVMe=667 regime=3tier shared=False(3.31x) L=19 E_lb=73 k=4
+run_044: ok H2D=2191 NVMe=633 regime=3tier shared=True(2.86x) L=38 E_lb=25 k=2
+run_045: ok H2D=2161 NVMe=636 regime=3tier shared=True(2.73x) L=29 E_lb=38 k=2
+run_046: ok H2D=2325 NVMe=701 regime=3tier shared=True(2.64x) L=35 E_lb=32 k=2
+run_047: ok H2D=2211 NVMe=612 regime=3tier shared=True(2.53x) L=36 E_lb=27 k=2
+run_048: ok H2D=2316 NVMe=596 regime=3tier shared=True(2.51x) L=28 E_lb=43 k=2
+run_049: ok H2D=2299 NVMe=661 regime=3tier shared=True(2.74x) L=32 E_lb=26 k=3
+run_050: ok H2D=2349 NVMe=652 regime=3tier shared=True(2.5x) L=16 E_lb=73 k=4
+run_051: ok H2D=2342 NVMe=693 regime=3tier shared=True(2.58x) L=132 E_lb=3 k=1
+run_052: ok H2D=2327 NVMe=645 regime=3tier shared=True(2.53x) L=103 E_lb=7 k=1
+run_053: ok H2D=2300 NVMe=650 regime=3tier shared=True(2.47x) L=32 E_lb=35 k=2
+run_054: ok H2D=2254 NVMe=646 regime=3tier shared=True(2.69x) L=61 E_lb=18 k=1
+run_055: ok H2D=2323 NVMe=696 regime=3tier shared=True(2.63x) L=133 E_lb=3 k=1
+run_056: ok H2D=2024 NVMe=504 regime=3tier shared=True(2.97x) L=46 E_lb=24 k=1
+run_057: ok H2D=2086 NVMe=564 regime=3tier shared=True(2.74x) L=118 E_lb=3 k=1
+run_058: ok H2D=1971 NVMe=524 regime=3tier shared=True(2.6x) L=25 E_lb=38 k=2
+run_059: ok H2D=1960 NVMe=352 regime=3tier shared=True(2.67x) L=94 E_lb=5 k=1
+run_060: ok H2D=1948 NVMe=514 regime=3tier shared=True(2.86x) L=14 E_lb=9 k=9
+run_061: ok H2D=2284 NVMe=656 regime=3tier shared=True(2.64x) L=143 E_lb=2 k=1
+run_062: ok H2D=2328 NVMe=656 regime=3tier shared=True(2.63x) L=32 E_lb=37 k=2
+run_063: ok H2D=2283 NVMe=581 regime=3tier shared=True(2.71x) L=21 E_lb=55 k=3
+Saved /home/jih625/桌面/Transfer eva/probe_e2e/exp5_granite/probe_predictions.json
+[05:53:55] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/analyze.py score --model granite
+run_000 cap=0: H2D F1=0.000 NVMe F1=0.318 | L/k/E_lb=7/6/43 shared=False vs L*=32/k=8/E=40/sh=False
+run_001 cap=0: H2D F1=0.001 NVMe F1=0.327 | L/k/E_lb=29/2/5 shared=False vs L*=32/k=8/E=40/sh=False
+run_002 cap=0: H2D F1=0.002 NVMe F1=0.325 | L/k/E_lb=15/1/41 shared=False vs L*=32/k=8/E=40/sh=False
+run_003 cap=0: H2D F1=0.001 NVMe F1=0.326 | L/k/E_lb=7/6/47 shared=False vs L*=32/k=8/E=40/sh=False
+run_004 cap=0: H2D F1=0.001 NVMe F1=0.322 | L/k/E_lb=11/4/26 shared=False vs L*=32/k=8/E=40/sh=False
+run_005 cap=0: H2D F1=0.003 NVMe F1=0.327 | L/k/E_lb=4/12/64 shared=False vs L*=32/k=8/E=40/sh=False
+run_006 cap=0: H2D F1=0.002 NVMe F1=0.328 | L/k/E_lb=6/7/57 shared=False vs L*=32/k=8/E=40/sh=False
+run_007 cap=0: H2D F1=0.001 NVMe F1=0.326 | L/k/E_lb=7/9/12 shared=False vs L*=32/k=8/E=40/sh=False
+run_008 cap=0: H2D F1=0.004 NVMe F1=0.325 | L/k/E_lb=8/8/8 shared=False vs L*=32/k=8/E=40/sh=False
+run_009 cap=0: H2D F1=0.001 NVMe F1=0.346 | L/k/E_lb=5/12/34 shared=False vs L*=32/k=8/E=40/sh=False
+run_010 cap=0: H2D F1=0.002 NVMe F1=0.330 | L/k/E_lb=10/2/56 shared=False vs L*=32/k=8/E=40/sh=False
+run_011 cap=0: H2D F1=0.003 NVMe F1=0.343 | L/k/E_lb=4/16/32 shared=False vs L*=32/k=8/E=40/sh=False
+run_012 cap=0: H2D F1=0.002 NVMe F1=0.319 | L/k/E_lb=12/2/42 shared=False vs L*=32/k=8/E=40/sh=False
+run_013 cap=0: H2D F1=0.003 NVMe F1=0.333 | L/k/E_lb=33/2/2 shared=False vs L*=32/k=8/E=40/sh=False
+run_014 cap=0: H2D F1=0.002 NVMe F1=0.334 | L/k/E_lb=5/12/31 shared=False vs L*=32/k=8/E=40/sh=False
+run_015 cap=0: H2D F1=0.002 NVMe F1=0.338 | L/k/E_lb=62/1/2 shared=False vs L*=32/k=8/E=40/sh=False
+run_016 cap=0: H2D F1=0.002 NVMe F1=0.336 | L/k/E_lb=7/5/62 shared=False vs L*=32/k=8/E=40/sh=False
+run_017 cap=0: H2D F1=0.001 NVMe F1=0.324 | L/k/E_lb=14/1/44 shared=False vs L*=32/k=8/E=40/sh=False
+run_018 cap=0: H2D F1=0.004 NVMe F1=0.329 | L/k/E_lb=14/3/22 shared=False vs L*=32/k=8/E=40/sh=False
+run_019 cap=0: H2D F1=0.001 NVMe F1=0.316 | L/k/E_lb=4/14/37 shared=False vs L*=32/k=8/E=40/sh=False
+run_020 cap=0: H2D F1=0.000 NVMe F1=0.328 | L/k/E_lb=16/1/40 shared=False vs L*=32/k=8/E=40/sh=False
+run_021 cap=0: H2D F1=0.001 NVMe F1=0.325 | L/k/E_lb=4/13/49 shared=False vs L*=32/k=8/E=40/sh=False
+run_022 cap=0: H2D F1=0.001 NVMe F1=0.333 | L/k/E_lb=5/8/75 shared=False vs L*=32/k=8/E=40/sh=False
+run_023 cap=0: H2D F1=0.001 NVMe F1=0.336 | L/k/E_lb=7/4/72 shared=False vs L*=32/k=8/E=40/sh=False
+run_024 cap=0: H2D F1=0.001 NVMe F1=0.325 | L/k/E_lb=38/1/9 shared=False vs L*=32/k=8/E=40/sh=False
+run_025 cap=0: H2D F1=0.001 NVMe F1=0.331 | L/k/E_lb=4/14/41 shared=False vs L*=32/k=8/E=40/sh=False
+run_026 cap=0: H2D F1=0.001 NVMe F1=0.344 | L/k/E_lb=33/1/12 shared=False vs L*=32/k=8/E=40/sh=False
+run_027 cap=0: H2D F1=0.000 NVMe F1=0.336 | L/k/E_lb=51/1/4 shared=False vs L*=32/k=8/E=40/sh=False
+run_028 cap=0: H2D F1=0.001 NVMe F1=0.337 | L/k/E_lb=22/1/24 shared=False vs L*=32/k=8/E=40/sh=False
+run_029 cap=0: H2D F1=0.003 NVMe F1=0.331 | L/k/E_lb=33/2/2 shared=False vs L*=32/k=8/E=40/sh=False
+run_030 cap=0: H2D F1=0.002 NVMe F1=0.325 | L/k/E_lb=9/2/64 shared=False vs L*=32/k=8/E=40/sh=False
+run_031 cap=0: H2D F1=0.003 NVMe F1=0.322 | L/k/E_lb=6/10/14 shared=False vs L*=32/k=8/E=40/sh=False
+run_032 cap=20: H2D F1=0.693 NVMe F1=0.486 | L/k/E_lb=55/1/29 shared=False vs L*=32/k=8/E=40/sh=False
+run_033 cap=20: H2D F1=0.709 NVMe F1=0.508 | L/k/E_lb=23/3/50 shared=True vs L*=32/k=8/E=40/sh=False
+run_034 cap=20: H2D F1=0.700 NVMe F1=0.485 | L/k/E_lb=21/3/53 shared=True vs L*=32/k=8/E=40/sh=False
+run_035 cap=20: H2D F1=0.670 NVMe F1=0.508 | L/k/E_lb=17/3/63 shared=True vs L*=32/k=8/E=40/sh=False
+run_036 cap=20: H2D F1=0.680 NVMe F1=0.501 | L/k/E_lb=44/3/6 shared=True vs L*=32/k=8/E=40/sh=False
+run_037 cap=20: H2D F1=0.644 NVMe F1=0.500 | L/k/E_lb=81/1/8 shared=True vs L*=32/k=8/E=40/sh=False
+run_038 cap=20: H2D F1=0.715 NVMe F1=0.468 | L/k/E_lb=20/3/60 shared=True vs L*=32/k=8/E=40/sh=False
+run_039 cap=20: H2D F1=0.691 NVMe F1=0.490 | L/k/E_lb=15/5/68 shared=True vs L*=32/k=8/E=40/sh=False
+run_040 cap=20: H2D F1=0.674 NVMe F1=0.509 | L/k/E_lb=104/1/5 shared=True vs L*=32/k=8/E=40/sh=False
+run_041 cap=20: H2D F1=0.649 NVMe F1=0.498 | L/k/E_lb=22/2/49 shared=True vs L*=32/k=8/E=40/sh=False
+run_042 cap=20: H2D F1=0.653 NVMe F1=0.506 | L/k/E_lb=67/2/2 shared=True vs L*=32/k=8/E=40/sh=False
+run_043 cap=20: H2D F1=0.685 NVMe F1=0.489 | L/k/E_lb=19/4/73 shared=False vs L*=32/k=8/E=40/sh=False
+run_044 cap=20: H2D F1=0.685 NVMe F1=0.501 | L/k/E_lb=38/2/25 shared=True vs L*=32/k=8/E=40/sh=False
+run_045 cap=20: H2D F1=0.695 NVMe F1=0.498 | L/k/E_lb=29/2/38 shared=True vs L*=32/k=8/E=40/sh=False
+run_046 cap=20: H2D F1=0.707 NVMe F1=0.500 | L/k/E_lb=35/2/32 shared=True vs L*=32/k=8/E=40/sh=False
+run_047 cap=20: H2D F1=0.701 NVMe F1=0.483 | L/k/E_lb=36/2/27 shared=True vs L*=32/k=8/E=40/sh=False
+run_048 cap=20: H2D F1=0.707 NVMe F1=0.444 | L/k/E_lb=28/2/43 shared=True vs L*=32/k=8/E=40/sh=False
+run_049 cap=20: H2D F1=0.708 NVMe F1=0.490 | L/k/E_lb=32/3/26 shared=True vs L*=32/k=8/E=40/sh=False
+run_050 cap=20: H2D F1=0.716 NVMe F1=0.477 | L/k/E_lb=16/4/73 shared=True vs L*=32/k=8/E=40/sh=False
+run_051 cap=20: H2D F1=0.708 NVMe F1=0.498 | L/k/E_lb=132/1/3 shared=True vs L*=32/k=8/E=40/sh=False
+run_052 cap=20: H2D F1=0.714 NVMe F1=0.478 | L/k/E_lb=103/1/7 shared=True vs L*=32/k=8/E=40/sh=False
+run_053 cap=20: H2D F1=0.709 NVMe F1=0.483 | L/k/E_lb=32/2/35 shared=True vs L*=32/k=8/E=40/sh=False
+run_054 cap=20: H2D F1=0.701 NVMe F1=0.479 | L/k/E_lb=61/1/18 shared=True vs L*=32/k=8/E=40/sh=False
+run_055 cap=20: H2D F1=0.706 NVMe F1=0.502 | L/k/E_lb=133/1/3 shared=True vs L*=32/k=8/E=40/sh=False
+run_056 cap=20: H2D F1=0.670 NVMe F1=0.493 | L/k/E_lb=46/1/24 shared=True vs L*=32/k=8/E=40/sh=False
+run_057 cap=20: H2D F1=0.677 NVMe F1=0.482 | L/k/E_lb=118/1/3 shared=True vs L*=32/k=8/E=40/sh=False
+run_058 cap=20: H2D F1=0.677 NVMe F1=0.476 | L/k/E_lb=25/2/38 shared=True vs L*=32/k=8/E=40/sh=False
+run_059 cap=20: H2D F1=0.663 NVMe F1=0.473 | L/k/E_lb=94/1/5 shared=True vs L*=32/k=8/E=40/sh=False
+run_060 cap=20: H2D F1=0.657 NVMe F1=0.482 | L/k/E_lb=14/9/9 shared=True vs L*=32/k=8/E=40/sh=False
+run_061 cap=20: H2D F1=0.714 NVMe F1=0.475 | L/k/E_lb=143/1/2 shared=True vs L*=32/k=8/E=40/sh=False
+run_062 cap=20: H2D F1=0.709 NVMe F1=0.469 | L/k/E_lb=32/2/37 shared=True vs L*=32/k=8/E=40/sh=False
+run_063 cap=20: H2D F1=0.712 NVMe F1=0.461 | L/k/E_lb=21/3/55 shared=True vs L*=32/k=8/E=40/sh=False
+Summary: {"n": 64, "h2d_f1_mean": 0.346, "h2d_precision_mean": 0.9368, "h2d_recall_mean": 0.2683, "nvme_f1_mean": 0.4085, "h2d_onset_mae_ms_mean": 0.1405, "h2d_size_mape_mean": 2.5292, "L_near": 3, "L_exact": 3, "k_exact": 2, "shared_correct": 34, "E_lb_le_E": 40, "E_lb_eq_E": 1, "regime_correct": 64}
+[05:53:56] [granite] rm /home/jih625/桌面/Transfer eva/crossmodel/exp5_granite/model_src
+[05:53:56] [granite] rm /home/jih625/桌面/Transfer eva/crossmodel/exp5_granite/expert_store_granite
+[05:53:56] [granite] 用时 5.8 min
+[05:53:56] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/analyze.py aggregate
+Aggregated 4 models -> /home/jih625/桌面/Transfer eva/probe_e2e/probe_summary_all.json
+mixtral   n=64 H2D_F1=0.9995 L_near=62/64 k=63/64 shared=64/64 regime=64/64 consistent=True
+qwen      n=64 H2D_F1=0.5421 L_near=6/64 k=7/64 shared=33/64 regime=32/64 consistent=False
+deepseek  n=64 H2D_F1=0.4371 L_near=4/64 k=10/64 shared=32/64 regime=32/64 consistent=False
+granite   n=64 H2D_F1=0.346 L_near=3/64 k=2/64 shared=34/64 regime=64/64 consistent=False
+[05:53:56] SWEEP DONE. ok=['mixtral', 'qwen', 'deepseek', 'granite'] failed=['olmoe']

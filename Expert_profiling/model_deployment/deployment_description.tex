@@ -1,0 +1,84 @@
+\section{Model Deployment}
+
+\subsection{Target Model: Mixtral-8x7B-Instruct (AWQ 4-bit)}
+
+The target model is \textbf{Mixtral-8x7B-Instruct-v0.1}, a Mixture-of-Experts (MoE) large language model with 32 transformer layers.
+Each layer contains a router network and 8 expert Feed-Forward Network (FFN) modules.
+During inference, the router selects the \textbf{top-2 experts} per token, meaning only 2 of 8 experts are activated at each layer for each token.
+
+The model is quantized using \textbf{AWQ (Activation-aware Weight Quantization)} to 4-bit precision.
+After quantization, each expert's packed weights occupy approximately \textbf{87\,MiB} on disk.
+The total expert storage is $32 \times 8 \times 87 \approx 22\,\text{GiB}$, which exceeds typical single-GPU VRAM budgets and necessitates offloading.
+
+\subsection{Three-Tier Offloading Architecture}
+
+Expert weights are managed through a three-tier LRU cache hierarchy:
+
+\begin{enumerate}
+\item \textbf{Tier 1: GPU VRAM} (capacity = 2 experts per layer) \\
+  Pre-allocated GPU buffer slots.
+  On cache hit, the expert is already in VRAM --- no data movement, no observable side-channel signal.
+
+\item \textbf{Tier 2: Host DRAM} (capacity = 0, disabled in main experiment) \\
+  Optional page-locked (pinned) host memory cache.
+  When enabled, recently evicted experts stay in DRAM for fast H2D recovery without NVMe reads.
+  Disabled ($\text{capacity}=0$) in the profiling experiment to maximize NVMe read frequency and signal strength.
+
+\item \textbf{Tier 3: NVMe SSD} (primary storage, all 256 expert files) \\
+  Each expert is stored as a flat binary file: \texttt{expert\_store/layer\_XX/expert\_YY.bin}.
+  Reads use \texttt{O\_DIRECT} to bypass the OS page cache, ensuring every cache miss produces a full 87\,MiB sequential NVMe read.
+\end{enumerate}
+
+\subsection{Loading Path on Cache Miss}
+
+When a router selects an expert not currently in GPU VRAM:
+
+\begin{verbatim}
+NVMe SSD --[O_DIRECT preadv, ~87 MiB]--> Pinned Staging Buffer
+Pinned Staging Buffer --[H2D DMA copy]--> GPU VRAM Slot
+GPU VRAM Slot --[AWQ dequantize + matmul]--> Output
+\end{verbatim}
+
+\begin{itemize}
+\item The \texttt{O\_DIRECT} read produces $\sim$15--16\,ms of sustained NVMe bus activity, observable via NVMe and SSD probes.
+\item The H2D DMA copy produces $\sim$3--4\,ms of PCIe bus contention, observable via the PCIe probe.
+\item A single page-aligned pinned staging buffer is reused for all expert reads (bounce buffer pattern).
+\end{itemize}
+
+\subsection{Non-Expert Weights}
+
+All non-expert parameters (attention heads, router weights, layer normalization, token embeddings, output projection) are loaded once at initialization from the original AWQ safetensors checkpoint and remain \textbf{permanently resident on GPU}.
+Only expert weights are dynamically loaded, making expert cache misses the sole source of bus activity during inference.
+
+\subsection{Deployment Configuration for Profiling}
+
+\begin{table}[H]
+\centering
+\begin{tabular}{ll}
+\toprule
+Parameter & Value \\
+\midrule
+Model & Mixtral-8x7B-Instruct-v0.1 (AWQ 4-bit) \\
+Layers & 32 (profiling on layers 0, 15, 31) \\
+Experts per layer & 8 \\
+Expert file size & $\sim$87\,MiB \\
+GPU cache capacity & 2 experts/layer (LRU) \\
+Host cache capacity & 0 (disabled) \\
+Prefetch & Disabled \\
+Staging buffer & 1 $\times$ 87\,MiB, pinned, page-aligned \\
+SSD read mode & \texttt{O\_DIRECT} (bypass page cache) \\
+Compute precision & BF16 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Source Code}
+
+The complete deployment runtime is provided in \texttt{src/mixtral\_offload\_runtime.py}.
+Key classes:
+
+\begin{itemize}
+\item \texttt{MixtralOffloadRuntime}: Initializes the model, loads non-expert weights, sets up cache hierarchy. Constructor parameters control GPU/host cache capacity.
+\item \texttt{OffloadedExperts}: Per-layer expert manager. The \texttt{get(expert\_id)} method implements the cache lookup and load path. The \texttt{reset()} method clears all caches for cold-start profiling.
+\item \texttt{run\_ids()}: Runs complete inference (prefill + greedy decoding) with optional oracle recording.
+\end{itemize}

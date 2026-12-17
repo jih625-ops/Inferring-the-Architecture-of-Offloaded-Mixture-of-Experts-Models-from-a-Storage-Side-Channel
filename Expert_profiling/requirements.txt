@@ -1,0 +1,27 @@
+# Mixtral MoE Expert Offloading 侧信道研究 — 多信道泄漏刻画
+# Python 3.14, CUDA 13.0 (RTX 5070 Ti, sm_120)
+#
+# torch 需先单独安装:
+#   pip install torch==2.14.0 --index-url https://download.pytorch.org/whl/cu130
+# 然后: pip install -r requirements.txt
+torch==2.14.0
+transformers==5.17.0
+tokenizers==0.23.2
+safetensors==0.8.0
+huggingface_hub==1.32.0
+numpy==2.4.3
+scipy==1.18.1
+scikit-learn==1.9.1
+matplotlib==3.10.8
+pyarrow==25.0.1
+ruptures==1.1.9
+
+# ---- 以上 pip 包已覆盖两项目全部 import，无缺失 ----
+# 但"能跑起来"还需要三类 **非 pip** 依赖（见 SETUP.md）：
+#   1. CUDA GPU（sm_120 / RTX 5070 Ti）+ CUDA 13.0 运行时
+#   2. 预编译探针二进制 src/bin/{windowed_probe(.cu, PCIe/H2D 探针), clock_echo}
+#      —— 仅 x86-64 可用，无源码，换架构需重新编译
+#   3. 外部大数据（通过 artifacts/ 软链提供）：source_weights / expert_store /
+#      probe_file.bin / source_metadata —— 导出时未随项目带出，须单独提供
+# 一键自检/重建： ./setup_env.sh        (只检查)
+#                 ./setup_env.sh venv   (重建 .venv 并安装本文件)

@@ -1,0 +1,24 @@
+# 只上传指定文件夹，忽略桌面上的其他内容
+/*
+!/Expert_profiling/
+!/Transfer eva/
+!/Report/
+!/README.md
+!/.gitignore
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# 大文件 / 临时文件
+*.weights
+*.safetensors
+*.bin
+*.pt
+*.onnx
+raw_traces/
+artifacts/
+.claude/

@@ -1,0 +1,42 @@
+[04:32:15] ==================== mixtral ====================
+[04:32:15] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/capture.py --model mixtral --prompts 32 --pcie-period-us 50 --nvme-period-us 50
+[05:02:12] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/analyze.py infer --model mixtral
+[05:02:15] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/analyze.py score --model mixtral
+[05:02:15] [mixtral] 用时 30.0 min
+[05:02:15] ==================== qwen ====================
+[05:02:15] [qwen] snapshot Qwen/Qwen1.5-MoE-A2.7B -> /home/jih625/桌面/Transfer eva/crossmodel/exp2_qwen/model_src (from cache)
+[05:10:45] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/crossmodel/exp2_qwen/src/pack_qwen.py
+[05:11:01] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/capture.py --model qwen --prompts 32 --pcie-period-us 50 --nvme-period-us 50
+[05:23:42] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/analyze.py infer --model qwen
+[05:23:48] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/analyze.py score --model qwen
+[05:23:48] [qwen] rm /home/jih625/桌面/Transfer eva/crossmodel/exp2_qwen/model_src
+[05:23:48] [qwen] rm /home/jih625/桌面/Transfer eva/crossmodel/exp2_qwen/expert_store_qwen
+[05:23:48] [qwen] 用时 21.6 min
+[05:23:48] ==================== olmoe ====================
+[05:23:48] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/pack_olmoe.py
+[05:23:49] [olmoe] PACK FAILED rc=1
+[05:23:49] [olmoe] rm /home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/model_src
+[05:23:49] [olmoe] rm /home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/expert_store_olmoe
+[05:23:49] ==================== deepseek ====================
+[05:23:49] [deepseek] snapshot deepseek-ai/DeepSeek-V2-Lite -> /home/jih625/桌面/Transfer eva/crossmodel/exp4_deepseek/model_src (from cache)
+[05:32:58] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/crossmodel/exp4_deepseek/src/pack_deepseek.py
+[05:33:14] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/capture.py --model deepseek --prompts 32 --pcie-period-us 50 --nvme-period-us 50
+[05:48:02] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/analyze.py infer --model deepseek
+[05:48:09] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/analyze.py score --model deepseek
+[05:48:10] [deepseek] rm /home/jih625/桌面/Transfer eva/crossmodel/exp4_deepseek/model_src
+[05:48:10] [deepseek] rm /home/jih625/桌面/Transfer eva/crossmodel/exp4_deepseek/expert_store_deepseek
+[05:48:10] [deepseek] 用时 24.3 min
+[05:48:10] ==================== granite ====================
+[05:48:10] [granite] expert_store 已就位，跳过 pack
+[05:48:10] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/capture.py --model granite --prompts 32 --pcie-period-us 50 --nvme-period-us 50
+[05:53:53] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/analyze.py infer --model granite
+[05:53:55] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/analyze.py score --model granite
+[05:53:56] [granite] rm /home/jih625/桌面/Transfer eva/crossmodel/exp5_granite/model_src
+[05:53:56] [granite] rm /home/jih625/桌面/Transfer eva/crossmodel/exp5_granite/expert_store_granite
+[05:53:56] [granite] 用时 5.8 min
+[05:53:56] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/analyze.py aggregate
+[05:53:56] SWEEP DONE. ok=['mixtral', 'qwen', 'deepseek', 'granite'] failed=['olmoe']
+[05:59:57] ==================== olmoe ====================
+[05:59:58] [olmoe] snapshot allenai/OLMoE-1B-7B-0924 -> /home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/model_src (from cache)
+[06:00:01] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/pack_olmoe.py
+[06:00:09] $ /home/jih625/桌面/Transfer eva/.venv/bin/python /home/jih625/桌面/Transfer eva/probe_e2e/capture.py --model olmoe --prompts 32 --pcie-period-us 50 --nvme-period-us 50

@@ -1,0 +1,300 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue]{hyperref}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{multirow}
+\usepackage{subcaption}
+
+\newcommand{\us}{\,$\mu$s}
+\definecolor{good}{RGB}{30,100,60}
+\definecolor{bad}{RGB}{150,30,30}
+
+\title{\textbf{Per-Expert Side-Channel Profiling of Mixtral-8x7B}\\[4pt]
+\large White-Box Characterization and De-Confounding of the\\
+Expert Load-Timing Signal in Offloaded MoE Inference}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+We perform controlled white-box side-channel profiling of a Mixtral-8x7B mixture-of-experts
+model deployed with three-tier weight offloading (GPU VRAM $\to$ host DRAM $\to$ NVMe SSD).
+Using oracle-labelled isolated cold loads of every expert in all 32 layers
+($32\times8=256$ experts, 20 repeats each, four concurrent probes), we establish three results.
+\textbf{(1)}~The NVMe ``identity'' signal is mechanistically a \emph{proxy for expert load speed}
+(per-layer $|r(\text{load},\text{NVMe P99})|$ up to $1.0$); it lives only on NVMe-device channels,
+while the PCIe (H2D) and LLC channels carry no expert information at any layer.
+\textbf{(2)}~At a single layer the channel resolves only one bit --- a \emph{fast/slow} split set by
+where each expert file is physically placed on the SSD, not any property of the expert --- concentrated
+in the deep layers; it cannot recover per-expert identity.
+\textbf{(3)}~Under host-DRAM caching the H2D load \emph{count} is invariant while NVMe reads fall with
+cache size, so the load count survives caching even though the fast/slow signal does not --- the fact the
+cross-model work relies on to recover architecture under realistic deployments.
+These are white-box \emph{characterization}
+results about what the channel physically carries and how finely it resolves, not an end-to-end attack.
+\end{abstract}
+
+\section{Overview and Threat Model}
+The victim is a Mixtral-8x7B MoE served under memory pressure: each layer's eight expert
+weight tensors reside on NVMe and are streamed on demand into a small GPU cache via a pinned
+host staging buffer. An attacker co-located on the host runs four microarchitectural/storage
+probes and attempts to infer which expert is being loaded. Earlier black-box attempts to read the
+raw probe signal stalled because the physical origin of the signal was unknown. This report takes
+the white-box route: with oracle expert/layer labels we characterize each expert's trace, isolate
+the physical mechanism, and establish that it is a stable property of the on-disk placement.
+
+\subsection{What this report establishes}
+\begin{enumerate}[leftmargin=*]
+\item The exact channel and mechanism carrying expert information (Exp.~01).
+\item That the channel resolves only a one-bit, placement-determined fast/slow split concentrated in
+the deep layers, and cannot recover per-expert identity (Exp.~01).
+\end{enumerate}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/methodology.png}
+\caption{Where this report sits in the overall method: derive the rules once, freeze them, then only apply.
+\textbf{This report is Phase~1} --- it characterizes the channel white-box on Mixtral with oracle
+expert/layer labels and distils the load-timing regularities (load speed is the signal, concentrated in deep
+layers; the H2D load count is cache-immune) that are frozen into \texttt{arch\_rules.py}. \textbf{Phase~2}
+(the cross-model work) then applies those frozen rules blind, with no labels, to five held-out MoEs from
+runtime load events and from attacker probes.}
+\label{fig:method}
+\end{figure}
+
+\input{../model_deployment/deployment_description}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/system_architecture.png}
+\caption{System structure and where the probes sit. The victim streams each routed expert up the offload
+hierarchy --- NVMe SSD (master copy) $\to$ pinned host DRAM (host cache, \texttt{host\_cap} experts/layer)
+$\to$ GPU (resident, \texttt{gpu\_cap}$=1$/layer). A co-located attacker shares the two buses:
+\emph{Channel~A} is the SSD$\to$DRAM read, timed by its NVMe O\_DIRECT probe; \emph{Channel~B} is the
+DRAM$\to$GPU H2D copy, timed by its PCIe copy probe. Experiment~01 characterizes the cold-load case, where
+each access traverses both channels (\texttt{host\_cap}$=0$); Experiment~02 adds host-DRAM caching, where a
+hit skips the SSD read so only Channel~B (H2D) fires --- the observable the cross-model work relies on.}
+\label{fig:arch}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/deployment_tiers.png}
+\caption{The two deployment regimes. \textbf{Two-tier} (\texttt{host\_cap}$=0$, Experiment~01's cold-load
+case): DRAM is a pass-through staging buffer, so every expert load is an SSD read (Channel~A) followed by an
+H2D copy (Channel~B) --- both channels fire on every load. \textbf{Three-tier} (\texttt{host\_cap}$=H$,
+Experiment~02): DRAM caches $H$ experts/layer; a cache hit serves the expert DRAM$\to$GPU (Channel~B only)
+and skips the SSD read, while a miss still traverses both. The H2D (Channel~B) count therefore stays
+cache-immune while the NVMe (Channel~A) count drops as the cap grows.}
+\label{fig:tiers}
+\end{figure}
+
+\section{Experimental Protocol}
+\begin{itemize}[leftmargin=*]
+\item \textbf{Targets:} all 32 layers $\times$ 8 experts $=256$ experts; each expert file is
+byte-identical in size (87.28\,MiB) with identical internal tensor layout.
+\item \textbf{Repeats:} 20 isolated cold loads per expert ($5120$ loads total).
+\item \textbf{Isolation:} full GPU+host cache reset before every load; exactly one expert loaded
+per trial; no concurrent inference. All 256 experts collected in a \emph{single} batch run
+(one runtime, shared probes) so cross-layer conditions are identical.
+\item \textbf{Probes (concurrent):} PCIe H2D contention (64\,KiB memcpy, 500\us period);
+NVMe timing (4\,KiB \texttt{O\_DIRECT} read, 500\us); staging-buffer LLC Prime+Probe
+(32 sets, 100\us); SSD identity (random 4\,KiB \texttt{O\_DIRECT}, 200\us).
+\item \textbf{Window:} 50\,ms probe lead $\to$ expert load $\to$ 50\,ms tail.
+\item \textbf{Oracle:} ground-truth \texttt{(layer, expert, load\_us)} recorded per trial.
+\end{itemize}
+
+%======================================================================
+\section{Experiment 01 --- White-Box Per-Expert Profiling}
+%======================================================================
+
+\subsection{The NVMe ``identity'' signal is a proxy for load speed}
+On signal-bearing layers, the NVMe-probe P99 latency is tightly (anti-)correlated with the
+measured expert load time: faster loads read the same 87\,MiB in a shorter window, producing
+burstier device traffic that delays the concurrent probe. Representative layers:
+
+\begin{table}[H]\centering
+\begin{tabular}{lrrrr}
+\toprule
+Layer & NVMe cluster $\Delta$ (\%) & $r(\text{load},\text{NVMe P99})$ & fast/slow separability \\
+\midrule
+L24 & $-68.1\%$ & $-0.99$ & $0.994$ \\
+L28 & $+47.7\%$ & $-1.00$ & $0.969$ \\
+L10 & $-47.6\%$ & $+0.93$ & $0.969$ \\
+L31 & $+37.2\%$ & $-0.94$ & $0.919$ \\
+L00 (no signal) & $+1.5\%$ & $-0.60$ & $0.562$ \\
+\bottomrule
+\end{tabular}
+\caption{The probe reads out \emph{how fast} the load was, not \emph{which} expert it was.}
+\end{table}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.92\textwidth]{figures/01_proxy.png}
+\caption{Load time vs.\ NVMe probe P99 on the strongest-signal layers: a near-perfect
+negative slope. Experts fall into fast/slow clusters because they load at different speeds.}
+\end{figure}
+
+\subsection{Channel specificity: under cold loads the signal lands on NVMe}
+Each measured load is forced cold --- \texttt{reset(gpu,host)} before every load, and the
+load path reads via \texttt{O\_DIRECT} (bypassing the OS page cache). So every load is a real
+NVMe read, which is \emph{why} the load-speed signal shows up on the NVMe probe. This is a
+property of the cold-load setup, not a claim that only NVMe can ever leak.
+\begin{table}[H]\centering
+\begin{tabular}{lrrr}
+\toprule
+Channel & \#layers sep.\ $>0.9$ & \#layers sep.\ $>0.8$ & peak \\
+\midrule
+\texttt{load\_ms} (oracle)      & 13 & 15 & $1.000$ \\
+\texttt{nvme\_p99} (proxy)      &  8 & 11 & $0.994$ \\
+\texttt{ssd\_p99}               &  1 &  3 & $0.994$ \\
+\textcolor{bad}{\texttt{pcie\_p99} (H2D)} & 0 & 0 & $0.694$ \\
+\textcolor{bad}{\texttt{stg\_med} (LLC)}  & 0 & 0 & $0.731$ \\
+\bottomrule
+\end{tabular}
+\caption{PCIe (H2D) and LLC carry \emph{no} expert identity at any of the 32 layers --- the
+fixed-size H2D copy ($87.28$\,MiB) is steady across experts, so the discriminative fast/slow
+variation sits in the NVMe read time, not the copy. The prior ``SSD identity probe $\sim$31\%''
+is explained: the SSD probe catches this speed signal, but only at a handful of layers. Because
+the signal needs a real NVMe read, a cache-resident expert produces none --- which is why Step~2
+switches to the cache-immune H2D count under a DRAM cache.}
+\end{table}
+
+\begin{figure}[H]\centering
+\begin{subfigure}{0.49\textwidth}\centering
+\includegraphics[width=\textwidth]{figures/01_channel_nvme.png}
+\caption{NVMe P99 --- deep layers show fast/slow stripes.}
+\end{subfigure}\hfill
+\begin{subfigure}{0.49\textwidth}\centering
+\includegraphics[width=\textwidth]{figures/01_channel_pcie.png}
+\caption{PCIe --- pure noise at every layer (control).}
+\end{subfigure}
+\caption{Per-channel layer$\times$expert heatmaps (z-scored within each layer).}
+\end{figure}
+
+\subsection{The signal is concentrated in deep layers}
+\begin{figure}[H]\centering
+\includegraphics[width=0.95\textwidth]{figures/01_overall_signal.png}
+\caption{Per-layer signal strength for all channels. The fast/slow (1-bit) signal spans
+L17--L31 plus an early spike at L10--L12, with a sharp dip at L26; early/mid layers are flat.
+PCIe and LLC stay at chance throughout. This overturns the earlier 3-layer impression that
+``only L31'' carried signal --- that was undersampling.}
+\end{figure}
+
+\subsection{Root cause is below the filesystem}
+The fast/slow split \emph{changes which experts are fast} across layers, so there is no global
+``this expert is always faster'' rule. We rule out: file size (byte-identical), filesystem placement
+(most layers' experts are contiguous single extents; the pattern does not track first-block LBA or
+fragmentation), and GPU slot assignment (reset forces slot~0 every trial, independent of expert id).
+The residual cause is the SSD FTL/NAND channel-plane mapping of each expert file's LBA range.
+
+\subsection{Methodological correction}
+The earlier summary reported every layer as ``highly significant'' (e.g.\ L0 $p=6.5\times10^{-21}$)
+by running ANOVA over thousands of \emph{per-sample} probe latencies --- pseudo-replication that
+treats measurement noise as independent observations. Re-computing with per-repeat aggregates
+($n{=}20$/expert) as the unit, only the deep layers are significant (e.g.\ L0 $p{=}0.55$,
+L15 $p{=}0.71$, both non-significant).
+
+%======================================================================
+\section{Experiment 02 --- Cache-Regime Profiling}
+%======================================================================
+Experiment~01 forces a cold load every trial. A realistic deployment caches experts in host DRAM, so
+the next question is which observable survives caching. Under three-tier offloading, each expert access
+resolves one of three ways by source: a GPU-resident expert is silent on both channels; a host-DRAM hit
+skips the disk but still issues an H2D copy; a cold miss does both. Measured on Mixtral
+(\texttt{gpu\_cap}$=$2, 32 prompts, host cache $\in\{0,2,4,6\}$; Table~\ref{tab:cache}), the H2D count is
+invariant to caching (23{,}035) while NVMe reads fall by 60\% as the cache warms.
+
+\begin{table}[H]\centering
+\begin{tabular}{rrrrrr}
+\toprule
+host cache & GPU-resident & DRAM hits & NVMe reads & H2D ($=$DRAM$+$NVMe) & NVMe drop \\
+\midrule
+0 & 7620 & 0     & 23035 & \textbf{23035} & 0.0\% \\
+2 & 7620 & 630   & 22405 & \textbf{23035} & 2.7\% \\
+4 & 7620 & 6808  & 16227 & \textbf{23035} & 29.6\% \\
+6 & 7620 & 13792 & 9243  & \textbf{23035} & 59.9\% \\
+\bottomrule
+\end{tabular}
+\caption{Access-source ledger across host-cache sizes. The H2D count is cache-immune (a DRAM hit still
+copies to the GPU); NVMe reads see only cold misses; the GPU-resident count is constant and silent.}
+\label{tab:cache}
+\end{table}
+
+\noindent Two consequences carry into the cross-model work. \textbf{(1)}~Two-tier (SSD$\to$GPU, no host
+cache) makes every load hit the disk, so the NVMe stream is complete and can be counted directly;
+three-tier (SSD$\to$DRAM$\to$GPU) makes only the cache-immune H2D stream complete, so counting switches
+to H2D. \textbf{(2)}~The GPU-resident experts (here one per layer) are silent on both channels, a
+deterministic off-by-\texttt{gpu\_cap} blind spot in any layer count. Both facts are used verbatim in
+\texttt{../Transfer eva/}.
+
+\subsection*{The complete three-tier recovery rule}
+White-box on Mixtral (oracle phase/source labels), two counts are \emph{identical} under two-tier and
+three-tier, i.e.\ cache-immune: the decode-phase H2D count (679 in both regimes) and the prefill-phase
+H2D count. They give two architectural products,
+\[
+  \frac{\text{decode-phase H2D}}{T-1} \;=\; L\,k,
+  \qquad
+  \text{prefill-phase H2D} \;=\; L\,E,
+\]
+with $T$ the generated-token count (known from the query protocol). On Mixtral the left reads
+$679/11 = 61.7 \approx Lk = 64$ and the right reads prefill-H2D$/L = 8.00 = E$ exactly.
+
+A single three-tier trace yields only these products: caching erases the per-layer rhythm, so $L$, $E$,
+$k$ cannot be separated from steady state alone. The separation needs $L$ from \emph{cold-start data} ---
+the phase when the host cache is still empty, where every load misses and the stream is two-tier-like. Such a window is the
+default at process start and is the whole of every serverless (scale-to-zero) invocation; the two-tier
+decode-period method recovers $L$ there. Given that $L$,
+\[
+  k = \operatorname{round}\!\Big(\tfrac{\text{decode-H2D}}{(T-1)\,L}\Big),
+  \qquad
+  E \ge \operatorname{round}\!\Big(\tfrac{\text{prefill-H2D}}{L}\Big),
+\]
+the latter a lower bound (prefill reaches every expert only when the prompts route all of them). A
+persistent three-tier deployment that is observed only in warm steady state exposes just $Lk$; that
+product is itself cache-immune and model-discriminating.
+
+Applied blind in \texttt{../Transfer eva/probe\_e2e} on attacker-reconstructed counts: Mixtral
+$L{=}32, k{=}2, E{=}8$; Qwen $L{=}24, k{=}4, E{\ge}59$; DeepSeek $L{=}26, k{=}6, E{\ge}50$ --- the three
+large-expert models recover $L$ and $k$ exactly. OLMoE and Granite stay at the H2D resolution floor
+($Lk$ reads 55 vs.\ 128 and 102 vs.\ 256): their experts are too compact for the PCIe probe to count the
+decode burst, the same physical limit that caps them under two-tier.
+
+%======================================================================
+\section{Discussion}
+%======================================================================
+\textbf{What the channel carries.} The NVMe-contention channel measures how fast an expert loads,
+and load speed is set by where the expert file sits on the SSD; at a single layer this resolves
+only a one-bit fast/slow group, and only on the deep layers. PCIe and LLC carry nothing.
+\textbf{Transfer.} The mechanism ``the NVMe-contention channel separates experts by their
+physical SSD placement'' should carry to larger MoEs (8x22B, DeepSeek-MoE), and the companion
+project \texttt{../Transfer eva/} confirms the load-timing signal transfers across five MoE models
+for architecture fingerprinting, and that the whole chain runs from attacker probes alone (exactly for
+three of the five under two-tier; under three-tier the cache-immune counts above recover $Lk$ for the
+three large-expert models, and $L$, $E$, $k$ separately once $L$ is taken from a cold-start or serverless
+window, while OLMoE and Granite stay at the resolution floor).
+\textbf{Next step.} Pin the load-speed differences to specific LBA$\to$NAND channels with
+probe-free single-file read benchmarks, and study the signal under realistic routing (a different
+expert per layer per token, mixed observation) rather than isolated cold loads.
+
+%======================================================================
+\section{Reproducibility}
+%======================================================================
+\begin{itemize}[leftmargin=*]
+\item Shared data/infra at project root: \texttt{L**\_E*/} (main sequential dataset),
+\texttt{artifacts/}, \texttt{src/}, \texttt{.venv/}.
+\item Each validation is self-contained under \texttt{experiments/NN\_*/}
+(\texttt{src/}, \texttt{results/}, \texttt{figures/}, \texttt{NOTES.md}):
+\texttt{01\_whitebox\_profiling}, \texttt{02\_cache\_regime\_profiling}.
+\item Collection: \texttt{src/collect\_all\_layers.py} (one runtime, all layers).
+\item Consolidated findings: \texttt{FINDINGS.md} (\S1--\S5).
+\end{itemize}
+
+\end{document}

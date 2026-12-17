@@ -1,0 +1,172 @@
+{
+  "model": "Mixtral-8x7B (AWQ, 第一步 artifacts)",
+  "gpu_capacity_per_layer": 2,
+  "channel_signature": {
+    "gpu_resident": {
+      "nvme_read": false,
+      "h2d_copy": false,
+      "note": "命中 gpu_entries，两条信道都静默（恢复盲点）"
+    },
+    "host_dram_hit": {
+      "nvme_read": false,
+      "h2d_copy": true,
+      "note": "host_entries 命中，无落盘读但仍 H2D 搬上 GPU"
+    },
+    "cold_miss": {
+      "nvme_read": true,
+      "h2d_copy": true,
+      "note": "O_DIRECT 落盘读 + H2D（第一步冷加载即恒在此情形）"
+    }
+  },
+  "deployment_complete_stream": {
+    "complete_stream_definition": "非 GPU 常驻的 load 总数 = host + nvme = H2D 计数",
+    "two_tier_ssd_gpu": {
+      "host_cap": 0,
+      "nvme": 23035,
+      "h2d": 23035,
+      "host_hit": 0,
+      "ssd_is_complete_stream": true,
+      "claim": "两级 SSD→GPU：无 DRAM 中间层 → SSD 读流 == 完整计算流(1:1) → 直接数 NVMe 即可"
+    },
+    "three_tier_ssd_dram_gpu": {
+      "host_caps": [
+        2,
+        4,
+        6
+      ],
+      "nvme": [
+        22405,
+        16227,
+        9243
+      ],
+      "h2d": [
+        23035,
+        23035,
+        23035
+      ],
+      "ssd_incomplete": true,
+      "h2d_is_complete_immune": true,
+      "claim": "三级 SSD→DRAM→GPU：缓存命中不下盘 → SSD 漏、只有 H2D 是完整且缓存免疫的流 → 数 H2D"
+    }
+  },
+  "perlayer_regularities": {
+    "layer_quantum": {
+      "mean": 719.8,
+      "cv_pct": 3.6,
+      "layer_position_corr": -0.07,
+      "claim": "冷态每层 load 计数是稳定量子（低 CV、无层位偏置）→ 时间线 = 一串等量块"
+    },
+    "cache_reduction_uniform": {
+      "per_host": {
+        "2": {
+          "keep_mean_pct": 97.2,
+          "keep_std_pp": 0.8,
+          "corr_with_host0": 0.99
+        },
+        "4": {
+          "keep_mean_pct": 70.4,
+          "keep_std_pp": 2.5,
+          "corr_with_host0": 0.76
+        },
+        "6": {
+          "keep_mean_pct": 40.1,
+          "keep_std_pp": 3.0,
+          "corr_with_host0": 0.52
+        }
+      },
+      "claim": "DRAM 缓存逐层按近似同一比例削减（热专家驱动、层无关）→ 逐层 shape 保留、仅整体缩放"
+    },
+    "count_identity_L": {
+      "cold_prefill_total": 23035,
+      "layer_quantum_median": 718.0,
+      "L_from_identity": 32,
+      "true_L": 32,
+      "claim": "L = 冷prefill总load ÷ 每层量子(≈E) → 纯计数定层数（第二步 exp0_validation 据此把 L 从时序分段换成计数，解抖动瓶颈）"
+    },
+    "deployment_config_recovery": {
+      "gpu_resident_constant": true,
+      "dram_hit_rate_pct": {
+        "0": 0.0,
+        "2": 2.7,
+        "4": 29.6,
+        "6": 59.9
+      },
+      "claim": "gpu 常驻计数恒定 → gpu_cap 可辨；DRAM 命中率随 host_cap 单调 → 反推缓存配置（新预测目标：部署指纹）"
+    }
+  },
+  "per_host_cap": [
+    {
+      "host_cap": 0,
+      "gpu_resident": 7620,
+      "host_dram_hit": 0,
+      "cold_miss_nvme": 23035,
+      "h2d_count": 23035,
+      "total_accesses": 30655,
+      "dram_hit_eq_nvme_h2d_gap": 0
+    },
+    {
+      "host_cap": 2,
+      "gpu_resident": 7620,
+      "host_dram_hit": 630,
+      "cold_miss_nvme": 22405,
+      "h2d_count": 23035,
+      "total_accesses": 30655,
+      "dram_hit_eq_nvme_h2d_gap": 630
+    },
+    {
+      "host_cap": 4,
+      "gpu_resident": 7620,
+      "host_dram_hit": 6808,
+      "cold_miss_nvme": 16227,
+      "h2d_count": 23035,
+      "total_accesses": 30655,
+      "dram_hit_eq_nvme_h2d_gap": 6808
+    },
+    {
+      "host_cap": 6,
+      "gpu_resident": 7620,
+      "host_dram_hit": 13792,
+      "cold_miss_nvme": 9243,
+      "h2d_count": 23035,
+      "total_accesses": 30655,
+      "dram_hit_eq_nvme_h2d_gap": 13792
+    }
+  ],
+  "regularities": {
+    "h2d_cache_immune": {
+      "h2d_counts": [
+        23035,
+        23035,
+        23035,
+        23035
+      ],
+      "constant": true,
+      "claim": "H2D 计数不随 DRAM 缓存大小变化 → 缓存免疫的 load 计数信道"
+    },
+    "nvme_drops_with_cache": {
+      "nvme_counts": [
+        23035,
+        22405,
+        16227,
+        9243
+      ],
+      "reduction_pct_vs_host0": [
+        0.0,
+        2.7,
+        29.6,
+        59.9
+      ],
+      "claim": "NVMe 只数 cold miss → 缓存越热漏得越多"
+    },
+    "gpu_resident_blind_spot": {
+      "gpu_counts": [
+        7620,
+        7620,
+        7620,
+        7620
+      ],
+      "constant": true,
+      "claim": "GPU 常驻在两条信道都静默；gpu_cap=2 → 每层约 2 个盲点（exp0 恢复在 gpu=1 → off-by-1）"
+    }
+  }
+}

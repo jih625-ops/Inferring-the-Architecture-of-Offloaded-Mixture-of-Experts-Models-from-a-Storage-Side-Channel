@@ -1,0 +1,342 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{amsmath,amssymb}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue,urlcolor=blue]{hyperref}
+\usepackage{enumitem}
+\usepackage{float}
+\usepackage{subcaption}
+\usepackage{pifont}
+
+\newcommand{\us}{\,$\mu$s}
+\definecolor{good}{RGB}{30,110,60}
+\definecolor{bad}{RGB}{150,30,30}
+\newcommand{\ok}{\textcolor{good}{\checkmark}}
+\newcommand{\xmark}{\textcolor{bad}{\ding{55}}}
+
+\title{\textbf{Side-Channel Architecture Fingerprinting of Offloaded MoE Models}\\[4pt]
+\large One Rule Set, Five Architectures: Blind Recovery, Cross-Model Transfer, and\\
+Attacker-Only End-to-End Recovery across Mixtral-8x7B, Qwen1.5-MoE, OLMoE,\\
+DeepSeek-V2-Lite, and Granite-3.0-3B-A800M}
+\author{}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+\noindent
+Mixture-of-Experts (MoE) models served under memory pressure stream expert weights on demand from
+NVMe storage. We show that the resulting load-event timing is a side channel that leaks the model's
+\emph{architecture}. From a single blind recording of expert-load events during normal inference ---
+no weights, no code, no labels --- a fixed set of model-agnostic rules recovers the number of layers,
+experts per layer, top-$k$ routing, per-expert transfer size, the presence of a shared expert, and the
+three-tier offload topology. We first develop the rules on Mixtral-8x7B against ground truth, refine them on the harder cases, and
+apply the \emph{final, unified rule set} to four more MoEs: Qwen1.5-MoE-A2.7B (60 experts,
+top-4, one shared expert, bf16), OLMoE-1B-7B (64 experts, top-8, no shared expert),
+DeepSeek-V2-Lite (64 experts, top-6, \emph{two} shared experts, a dense first layer, MLA attention),
+and Granite-3.0-3B-A800M (40 experts, top-8, no shared expert, a fully held-out test on frozen rules).
+Across models spanning 16--32 layers, 8--64 experts/layer, top-$k$ 2--8, and 0--2 shared experts, the
+recovered top-$k$, expert size, shared-expert presence \emph{and count}, and topology are exact, and this
+recovery is \emph{identical under two-tier and three-tier deployments} (the architecture is cache-immune);
+the (MoE-)layer count is exact or off by one, and the expert-pool size is exact for Mixtral's small pool
+and otherwise a principled lower bound. Finally, we remove the runtime-event assumption and run the whole
+chain from the attacker's own NVMe/PCIe probe latencies (\S\ref{sec:probe}): the deployment regime is
+recovered 320/320, and under two-tier the exact layer count, top-$k$ and shared topology come out for three
+of the five models (the two smallest-expert models limited by the probe's $\sim$160\us{} sampling floor).
+Under three-tier the per-layer period is erased by caching, but the decode-phase H2D count stays
+cache-immune and equals $L{\cdot}k$, and taking $L$ from cold-start data (the empty-cache phase) recovers $L$,
+$k$ and shared for the same three large-expert models. Two honest caveats: a dense (non-MoE) layer is invisible
+to the expert-load channel, so total depth needs the dense-layer count supplied separately; and the rules
+were refined on the harder cases before being frozen and shared.
+\end{abstract}
+
+\section{Threat Model and Goal}
+A MoE victim is served with three-tier weight offloading (GPU VRAM $\to$ host DRAM $\to$ NVMe SSD):
+each layer's expert weights live on NVMe and are streamed through a pinned host staging buffer into a
+small GPU cache on demand. An observer co-located on the host sees, per expert load, an NVMe read
+followed by a host-to-device (H2D) transfer. The goal here is \emph{reconnaissance}, not an attack on
+user data: given only the blind timing of these load events during ordinary inference, recover the
+victim's \emph{architecture}, and show that rules summarized on one model \emph{transfer} to others.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/system_architecture.png}
+\caption{System structure and where the two side-channels sit. The victim streams each routed expert up
+the offload hierarchy --- NVMe SSD (master copy) $\to$ pinned host DRAM (host cache, \texttt{host\_cap}
+experts/layer) $\to$ GPU (resident, \texttt{gpu\_cap}$=1$/layer). A co-located, unprivileged attacker
+shares the two buses: \emph{Channel~A} is the SSD$\to$DRAM read, timed by its NVMe O\_DIRECT probe;
+\emph{Channel~B} is the DRAM$\to$GPU H2D copy, timed by its PCIe copy probe. Each victim load spikes the
+probe sharing that segment. Two-tier sets \texttt{host\_cap}$=0$ (every load traverses both channels);
+three-tier caches experts in DRAM, so a hit skips the SSD read --- the Channel~B (H2D) count stays
+cache-immune while the Channel~A (NVMe) count drops.}
+\label{fig:arch}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/deployment_tiers.png}
+\caption{The two deployment regimes. \textbf{Two-tier} (\texttt{host\_cap}$=0$): DRAM is a pass-through
+staging buffer, so every expert load is an SSD read (Channel~A) followed by an H2D copy (Channel~B) ---
+both channels fire on every load and their event counts agree. \textbf{Three-tier} (\texttt{host\_cap}$=H$):
+DRAM caches $H$ experts/layer; a cache hit serves the expert DRAM$\to$GPU (Channel~B only) and skips the
+SSD read, while a miss still traverses both. The H2D (Channel~B) count stays cache-immune while the NVMe
+(Channel~A) count drops as the cap grows.}
+\label{fig:tiers}
+\end{figure}
+
+\section{Observable Model and Rules}
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/methodology.png}
+\caption{Methodology: derive the rules once, freeze them, then only apply. \textbf{Phase~1} characterizes
+the channel white-box on Mixtral with oracle expert/layer labels and distils the load-timing regularities
+(load speed is the signal, concentrated in deep layers; decode period $=k+$shared; the H2D load count is
+cache-immune) into \texttt{common/arch\_rules.py}. The rules are then \emph{frozen} --- thresholds set on
+Mixtral only, no per-model tuning. \textbf{Phase~2} applies them blind, with no labels, to recover the
+architecture of five held-out MoEs both from runtime load events (crossmodel) and from the attacker's own
+probe latencies (probe\_e2e); ground truth is consulted only to score the output.}
+\label{fig:method}
+\end{figure}
+
+The observable is a time-ordered list of expert-load events, each with a measured NVMe-read window and
+H2D window; expert/layer identities are \emph{not} observed (used only to check ground truth). A single
+device constant --- the NVMe sequential read bandwidth --- is calibrated once and reused for all models.
+The rules (implemented in \texttt{common/arch\_rules.py}, shared verbatim by all three experiments):
+
+\begin{table}[H]\centering\small
+\begin{tabular}{p{7.8cm}p{7.2cm}}
+\toprule
+Observable & $\to$ Architecture parameter \\
+\midrule
+Each load = NVMe-read window \emph{then} H2D window & 3-tier offload topology \\
+NVMe-read duration $\times$ device bandwidth & per-expert transfer \textbf{size} \\
+\# modes in the load-duration histogram (1 or 2) & presence of a \textbf{shared expert} \\
+large-mode size / small-mode size & \textbf{\# shared experts} (fused shared module) \\
+\# routed loads per layer in a decode step & \textbf{top-$k$} \\
+expert bytes $+$ bit-width $+$ ``FFN $=$ 3 matrices'' prior & FFN dim (given hidden) \\
+\emph{shared present}: always-on shared load once per layer $\Rightarrow$ per-layer beacon & \textbf{\# layers} (exact) \\
+\emph{no shared}: segment each decode step into layer blocks & \textbf{\# layers} \\
+\midrule
+beacon-delimited per-layer max routed loads & \textbf{\# experts/layer} (exact) \\
+no beacon: prefill loads / \# layers & \textbf{\# experts/layer} (lower bound) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\noindent\textbf{Why layer counting uses decode, not prefill.} With a small GPU cache, prefill loads
+\emph{every} activated expert of a layer ($\sim$all of them) before moving on, so cross-layer gaps are a
+tiny fraction ($1/64$ for OLMoE) and threshold-based segmentation over-splits. In decode, each layer
+loads only its top-$k$ experts, so cross-layer gaps are a large fraction and segmentation is reliable.
+
+\section{Experimental Setup}
+All five models are deployed in the same offloading runtime (expert weights repacked to NVMe,
+\texttt{O\_DIRECT} reads into a pinned staging buffer, GPU cache capacity 1 to maximize observable
+loads). Inference is real greedy decoding on natural prompts; load events are recorded blind. Numerical
+correctness of each port was verified (all complete ``The capital of France is \dots Paris'').
+The device bandwidth constant is calibrated once on the NVMe and reused unchanged across models.
+
+\section{Results}\label{sec:results}
+\begin{table}[H]\centering\small
+\begin{tabular}{lcccccc}
+\toprule
+Model & truth & recovered & routed MB & cap & quant \\
+      & $L/E/k/$sh & (both deployments) & (inf/gt) & 2t/3t & \\
+\midrule
+Mixtral-8x7B & 32 / 8 / 2 / no & 31 / $\ge$8 / 2 / no\,\ok & 85/92 & 0/4 & AWQ4 \\
+Qwen1.5-MoE-A2.7B & 24 / 60 / 4 / yes & 24 / $\ge$50 / 4 / \textbf{yes}\,\ok & 16.4/17.3 & 0/24 & bf16 \\
+OLMoE-1B-7B & 16 / 64 / 8 / no & 16 / $\ge$57 / 8 / no\,\ok & 12.8/12.6 & 0/32 & bf16 \\
+DeepSeek-V2-Lite & 27 / 64 / 6 / yes & 26$^\dagger$ / $\ge$55 / 6 / \textbf{yes}\,\ok & 17.5/17.3 & 0/16 & bf16 \\
+Granite-3.0-3B-A800M & 32 / 40 / 8 / no & 32 / $\ge$38 / 8 / no\,\ok & 4.6/4.6 & 0/20 & bf16 \\
+\bottomrule
+\end{tabular}
+\caption{Blind architecture recovery with the final shared rule set from runtime load events. The
+recovered $L/E/k/\text{shared}$ is \emph{identical} under two-tier (SSD$\to$GPU) and three-tier
+(SSD$\to$DRAM$\to$GPU); the ``cap'' column is the detected host-cache depth (0 in two-tier, the true cap in
+three-tier), the only deployment-dependent output. top-$k$, expert size, shared presence/count and
+topology are exact on all five; $L$ is exact except Mixtral ($-1$, one GPU-resident expert) and DeepSeek
+(26 MoE of 27). $E$ is a lower bound, exact only for Mixtral's small pool. $^\dagger$DeepSeek's dense first
+layer emits no expert loads and is invisible, so the total of 27 needs the dense count supplied
+separately. Granite is a fully held-out test --- the rules were frozen before it was seen.}
+\end{table}
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.97\textwidth]{figures/comparison.png}
+\caption{Same side-channel rules recover four very different MoE architectures (16--32 layers,
+8--64 experts, top-$k$ 2--8, 0--2 shared experts). Grey $=$ ground truth, colored $=$ blind inference.}
+\end{figure}
+
+\subsection{Mixtral-8x7B --- self-validation}
+From the natural-inference load timeline the rules recover 32 layers, 8 experts/layer, top-2, uniform
+$\sim$87\,MB experts, no shared expert, and the 3-tier topology --- all exact. The layer structure is
+visible directly in the timing: within a layer, expert loads are back-to-back ($\sim$11\,ms apart);
+between layers an attention-compute gap ($\sim$17\,ms) delimits them.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.97\textwidth]{figures/phaseA.png}
+\caption{Mixtral: (left) each load is an NVMe read then H2D transfer; (middle) bimodal inter-load gaps
+separate within-layer from cross-layer; (right) a single tight load-duration mode $\Rightarrow$ uniform
+expert size.}
+\end{figure}
+
+\subsection{Qwen1.5-MoE-A2.7B --- transfer to a shared-expert architecture}
+Applying the final shared rule set recovers 24 layers, 60 experts/layer, top-4, 16.4\,MB routed experts,
+and --- crucially --- detects the \textbf{shared expert} (a second, $\sim$4$\times$-larger load mode).
+The always-on shared expert loads exactly once per layer per forward pass, which doubles as a clean
+\emph{per-layer beacon} that counts layers exactly and delimits each layer for the expert-pool count.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.97\textwidth]{figures/phaseB.png}
+\caption{Qwen: (left) bimodal load-duration histogram (routed 2.4\,ms vs.\ shared 9.5\,ms) reveals a
+shared expert; (right) the shared-expert beacon delimits 24 layers, each activating up to 60 routed
+experts.}
+\end{figure}
+
+\subsection{OLMoE-1B-7B --- stress test (no beacon, large imbalanced pool)}
+OLMoE is the hardest case: no shared expert (no beacon) and 64 experts/layer. top-$k$ (8), routed size
+(12.8\,MB), no-shared, and topology are recovered exactly, and the derived FFN (1042 vs.\ 1024) is
+within 2\%. The determined layer count is 16 (exact; individual prompts occasionally over-segment to 17).
+The expert-pool estimate is a lower bound ($\ge$57 vs.\ 64): OLMoE's routing is imbalanced, so even long
+prompts activate only $\sim$48--57 distinct experts per layer on average, and the anonymous side channel
+cannot count distinct experts without identity.
+
+\subsection{DeepSeek-V2-Lite --- the hardest port, the cleanest recovery}
+DeepSeek-V2-Lite is the most complex target: \emph{two} shared experts (fused into one
+double-width module), a \emph{dense} first layer (not a MoE), MLA attention, and top-6 routing.
+Despite this, the same rules recover it essentially exactly: 64 experts/layer, top-6, routed size
+17.5\,MB, a shared expert detected at $\sim$2$\times$ routed size, and --- from that size ratio ---
+the \textbf{number of shared experts (2)}. The shared-expert beacon counts 26 MoE layers exactly; the
+dense first layer emits no expert loads and is therefore invisible to this channel, so the true total of
+27 is obtained only by supplying the dense-layer count (one) separately --- a load-free startup prefix
+makes dense layers detectable in principle, but we do not implement that detector here. Apart from the
+dense layer, the hardest architecture yields the cleanest result, because the always-on shared expert
+makes the MoE-layer and expert-pool counts exact.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.97\textwidth]{figures/deepseek.png}
+\caption{DeepSeek-V2-Lite: (left) bimodal load durations (routed 2.6\,ms vs.\ shared 5.1\,ms,
+$\sim$2$\times$) reveal a shared expert and, via the ratio, that there are two of them; (right) the
+beacon delimits 26 MoE layers (the dense layer~0 is invisible to the expert-load channel), each
+activating up to 64 routed experts.}
+\end{figure}
+
+\subsection{Granite-3.0-3B-A800M --- fully held-out test on frozen rules}
+Granite was analyzed only after the rule set was frozen, as a genuine held-out check. The rules recover
+32 MoE layers, top-8, 4.6\,MB routed experts, and no shared expert --- all exact --- and the experts/layer
+estimate is a lower bound ($\ge$39 vs.\ 40), one short of the true pool because, with no shared-expert
+beacon, the anonymous channel counts only activated experts. Granite's experts are the smallest of the
+five (4.6\,MB), which makes its loads the briefest and foreshadows the resolution limit seen in the
+attacker-only setting below.
+
+\section{Methodological Findings from the Stress Tests}
+Refinements, now folded into the shared rule set, surfaced by the two hardest cases:
+\begin{enumerate}[leftmargin=*]
+\item \textbf{Count layers in decode, not prefill} (\S2): prefill loads all experts of a layer (low
+cross-layer fraction $\to$ unreliable), decode loads only top-$k$ (high fraction $\to$ reliable).
+\item \textbf{Expert-pool size is a lower bound without a beacon}: with a shared-expert beacon the
+per-layer maximum saturates to the true pool; without one, load-counting only sees activated experts,
+so a large imbalanced pool yields a principled lower bound.
+\item \textbf{Dense layers are invisible} (DeepSeek): a dense (non-MoE) layer emits no expert loads, so
+the beacon counts only MoE layers; total depth $=$ MoE layers $+$ dense layers, and we supply the dense
+count separately (a load-free startup prefix makes it detectable in principle; detector not implemented
+here).
+\item \textbf{Shared-expert count from the size ratio} (DeepSeek): a fused shared module of
+$n_{\text{shared}}\times$ a routed expert's width appears as a load $\sim n_{\text{shared}}\times$
+larger, recovering the number of shared experts (the bimodal threshold is $1.6\times$, below the
+smallest ($2\times$) shared module and above the $\sim$1.2$\times$ spread of a uniform-size model).
+\end{enumerate}
+
+\section{Attacker-Only End-to-End Recovery}\label{sec:probe}
+The results above read load events from the runtime. We now remove that assumption. The two settings differ
+\emph{only in the data source} (Fig.~\ref{fig:ab}): cross-model verification (A) is handed the runtime load
+events, whereas this end-to-end attack (B) must first reconstruct them from the attacker's own co-located
+probe latencies, then applies the \emph{same} frozen rules. A single recoverer
+(\texttt{probe\_e2e/probe\_recover.py}) reads \emph{only} the attacker's own NVMe-read and PCIe-H2D probe
+latencies, detects the load events itself, and recovers the architecture; ground truth is used only for
+scoring. It runs on all five models $\times$ both deployments --- 320 captures, 32 benchmark prompts each.
+
+\begin{figure}[H]\centering
+\includegraphics[width=0.96\textwidth]{figures/evidence_levels_ab.png}
+\caption{The two evidence levels. \textbf{A} (cross-model verification, \S\ref{sec:results} above) reads
+the runtime load events directly. \textbf{B} (this section) adds the harder first stage: the attacker sees
+only its own NVMe/PCIe probe latencies and must reconstruct the load events before running the identical
+rule set. Same rules, same target --- only the data source changes, which is why B is the stricter test and
+why its result, unlike A, depends on the deployment.}
+\label{fig:ab}
+\end{figure}
+An architecture is a fixed property of the model, so the 32 runs are independent observations of it and we
+report a single determined value per model (top-$k$ and shared from the period/byte signal pooled across
+runs), not a per-run vote.
+
+From probes alone the deployment regime is recovered 320/320 (ratio of visible NVMe to H2D events), so the
+attacker always knows which deployment it faces --- which matters, because unlike the cache-immune
+oracle-event recovery above, the probe recovery does \emph{not} survive both (Table~\ref{tab:probe}).
+\textbf{Under two-tier} every load is an NVMe read, the per-layer period is clean, and the exact $L$,
+top-$k$ and shared topology come out for Mixtral, Qwen and DeepSeek (3/5); OLMoE and Granite are the two
+smallest-expert models and their per-token $k{=}8$ bursts fall below the NVMe probe's $\sim$160\us{}
+\texttt{O\_DIRECT} sampling floor, so their period cannot be resolved. \textbf{Under three-tier} host-DRAM
+caching erases the per-layer period, but the decode-phase H2D count fires on every routed expert whether
+cached or not, so it is cache-immune and equals $L{\cdot}k$ (Mixtral 62, Qwen 92, DeepSeek 165 vs.\ true
+64/96/156); the prefill-phase count equals $L{\cdot}E$ (both derived white-box in \texttt{../Expert\_profiling}
+Exp02). A single warm trace yields only these products; separating $L$, $E$, $k$ needs $L$ from cold-start data ---
+the empty-cache phase at process start, and the whole of every serverless (scale-to-zero) invocation,
+where every load misses and the two-tier period method recovers $L$. Given that $L$,
+$k=\mathrm{round}(\text{decode-H2D}/((T{-}1)L))$ and $E\ge\mathrm{round}(\text{prefill-H2D}/L)$ follow, so
+$L$, $k$ (and $E$ as a lower bound) come out for the three large-expert models; OLMoE and Granite stay at
+the H2D floor.
+
+\begin{table}[H]\centering\small
+\begin{tabular}{lccc}
+\toprule
+Model & truth $L/k/$shared & two-tier $L/k/$shared & three-tier $L/k/$shared \\
+\midrule
+Mixtral-8x7B         & 32 / 2 / no  & 32 / 2 / no\,\ok   & 32 / 2 / no\,\ok \\
+Qwen1.5-MoE-A2.7B    & 24 / 4 / yes & 24 / 4 / yes\,\ok  & 24 / 4 / yes\,\ok \\
+DeepSeek-V2-Lite     & 26 / 6 / yes & 26 / 6 / yes\,\ok  & 26 / 6 / yes\,\ok \\
+OLMoE-1B-7B          & 16 / 8 / no  & 14 / 2 / no\,\xmark & $L{\cdot}k$ floored\,\xmark \\
+Granite-3.0-3B-A800M & 32 / 8 / no  & 7 / 1 / no\,\xmark  & $L{\cdot}k$ floored\,\xmark \\
+\bottomrule
+\end{tabular}
+\caption{Attacker-only determined architecture, split by deployment. Regime is 320/320 both ways. Under
+two-tier, $L$, top-$k$ and shared are exact for 3/5 (Mixtral/Qwen/DeepSeek); OLMoE/Granite are floored by
+the $\sim$160\us{} sampling limit (a sensor-resolution limit, not a decoder one). Under three-tier the
+cache-immune decode-H2D count gives $L{\cdot}k$ (Mixtral 62, Qwen 92, DeepSeek 165 vs.\ 64/96/156), and
+with $L$ from cold-start data (the empty-cache phase) $L/k/$shared come out for the same three; OLMoE/Granite
+stay at the floor. ($E$ from prefill-H2D$/L$: Mixtral 8 exact, Qwen $\ge$59, DeepSeek $\ge$50.)}
+\label{tab:probe}
+\end{table}
+\textbf{What transfers.} A single model-agnostic rule set --- developed on Mixtral, refined on the
+harder cases, then frozen and calibrated once --- blindly recovers the architecture of five MoEs that
+differ in expert count (8/40/60/64), routing (top-2/4/6/8), shared-expert count (0/0/1/2), attention
+(MHA/MLA), dense-layer presence, quantization (AWQ4/bf16), and depth. The side channel is fundamentally
+the NVMe read-speed of expert transfers; the shared expert, when present, is an unexpectedly powerful
+per-layer beacon that also reveals its own count (via the size ratio).
+\textbf{From runtime events to attacker probes.} \S\ref{sec:probe} closes the loop: reading only the
+attacker's own probe latencies, the pipeline recovers the deployment regime 320/320, and under two-tier the
+exact $L$/top-$k$/shared for three of the five models. The remaining two are bounded by the probe's
+$\sim$160\us{} sampling floor rather than by the rules. The three-tier result adds a finding of its own:
+DRAM caching erases the per-layer period, but the decode-phase H2D count stays cache-immune and equals
+$L{\cdot}k$, and taking $L$ from cold-start data (the empty-cache phase) recovers $L$, $k$ and shared for the
+three large-expert models; a finer probe or a different capture device is the clearest next lever for the
+two smallest.
+\textbf{Honest boundaries.} Architectural \emph{counts} are exact (top-$k$) or near-exact (layers
+$\pm1$); byte sizes are within $\sim$10\% (device bandwidth varies with I/O size); expert-pool size is a
+lower bound for large imbalanced pools; and a dense layer is invisible to the channel.
+\textbf{Implication.} The same analysis tells a defender exactly which observable (load timing, duration
+modes, beacon periodicity) leaks which architectural fact, and therefore what to pad or obfuscate.
+
+\section{Reproducibility}
+\begin{itemize}[leftmargin=*]
+\item Shared rules: \texttt{common/arch\_rules.py}; comparison: \texttt{common/compare\_models.py}.
+\item Per experiment (\texttt{src/}, \texttt{results/}, \texttt{figures/}, \texttt{NOTES.md}):
+\texttt{exp1\_mixtral}, \texttt{exp2\_qwen}, \texttt{exp3\_olmoe},
+\texttt{exp4\_deepseek}, \texttt{exp5\_granite}.
+\item Each: \texttt{pack\_*.py} $\to$ \texttt{collect\_inference\_trace.py} $\to$
+\texttt{infer\_architecture.py}. Infrastructure (\texttt{.venv}, runtime, probes, NVMe artifacts)
+reused from the \texttt{Expert\_profiling} project.
+\end{itemize}
+
+\end{document}

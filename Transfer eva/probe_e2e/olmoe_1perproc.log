@@ -1,0 +1,715 @@
+[06:09:19] clear old olmoe capture
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_000: host_cap=0, prompt=0, tokens=12
+  captured pcie=56598, nvme=19351; oracle H2D=2266, NVMe=2266
+[06:09:29] cap=0 pi=0 rc=0 npz=1
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_001: host_cap=0, prompt=1, tokens=12
+  captured pcie=57618, nvme=19581; oracle H2D=2323, NVMe=2323
+[06:09:39] cap=0 pi=1 rc=0 npz=2
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_002: host_cap=0, prompt=2, tokens=12
+  captured pcie=59079, nvme=19989; oracle H2D=2394, NVMe=2394
+[06:09:49] cap=0 pi=2 rc=0 npz=3
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_003: host_cap=0, prompt=3, tokens=12
+  captured pcie=54626, nvme=18611; oracle H2D=2190, NVMe=2190
+[06:09:59] cap=0 pi=3 rc=0 npz=4
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_004: host_cap=0, prompt=4, tokens=12
+  captured pcie=57496, nvme=19468; oracle H2D=2325, NVMe=2325
+[06:10:08] cap=0 pi=4 rc=0 npz=5
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_005: host_cap=0, prompt=5, tokens=12
+  captured pcie=56816, nvme=19321; oracle H2D=2293, NVMe=2293
+[06:10:18] cap=0 pi=5 rc=0 npz=6
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_006: host_cap=0, prompt=6, tokens=12
+  captured pcie=57473, nvme=19380; oracle H2D=2343, NVMe=2343
+[06:10:28] cap=0 pi=6 rc=0 npz=7
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_007: host_cap=0, prompt=7, tokens=12
+  captured pcie=57119, nvme=19379; oracle H2D=2309, NVMe=2309
+[06:10:38] cap=0 pi=7 rc=0 npz=8
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_008: host_cap=0, prompt=8, tokens=12
+  captured pcie=56900, nvme=19305; oracle H2D=2298, NVMe=2298
+[06:10:47] cap=0 pi=8 rc=0 npz=9
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_009: host_cap=0, prompt=9, tokens=12
+  captured pcie=56817, nvme=19186; oracle H2D=2297, NVMe=2297
+[06:10:57] cap=0 pi=9 rc=0 npz=10
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_010: host_cap=0, prompt=10, tokens=12
+  captured pcie=55671, nvme=19065; oracle H2D=2230, NVMe=2230
+[06:11:07] cap=0 pi=10 rc=0 npz=11
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_011: host_cap=0, prompt=11, tokens=12
+  captured pcie=58267, nvme=19397; oracle H2D=2373, NVMe=2373
+[06:11:16] cap=0 pi=11 rc=0 npz=12
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_012: host_cap=0, prompt=12, tokens=12
+  captured pcie=57173, nvme=19296; oracle H2D=2321, NVMe=2321
+[06:11:26] cap=0 pi=12 rc=0 npz=13
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_013: host_cap=0, prompt=13, tokens=12
+  captured pcie=52853, nvme=18139; oracle H2D=2092, NVMe=2092
+[06:11:35] cap=0 pi=13 rc=0 npz=14
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_014: host_cap=0, prompt=14, tokens=12
+  captured pcie=58117, nvme=19583; oracle H2D=2364, NVMe=2364
+[06:11:45] cap=0 pi=14 rc=0 npz=15
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_015: host_cap=0, prompt=15, tokens=12
+  captured pcie=53996, nvme=18619; oracle H2D=2149, NVMe=2149
+[06:11:55] cap=0 pi=15 rc=0 npz=16
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_016: host_cap=0, prompt=16, tokens=12
+  captured pcie=58017, nvme=19595; oracle H2D=2360, NVMe=2360
+[06:12:04] cap=0 pi=16 rc=0 npz=17
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_017: host_cap=0, prompt=17, tokens=12
+  captured pcie=55820, nvme=18958; oracle H2D=2243, NVMe=2243
+[06:12:14] cap=0 pi=17 rc=0 npz=18
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_018: host_cap=0, prompt=18, tokens=12
+  captured pcie=57355, nvme=19284; oracle H2D=2324, NVMe=2324
+[06:12:24] cap=0 pi=18 rc=0 npz=19
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_019: host_cap=0, prompt=19, tokens=12
+  captured pcie=57625, nvme=19453; oracle H2D=2337, NVMe=2337
+[06:12:34] cap=0 pi=19 rc=0 npz=20
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_020: host_cap=0, prompt=20, tokens=12
+  captured pcie=55989, nvme=19003; oracle H2D=2261, NVMe=2261
+[06:12:43] cap=0 pi=20 rc=0 npz=21
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_021: host_cap=0, prompt=21, tokens=12
+  captured pcie=56210, nvme=19111; oracle H2D=2269, NVMe=2269
+[06:12:53] cap=0 pi=21 rc=0 npz=22
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_022: host_cap=0, prompt=22, tokens=12
+  captured pcie=57097, nvme=19257; oracle H2D=2321, NVMe=2321
+[06:13:03] cap=0 pi=22 rc=0 npz=23
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_023: host_cap=0, prompt=23, tokens=12
+  captured pcie=56562, nvme=19166; oracle H2D=2291, NVMe=2291
+[06:13:12] cap=0 pi=23 rc=0 npz=24
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_024: host_cap=0, prompt=24, tokens=12
+  captured pcie=55384, nvme=18863; oracle H2D=2228, NVMe=2228
+[06:13:22] cap=0 pi=24 rc=0 npz=25
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_025: host_cap=0, prompt=25, tokens=12
+  captured pcie=53138, nvme=18279; oracle H2D=2109, NVMe=2109
+[06:13:31] cap=0 pi=25 rc=0 npz=26
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_026: host_cap=0, prompt=26, tokens=12
+  captured pcie=50876, nvme=17747; oracle H2D=1989, NVMe=1989
+[06:13:40] cap=0 pi=26 rc=0 npz=27
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_027: host_cap=0, prompt=27, tokens=12
+  captured pcie=51684, nvme=17982; oracle H2D=2030, NVMe=2030
+[06:13:49] cap=0 pi=27 rc=0 npz=28
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_028: host_cap=0, prompt=28, tokens=12
+  captured pcie=50879, nvme=17728; oracle H2D=1991, NVMe=1991
+[06:13:58] cap=0 pi=28 rc=0 npz=29
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_029: host_cap=0, prompt=29, tokens=12
+  captured pcie=55185, nvme=18784; oracle H2D=2217, NVMe=2217
+[06:14:08] cap=0 pi=29 rc=0 npz=30
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_030: host_cap=0, prompt=30, tokens=12
+  captured pcie=57852, nvme=19506; oracle H2D=2351, NVMe=2351
+[06:14:17] cap=0 pi=30 rc=0 npz=31
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_031: host_cap=0, prompt=31, tokens=12
+  captured pcie=55810, nvme=18960; oracle H2D=2246, NVMe=2246
+[06:14:27] cap=0 pi=31 rc=0 npz=32
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_032: host_cap=32, prompt=0, tokens=12
+  captured pcie=57023, nvme=28095; oracle H2D=2266, NVMe=1065
+[06:14:37] cap=32 pi=0 rc=0 npz=33
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_033: host_cap=32, prompt=1, tokens=12
+  captured pcie=63594, nvme=30320; oracle H2D=2323, NVMe=1292
+[06:14:47] cap=32 pi=1 rc=0 npz=34
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_034: host_cap=32, prompt=2, tokens=12
+  captured pcie=65285, nvme=30927; oracle H2D=2394, NVMe=1342
+[06:14:57] cap=32 pi=2 rc=0 npz=35
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_035: host_cap=32, prompt=3, tokens=12
+  captured pcie=54073, nvme=27182; oracle H2D=2190, NVMe=962
+[06:15:07] cap=32 pi=3 rc=0 npz=36
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_036: host_cap=32, prompt=4, tokens=12
+  captured pcie=66471, nvme=31178; oracle H2D=2325, NVMe=1391
+[06:15:17] cap=32 pi=4 rc=0 npz=37
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_037: host_cap=32, prompt=5, tokens=12
+  captured pcie=57885, nvme=28372; oracle H2D=2293, NVMe=1089
+[06:15:27] cap=32 pi=5 rc=0 npz=38
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_038: host_cap=32, prompt=6, tokens=12
+  captured pcie=63738, nvme=30458; oracle H2D=2343, NVMe=1288
+[06:15:37] cap=32 pi=6 rc=0 npz=39
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_039: host_cap=32, prompt=7, tokens=12
+  captured pcie=63880, nvme=30448; oracle H2D=2309, NVMe=1301
+[06:15:48] cap=32 pi=7 rc=0 npz=40
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_040: host_cap=32, prompt=8, tokens=12
+  captured pcie=60657, nvme=29505; oracle H2D=2298, NVMe=1172
+[06:15:58] cap=32 pi=8 rc=0 npz=41
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_041: host_cap=32, prompt=9, tokens=12
+  captured pcie=60521, nvme=29393; oracle H2D=2297, NVMe=1179
+[06:16:08] cap=32 pi=9 rc=0 npz=42
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_042: host_cap=32, prompt=10, tokens=12
+  captured pcie=59291, nvme=28990; oracle H2D=2230, NVMe=1130
+[06:16:18] cap=32 pi=10 rc=0 npz=43
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_043: host_cap=32, prompt=11, tokens=12
+  captured pcie=64448, nvme=30735; oracle H2D=2373, NVMe=1307
+[06:16:28] cap=32 pi=11 rc=0 npz=44
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_044: host_cap=32, prompt=12, tokens=12
+  captured pcie=61589, nvme=29754; oracle H2D=2321, NVMe=1207
+[06:16:38] cap=32 pi=12 rc=0 npz=45
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_045: host_cap=32, prompt=13, tokens=12
+  captured pcie=52513, nvme=26521; oracle H2D=2092, NVMe=914
+[06:16:47] cap=32 pi=13 rc=0 npz=46
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_046: host_cap=32, prompt=14, tokens=12
+  captured pcie=64811, nvme=31681; oracle H2D=2364, NVMe=1214
+[06:16:58] cap=32 pi=14 rc=0 npz=47
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_047: host_cap=32, prompt=15, tokens=12
+  captured pcie=55531, nvme=27833; oracle H2D=2149, NVMe=981
+[06:17:07] cap=32 pi=15 rc=0 npz=48
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_048: host_cap=32, prompt=16, tokens=12
+  captured pcie=61964, nvme=29919; oracle H2D=2360, NVMe=1221
+[06:17:18] cap=32 pi=16 rc=0 npz=49
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_049: host_cap=32, prompt=17, tokens=12
+  captured pcie=62977, nvme=30020; oracle H2D=2243, NVMe=1282
+[06:17:28] cap=32 pi=17 rc=0 npz=50
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_050: host_cap=32, prompt=18, tokens=12
+  captured pcie=60451, nvme=29459; oracle H2D=2324, NVMe=1172
+[06:17:38] cap=32 pi=18 rc=0 npz=51
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_051: host_cap=32, prompt=19, tokens=12
+  captured pcie=61239, nvme=29561; oracle H2D=2337, NVMe=1206
+[06:17:48] cap=32 pi=19 rc=0 npz=52
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_052: host_cap=32, prompt=20, tokens=12
+  captured pcie=57752, nvme=28460; oracle H2D=2261, NVMe=1094
+[06:17:58] cap=32 pi=20 rc=0 npz=53
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_053: host_cap=32, prompt=21, tokens=12
+  captured pcie=58730, nvme=28801; oracle H2D=2269, NVMe=1125
+[06:18:07] cap=32 pi=21 rc=0 npz=54
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_054: host_cap=32, prompt=22, tokens=12
+  captured pcie=59388, nvme=29008; oracle H2D=2321, NVMe=1141
+[06:18:17] cap=32 pi=22 rc=0 npz=55
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_055: host_cap=32, prompt=23, tokens=12
+  captured pcie=58924, nvme=28834; oracle H2D=2291, NVMe=1123
+[06:18:27] cap=32 pi=23 rc=0 npz=56
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_056: host_cap=32, prompt=24, tokens=12
+  captured pcie=58763, nvme=28768; oracle H2D=2228, NVMe=1117
+[06:18:37] cap=32 pi=24 rc=0 npz=57
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_057: host_cap=32, prompt=25, tokens=12
+  captured pcie=52238, nvme=26511; oracle H2D=2109, NVMe=908
+[06:18:46] cap=32 pi=25 rc=0 npz=58
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_058: host_cap=32, prompt=26, tokens=12
+  captured pcie=51064, nvme=25857; oracle H2D=1989, NVMe=886
+[06:18:55] cap=32 pi=26 rc=0 npz=59
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_059: host_cap=32, prompt=27, tokens=12
+  captured pcie=48590, nvme=25062; oracle H2D=2030, NVMe=798
+[06:19:03] cap=32 pi=27 rc=0 npz=60
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_060: host_cap=32, prompt=28, tokens=12
+  captured pcie=50986, nvme=25829; oracle H2D=1991, NVMe=882
+[06:19:12] cap=32 pi=28 rc=0 npz=61
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_061: host_cap=32, prompt=29, tokens=12
+  captured pcie=61570, nvme=29645; oracle H2D=2217, NVMe=1226
+[06:19:22] cap=32 pi=29 rc=0 npz=62
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_062: host_cap=32, prompt=30, tokens=12
+  captured pcie=65347, nvme=30965; oracle H2D=2351, NVMe=1349
+[06:19:33] cap=32 pi=30 rc=0 npz=63
+Building olmoe runtime...
+/home/jih625/桌面/Transfer eva/crossmodel/exp3_olmoe/src/olmoe_runtime.py:141: FutureWarning: `device` is deprecated and will be removed in version 5.18 for `compute_default_rope_parameters`.
+  inv, _ = rot.compute_default_rope_parameters(self.config, device="cuda")
+loaded nonexperts from model-00001-of-00003.safetensors
+loaded nonexperts from model-00002-of-00003.safetensors
+loaded nonexperts from model-00003-of-00003.safetensors
+run_063: host_cap=32, prompt=31, tokens=12
+  captured pcie=62511, nvme=29806; oracle H2D=2246, NVMe=1265
+[06:19:43] cap=32 pi=31 rc=0 npz=64
+[06:19:43] capture done; infer+score+aggregate
+run_000: ok H2D=2 NVMe=1463 regime=2tier shared=True(2.42x) L=6 E_lb=54 k=11
+run_001: ok H2D=0 NVMe=1500 regime=2tier shared=True(2.41x) L=62 E_lb=6 k=1
+run_002: ok H2D=0 NVMe=1584 regime=2tier shared=True(2.4x) L=6 E_lb=79 k=11
+run_003: ok H2D=1 NVMe=1241 regime=2tier shared=True(2.48x) L=8 E_lb=35 k=6
+run_004: ok H2D=0 NVMe=1416 regime=2tier shared=True(2.45x) L=7 E_lb=61 k=7
+run_005: ok H2D=0 NVMe=1396 regime=2tier shared=True(2.41x) L=6 E_lb=55 k=10
+run_006: ok H2D=1 NVMe=1343 regime=2tier shared=True(2.47x) L=65 E_lb=2 k=1
+run_007: ok H2D=0 NVMe=1413 regime=2tier shared=True(2.42x) L=5 E_lb=75 k=10
+run_008: ok H2D=1 NVMe=1411 regime=2tier shared=True(2.41x) L=58 E_lb=5 k=1
+run_009: ok H2D=0 NVMe=1366 regime=2tier shared=True(2.44x) L=10 E_lb=78 k=1
+run_010: ok H2D=0 NVMe=1451 regime=2tier shared=True(2.4x) L=8 E_lb=41 k=8
+run_011: ok H2D=0 NVMe=1487 regime=2tier shared=True(2.44x) L=73 E_lb=3 k=1
+run_012: ok H2D=0 NVMe=1400 regime=2tier shared=True(2.42x) L=4 E_lb=78 k=14
+run_013: ok H2D=0 NVMe=1223 regime=2tier shared=True(2.43x) L=7 E_lb=34 k=7
+run_014: ok H2D=1 NVMe=1476 regime=2tier shared=True(2.46x) L=21 E_lb=38 k=1
+run_015: ok H2D=1 NVMe=1330 regime=2tier shared=True(2.43x) L=24 E_lb=4 k=3
+run_016: ok H2D=0 NVMe=1449 regime=2tier shared=True(2.46x) L=6 E_lb=40 k=11
+run_017: ok H2D=0 NVMe=1328 regime=2tier shared=True(2.44x) L=66 E_lb=2 k=1
+run_018: ok H2D=0 NVMe=1372 regime=2tier shared=True(2.43x) L=6 E_lb=49 k=9
+run_019: ok H2D=0 NVMe=1417 regime=2tier shared=True(2.46x) L=12 E_lb=37 k=4
+run_020: ok H2D=0 NVMe=1346 regime=2tier shared=True(2.45x) L=18 E_lb=26 k=2
+run_021: ok H2D=0 NVMe=1377 regime=2tier shared=True(2.42x) L=56 E_lb=5 k=1
+run_022: ok H2D=0 NVMe=1343 regime=2tier shared=True(2.46x) L=5 E_lb=58 k=11
+run_023: ok H2D=0 NVMe=1349 regime=2tier shared=True(2.42x) L=12 E_lb=29 k=4
+run_024: ok H2D=0 NVMe=1301 regime=2tier shared=True(2.46x) L=17 E_lb=17 k=3
+run_025: ok H2D=0 NVMe=1260 regime=2tier shared=True(2.45x) L=10 E_lb=7 k=7
+run_026: ok H2D=1 NVMe=1194 regime=2tier shared=True(2.47x) L=11 E_lb=50 k=2
+run_027: ok H2D=0 NVMe=1273 regime=2tier shared=True(2.41x) L=12 E_lb=28 k=4
+run_028: ok H2D=0 NVMe=1199 regime=2tier shared=True(2.42x) L=14 E_lb=23 k=3
+run_029: ok H2D=0 NVMe=1277 regime=2tier shared=True(2.45x) L=13 E_lb=29 k=3
+run_030: ok H2D=0 NVMe=1420 regime=2tier shared=True(2.42x) L=40 E_lb=2 k=2
+run_031: ok H2D=0 NVMe=1338 regime=2tier shared=True(2.43x) L=9 E_lb=31 k=6
+run_032: ok H2D=1485 NVMe=1032 regime=3tier shared=True(2.27x) L=74 E_lb=2 k=1
+run_033: ok H2D=1640 NVMe=1227 regime=3tier shared=True(2.32x) L=26 E_lb=6 k=3
+run_034: ok H2D=1678 NVMe=1285 regime=3tier shared=True(2.36x) L=8 E_lb=46 k=7
+run_035: ok H2D=1383 NVMe=916 regime=3tier shared=True(2.25x) L=7 E_lb=19 k=10
+run_036: ok H2D=1688 NVMe=1318 regime=3tier shared=True(2.27x) L=17 E_lb=8 k=5
+run_037: ok H2D=1513 NVMe=1046 regime=3tier shared=True(2.19x) L=37 E_lb=3 k=2
+run_038: ok H2D=1661 NVMe=1224 regime=3tier shared=True(2.31x) L=31 E_lb=13 k=2
+run_039: ok H2D=1611 NVMe=1241 regime=3tier shared=True(2.25x) L=11 E_lb=15 k=7
+run_040: ok H2D=1573 NVMe=1118 regime=3tier shared=True(2.22x) L=6 E_lb=28 k=13
+run_041: ok H2D=1573 NVMe=1019 regime=3tier shared=True(2.25x) L=28 E_lb=3 k=3
+run_042: ok H2D=1533 NVMe=1079 regime=3tier shared=True(2.28x) L=42 E_lb=2 k=2
+run_043: ok H2D=1722 NVMe=1243 regime=3tier shared=True(2.27x) L=10 E_lb=9 k=9
+run_044: ok H2D=1590 NVMe=1155 regime=3tier shared=True(2.28x) L=8 E_lb=11 k=10
+run_045: ok H2D=1317 NVMe=860 regime=3tier shared=True(2.38x) L=11 E_lb=54 k=3
+run_046: ok H2D=1727 NVMe=1161 regime=3tier shared=True(2.24x) L=42 E_lb=2 k=2
+run_047: ok H2D=1387 NVMe=934 regime=3tier shared=True(2.29x) L=12 E_lb=47 k=3
+run_048: ok H2D=1660 NVMe=1166 regime=3tier shared=True(2.15x) L=13 E_lb=13 k=6
+run_049: ok H2D=1632 NVMe=1216 regime=3tier shared=True(2.33x) L=44 E_lb=2 k=2
+run_050: ok H2D=1602 NVMe=1106 regime=3tier shared=True(2.27x) L=7 E_lb=15 k=11
+run_051: ok H2D=1554 NVMe=1147 regime=3tier shared=True(2.22x) L=18 E_lb=8 k=4
+run_052: ok H2D=1517 NVMe=1047 regime=3tier shared=True(2.27x) L=5 E_lb=36 k=14
+run_053: ok H2D=1510 NVMe=1086 regime=3tier shared=True(2.26x) L=8 E_lb=75 k=4
+run_054: ok H2D=1575 NVMe=1088 regime=3tier shared=True(2.23x) L=5 E_lb=35 k=15
+run_055: ok H2D=1527 NVMe=1073 regime=3tier shared=True(2.18x) L=11 E_lb=35 k=5
+run_056: ok H2D=1468 NVMe=1071 regime=3tier shared=True(2.29x) L=37 E_lb=6 k=2
+run_057: ok H2D=1297 NVMe=870 regime=3tier shared=True(2.34x) L=5 E_lb=77 k=10
+run_058: ok H2D=1303 NVMe=845 regime=3tier shared=True(2.5x) L=12 E_lb=47 k=3
+run_059: ok H2D=1235 NVMe=707 regime=3tier shared=True(2.38x) L=66 E_lb=2 k=1
+run_060: ok H2D=1258 NVMe=836 regime=3tier shared=True(2.64x) L=7 E_lb=80 k=4
+run_061: ok H2D=1559 NVMe=1153 regime=3tier shared=True(2.28x) L=7 E_lb=78 k=6
+run_062: ok H2D=1666 NVMe=1272 regime=3tier shared=True(2.23x) L=4 E_lb=72 k=16
+run_063: ok H2D=1614 NVMe=1210 regime=3tier shared=True(2.25x) L=43 E_lb=2 k=2
+Saved /home/jih625/桌面/Transfer eva/probe_e2e/exp3_olmoe/probe_predictions.json
+run_000 cap=0: H2D F1=0.005 NVMe F1=0.784 | L/k/E_lb=6/11/54 shared=True vs L*=16/k=8/E=64/sh=False
+run_001 cap=0: H2D F1=0.000 NVMe F1=0.785 | L/k/E_lb=62/1/6 shared=True vs L*=16/k=8/E=64/sh=False
+run_002 cap=0: H2D F1=0.000 NVMe F1=0.796 | L/k/E_lb=6/11/79 shared=True vs L*=16/k=8/E=64/sh=False
+run_003 cap=0: H2D F1=0.003 NVMe F1=0.723 | L/k/E_lb=8/6/35 shared=True vs L*=16/k=8/E=64/sh=False
+run_004 cap=0: H2D F1=0.000 NVMe F1=0.757 | L/k/E_lb=7/7/61 shared=True vs L*=16/k=8/E=64/sh=False
+run_005 cap=0: H2D F1=0.000 NVMe F1=0.757 | L/k/E_lb=6/10/55 shared=True vs L*=16/k=8/E=64/sh=False
+run_006 cap=0: H2D F1=0.002 NVMe F1=0.729 | L/k/E_lb=65/1/2 shared=True vs L*=16/k=8/E=64/sh=False
+run_007 cap=0: H2D F1=0.000 NVMe F1=0.759 | L/k/E_lb=5/10/75 shared=True vs L*=16/k=8/E=64/sh=False
+run_008 cap=0: H2D F1=0.001 NVMe F1=0.761 | L/k/E_lb=58/1/5 shared=True vs L*=16/k=8/E=64/sh=False
+run_009 cap=0: H2D F1=0.000 NVMe F1=0.746 | L/k/E_lb=10/1/78 shared=True vs L*=16/k=8/E=64/sh=False
+run_010 cap=0: H2D F1=0.000 NVMe F1=0.788 | L/k/E_lb=8/8/41 shared=True vs L*=16/k=8/E=64/sh=False
+run_011 cap=0: H2D F1=0.000 NVMe F1=0.770 | L/k/E_lb=73/1/3 shared=True vs L*=16/k=8/E=64/sh=False
+run_012 cap=0: H2D F1=0.000 NVMe F1=0.752 | L/k/E_lb=4/14/78 shared=True vs L*=16/k=8/E=64/sh=False
+run_013 cap=0: H2D F1=0.000 NVMe F1=0.738 | L/k/E_lb=7/7/34 shared=True vs L*=16/k=8/E=64/sh=False
+run_014 cap=0: H2D F1=0.001 NVMe F1=0.768 | L/k/E_lb=21/1/38 shared=True vs L*=16/k=8/E=64/sh=False
+run_015 cap=0: H2D F1=0.004 NVMe F1=0.764 | L/k/E_lb=24/3/4 shared=True vs L*=16/k=8/E=64/sh=False
+run_016 cap=0: H2D F1=0.000 NVMe F1=0.761 | L/k/E_lb=6/11/40 shared=True vs L*=16/k=8/E=64/sh=False
+run_017 cap=0: H2D F1=0.000 NVMe F1=0.744 | L/k/E_lb=66/1/2 shared=True vs L*=16/k=8/E=64/sh=False
+run_018 cap=0: H2D F1=0.000 NVMe F1=0.742 | L/k/E_lb=6/9/49 shared=True vs L*=16/k=8/E=64/sh=False
+run_019 cap=0: H2D F1=0.000 NVMe F1=0.755 | L/k/E_lb=12/4/37 shared=True vs L*=16/k=8/E=64/sh=False
+run_020 cap=0: H2D F1=0.000 NVMe F1=0.746 | L/k/E_lb=18/2/26 shared=True vs L*=16/k=8/E=64/sh=False
+run_021 cap=0: H2D F1=0.000 NVMe F1=0.755 | L/k/E_lb=56/1/5 shared=True vs L*=16/k=8/E=64/sh=False
+run_022 cap=0: H2D F1=0.000 NVMe F1=0.733 | L/k/E_lb=5/11/58 shared=True vs L*=16/k=8/E=64/sh=False
+run_023 cap=0: H2D F1=0.000 NVMe F1=0.741 | L/k/E_lb=12/4/29 shared=True vs L*=16/k=8/E=64/sh=False
+run_024 cap=0: H2D F1=0.000 NVMe F1=0.737 | L/k/E_lb=17/3/17 shared=True vs L*=16/k=8/E=64/sh=False
+run_025 cap=0: H2D F1=0.000 NVMe F1=0.748 | L/k/E_lb=10/7/7 shared=True vs L*=16/k=8/E=64/sh=False
+run_026 cap=0: H2D F1=0.002 NVMe F1=0.750 | L/k/E_lb=11/2/50 shared=True vs L*=16/k=8/E=64/sh=False
+run_027 cap=0: H2D F1=0.000 NVMe F1=0.771 | L/k/E_lb=12/4/28 shared=True vs L*=16/k=8/E=64/sh=False
+run_028 cap=0: H2D F1=0.000 NVMe F1=0.751 | L/k/E_lb=14/3/23 shared=True vs L*=16/k=8/E=64/sh=False
+run_029 cap=0: H2D F1=0.000 NVMe F1=0.731 | L/k/E_lb=13/3/29 shared=True vs L*=16/k=8/E=64/sh=False
+run_030 cap=0: H2D F1=0.000 NVMe F1=0.753 | L/k/E_lb=40/2/2 shared=True vs L*=16/k=8/E=64/sh=False
+run_031 cap=0: H2D F1=0.000 NVMe F1=0.747 | L/k/E_lb=9/6/31 shared=True vs L*=16/k=8/E=64/sh=False
+run_032 cap=32: H2D F1=0.775 NVMe F1=0.984 | L/k/E_lb=74/1/2 shared=True vs L*=16/k=8/E=64/sh=False
+run_033 cap=32: H2D F1=0.808 NVMe F1=0.974 | L/k/E_lb=26/3/6 shared=True vs L*=16/k=8/E=64/sh=False
+run_034 cap=32: H2D F1=0.805 NVMe F1=0.978 | L/k/E_lb=8/7/46 shared=True vs L*=16/k=8/E=64/sh=False
+run_035 cap=32: H2D F1=0.754 NVMe F1=0.983 | L/k/E_lb=7/10/19 shared=True vs L*=16/k=8/E=64/sh=False
+run_036 cap=32: H2D F1=0.820 NVMe F1=0.973 | L/k/E_lb=17/5/8 shared=True vs L*=16/k=8/E=64/sh=False
+run_037 cap=32: H2D F1=0.770 NVMe F1=0.979 | L/k/E_lb=37/2/3 shared=True vs L*=16/k=8/E=64/sh=False
+run_038 cap=32: H2D F1=0.807 NVMe F1=0.975 | L/k/E_lb=31/2/13 shared=True vs L*=16/k=8/E=64/sh=False
+run_039 cap=32: H2D F1=0.800 NVMe F1=0.976 | L/k/E_lb=11/7/15 shared=True vs L*=16/k=8/E=64/sh=False
+run_040 cap=32: H2D F1=0.796 NVMe F1=0.975 | L/k/E_lb=6/13/28 shared=True vs L*=16/k=8/E=64/sh=False
+run_041 cap=32: H2D F1=0.793 NVMe F1=0.977 | L/k/E_lb=28/3/3 shared=True vs L*=16/k=8/E=64/sh=False
+run_042 cap=32: H2D F1=0.798 NVMe F1=0.976 | L/k/E_lb=42/2/2 shared=True vs L*=16/k=8/E=64/sh=False
+run_043 cap=32: H2D F1=0.809 NVMe F1=0.975 | L/k/E_lb=10/9/9 shared=True vs L*=16/k=8/E=64/sh=False
+run_044 cap=32: H2D F1=0.792 NVMe F1=0.978 | L/k/E_lb=8/10/11 shared=True vs L*=16/k=8/E=64/sh=False
+run_045 cap=32: H2D F1=0.758 NVMe F1=0.969 | L/k/E_lb=11/3/54 shared=True vs L*=16/k=8/E=64/sh=False
+run_046 cap=32: H2D F1=0.793 NVMe F1=0.978 | L/k/E_lb=42/2/2 shared=True vs L*=16/k=8/E=64/sh=False
+run_047 cap=32: H2D F1=0.764 NVMe F1=0.975 | L/k/E_lb=12/3/47 shared=True vs L*=16/k=8/E=64/sh=False
+run_048 cap=32: H2D F1=0.797 NVMe F1=0.980 | L/k/E_lb=13/6/13 shared=True vs L*=16/k=8/E=64/sh=False
+run_049 cap=32: H2D F1=0.821 NVMe F1=0.973 | L/k/E_lb=44/2/2 shared=True vs L*=16/k=8/E=64/sh=False
+run_050 cap=32: H2D F1=0.792 NVMe F1=0.971 | L/k/E_lb=7/11/15 shared=True vs L*=16/k=8/E=64/sh=False
+run_051 cap=32: H2D F1=0.782 NVMe F1=0.975 | L/k/E_lb=18/4/8 shared=True vs L*=16/k=8/E=64/sh=False
+run_052 cap=32: H2D F1=0.790 NVMe F1=0.978 | L/k/E_lb=5/14/36 shared=True vs L*=16/k=8/E=64/sh=False
+run_053 cap=32: H2D F1=0.775 NVMe F1=0.982 | L/k/E_lb=8/4/75 shared=True vs L*=16/k=8/E=64/sh=False
+run_054 cap=32: H2D F1=0.783 NVMe F1=0.976 | L/k/E_lb=5/15/35 shared=True vs L*=16/k=8/E=64/sh=False
+run_055 cap=32: H2D F1=0.783 NVMe F1=0.977 | L/k/E_lb=11/5/35 shared=True vs L*=16/k=8/E=64/sh=False
+run_056 cap=32: H2D F1=0.780 NVMe F1=0.979 | L/k/E_lb=37/2/6 shared=True vs L*=16/k=8/E=64/sh=False
+run_057 cap=32: H2D F1=0.751 NVMe F1=0.978 | L/k/E_lb=5/10/77 shared=True vs L*=16/k=8/E=64/sh=False
+run_058 cap=32: H2D F1=0.773 NVMe F1=0.976 | L/k/E_lb=12/3/47 shared=True vs L*=16/k=8/E=64/sh=False
+run_059 cap=32: H2D F1=0.741 NVMe F1=0.974 | L/k/E_lb=66/1/2 shared=True vs L*=16/k=8/E=64/sh=False
+run_060 cap=32: H2D F1=0.760 NVMe F1=0.972 | L/k/E_lb=7/4/80 shared=True vs L*=16/k=8/E=64/sh=False
+run_061 cap=32: H2D F1=0.802 NVMe F1=0.969 | L/k/E_lb=7/6/78 shared=True vs L*=16/k=8/E=64/sh=False
+run_062 cap=32: H2D F1=0.804 NVMe F1=0.970 | L/k/E_lb=4/16/72 shared=True vs L*=16/k=8/E=64/sh=False
+run_063 cap=32: H2D F1=0.809 NVMe F1=0.978 | L/k/E_lb=43/2/2 shared=True vs L*=16/k=8/E=64/sh=False
+Summary: {"n": 64, "h2d_f1_mean": 0.3938, "h2d_precision_mean": 0.5961, "h2d_recall_mean": 0.3307, "nvme_f1_mean": 0.8652, "h2d_onset_mae_ms_mean": 0.2405, "h2d_size_mape_mean": 1.8753, "L_near": 0, "L_exact": 0, "k_exact": 1, "shared_correct": 0, "E_lb_le_E": 55, "E_lb_eq_E": 0, "regime_correct": 64}
+Aggregated 5 models -> /home/jih625/桌面/Transfer eva/probe_e2e/probe_summary_all.json
+mixtral   n=64 H2D_F1=0.9995 L_near=62/64 k=63/64 shared=64/64 regime=64/64 consistent=True
+qwen      n=64 H2D_F1=0.5421 L_near=6/64 k=7/64 shared=33/64 regime=64/64 consistent=False
+olmoe     n=64 H2D_F1=0.3938 L_near=0/64 k=1/64 shared=0/64 regime=64/64 consistent=False
+deepseek  n=64 H2D_F1=0.4371 L_near=4/64 k=10/64 shared=32/64 regime=64/64 consistent=False
+granite   n=64 H2D_F1=0.346 L_near=3/64 k=2/64 shared=34/64 regime=64/64 consistent=False
+[06:19:46] OLMOE 1PERPROC DONE npz=64

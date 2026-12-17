@@ -1,0 +1,11 @@
+{
+  "method": "attacker-owned pinned CPU -> GPU copy",
+  "bytes": 67108864,
+  "repeats": 30,
+  "duration_ms_median": 2.030714,
+  "bandwidth_bytes_per_ms": 33046930.29151323,
+  "duration_ms_p10_p90": [
+    2.021926,
+    2.040961
+  ]
+}

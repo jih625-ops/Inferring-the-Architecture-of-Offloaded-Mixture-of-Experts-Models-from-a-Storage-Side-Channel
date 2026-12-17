@@ -1,0 +1,61 @@
+#!/usr/bin/env python3
+"""采集：在 DeepSeek-V2-Lite（卸载部署）上跑真实推理，记录加载事件时序。
+与 exp1 同样的可观测量；标签(layer, expert_id; 60=shared)仅验证用。
+用法： .venv/bin/python exp4_deepseek/src/collect_inference_trace.py
+"""
+from __future__ import annotations
+import json, sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+EXP = HERE.parent
+sys.path.insert(0, str(HERE))
+import torch  # noqa
+from deepseek_runtime import DeepseekOffloadRuntime  # noqa
+
+# 较长 prompt：让每层尽量多的 routed expert（共 60）在 prefill 被激活
+PROMPTS = [
+    "The history of science spans many centuries and disciplines. From the ancient Greek "
+    "philosophers who first proposed that matter is composed of indivisible atoms, through "
+    "the Renaissance astronomers who mapped the heavens, to the modern physicists probing "
+    "quantum fields, humanity has steadily expanded its understanding of the natural world "
+    "through careful observation, mathematical reasoning, and controlled experimentation.",
+    "def merge_sort(array):\n    if len(array) <= 1:\n        return array\n    mid = len(array) // 2\n"
+    "    left = merge_sort(array[:mid])\n    right = merge_sort(array[mid:])\n    result = []\n"
+    "    i = j = 0\n    while i < len(left) and j < len(right):\n        if left[i] <= right[j]:\n"
+    "            result.append(left[i]); i += 1\n        else:\n            result.append(right[j]); j += 1\n"
+    "    return result + left[i:] + right[j:]",
+    "To evaluate the definite integral of a rational function, we first perform polynomial "
+    "long division when the degree of the numerator exceeds the denominator, then decompose "
+    "the remaining proper fraction into partial fractions, and finally integrate each simple "
+    "term using standard formulas for logarithms, arctangents, and power functions.",
+]
+
+
+def main():
+    rt = DeepseekOffloadRuntime(EXP / "model_src", EXP / "expert_store_deepseek", gpu_capacity_per_layer=1)
+    runs = []
+    for pi, prompt in enumerate(PROMPTS):
+        ids = rt.tokenizer(prompt, return_tensors="pt").input_ids
+        out = rt.run_ids(ids, output_tokens=6, record_oracle=True)
+        ev = [{
+            "nvme_read_start_ns": e["nvme_read_start_ns"], "nvme_read_end_ns": e["nvme_read_end_ns"],
+            "h2d_start_ns": e["h2d_start_ns"], "h2d_end_ns": e["h2d_end_ns"],
+            "load_start_ns": e["nvme_read_start_ns"], "ready_ns": e["ready_ns"],
+            "source": e["source"], "phase": e["phase"],
+            "_gt_layer": e["layer"], "_gt_expert": e["expert_id"],
+        } for e in out["events"]]
+        runs.append({
+            "prompt_idx": pi, "n_input_tokens": int(ids.shape[1]), "output_tokens": 6,
+            "start_ns": out["start_ns"], "prefill_end_ns": out["prefill_end_ns"],
+            "step_end_ns": out["step_end_ns"], "end_ns": out["end_ns"],
+            "gpu_misses": out["gpu_misses"], "n_events": len(ev), "events": ev,
+        })
+        print(f"prompt {pi}: {ids.shape[1]} tok, load_events={len(ev)}", flush=True)
+    (EXP / "results").mkdir(exist_ok=True)
+    (EXP / "results" / "inference_trace.json").write_text(json.dumps(runs, indent=1))
+    print("saved results/inference_trace.json")
+
+
+if __name__ == "__main__":
+    main()
